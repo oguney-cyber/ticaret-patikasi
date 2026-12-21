@@ -15,7 +15,11 @@
   // içerik dosyalarındaki FX (ders formülü) ve HINT (soru ipucu) satırları
   UNITS.forEach(u => u.lessons.forEach(l => { if (l.fx.length) AID.fx[l.id] = (AID.fx[l.id] || []).concat(l.fx); l.qs.forEach(q => { if (q.hint && !AID.hint[q.id]) AID.hint[q.id] = q.hint; }); }));
   const EXAM_W = { u1: 5, u2: 10, u3: 7, u4: 8, u5: 5, u6: 5 };
-  const SHORT = { u1: 'Böl. 1', u2: 'Böl. 2', u3: 'Böl. 3', u4: 'Böl. 4', u5: 'Böl. 5', u6: 'WTO', u7: 'Vize' };
+  const SHORT = { u1: 'Böl. 1', u2: 'Böl. 2', u3: 'Böl. 3', u4: 'Böl. 4', u5: 'Böl. 5', u6: 'WTO', u7: 'Vize', u8: 'Böl. 6 · Final', u9: 'Böl. 7 · Final', u10: 'Böl. 8 · Final', u11: 'Böl. 9 · Final' };
+  // Final konuları (Bölüm 6–9): ünite başlığında ve derslerde "Final" etiketi; ayrı final denemesi
+  const FINAL_W = { u8: 9, u9: 7, u10: 13, u11: 11 };
+  const isFinalU = (u) => !!FINAL_W[u];
+  const WOF = (kind) => kind === 'final' ? FINAL_W : EXAM_W;
 
   /* ---------- durum ---------- */
   const KEY = 'ticaret-patikasi-v1';
@@ -55,7 +59,7 @@
   function unitAcc(u) { const h = S.hist[u] || ''; const c = [...h].filter(x => x === '1').length; const k = 6; return { n: h.length, acc: (c + 0.25 * k) / (h.length + k), raw: h.length ? c / h.length : null }; }
   function predicted() {
     let tot = 0, n = 0;
-    for (const [u, w] of Object.entries(EXAM_W)) { const a = unitAcc(u); tot += w * a.acc; n += a.n; }
+    for (const [u, w] of Object.entries(FINAL_W)) { const a = unitAcc(u); tot += w * a.acc; n += a.n; }
     return { score: Math.round(tot / 40 * 100), n };
   }
   const lessonDone = (id) => (S.les[id] && S.les[id].n) || 0;
@@ -187,8 +191,8 @@
   /* ---------- yan panel ---------- */
   function readinessHTML() {
     const p = predicted();
-    const bars = Object.keys(EXAM_W).map(u => { const a = unitAcc(u); const v = a.raw == null ? 0 : a.raw; return `<div class="ubar"><span>${SHORT[u]}</span><div class="tr"><i style="width:${Math.round(v * 100)}%"></i></div><span class="v">${a.raw == null ? '·' : '%' + Math.round(v * 100)}</span></div>`; }).join('');
-    return `<div class="panel"><div class="eyebrow">Tahmini sınav puanı</div>
+    const bars = Object.keys(FINAL_W).map(u => { const a = unitAcc(u); const v = a.raw == null ? 0 : a.raw; return `<div class="ubar"><span>${SHORT[u]}</span><div class="tr"><i style="width:${Math.round(v * 100)}%"></i></div><span class="v">${a.raw == null ? '·' : '%' + Math.round(v * 100)}</span></div>`; }).join('');
+    return `<div class="panel"><div class="eyebrow">Tahmini final puanı <span class="tag-final">Final</span></div>
       <div class="score"><b>${p.n ? p.score : '–'}</b><span>/ 100</span></div>
       <p>${p.n < 20 ? 'Birkaç ders çöz, tahmin netleşsin. Hedef 60–70.' : p.score >= 60 ? 'Hedef aralığındasın. Deneme sınavıyla doğrula.' : 'Hedef 60. En zayıf bölümden devam et.'}</p>
       <div class="ubars">${bars}</div></div>`;
@@ -201,7 +205,7 @@
   function renderAside() {
     const mc = Object.keys(S.mist).length;
     $('#aside').innerHTML = readinessHTML() + goalHTML() +
-      `<div class="panel"><h3>Deneme sınavı</h3><p>Gerçek sınav gibi 40 soru. Puanın 100 üzerinden hesaplanır.</p><button class="btn block" data-act="exam">${S.run ? 'Yarım kalan sınava dön' : 'Sınavı başlat'}</button></div>` +
+      `<div class="panel"><h3>Deneme sınavı</h3><p>Final denemesi: Bölüm 6–9'dan 40 soru. Vize denemesi: Bölüm 1–5 ve WTO notu.</p>${S.run ? `<button class="btn block" data-act="exam" data-kind="${S.run.kind || 'vize'}">Yarım kalan ${S.run.kind === 'final' ? 'final' : 'vize'} denemesine dön</button>` : '<button class="btn block" data-act="exam" data-kind="final">Final denemesini başlat</button><button class="btn ghost block" data-act="exam" data-kind="vize" style="margin-top:8px">Vize denemesi</button>'}</div>` +
       `<div class="panel"><h3>Hatalarım</h3><p>${mc ? mc + ' soru tekrar bekliyor.' : 'Yanlış yaptığın sorular burada birikir.'}</p><button class="btn ghost block" data-act="mist" ${mc ? '' : 'disabled'}>Hataları çalış</button></div>` +
       (TB_IDS.length ? `<div class="panel"><h3>Test bankası</h3><p>Test bankasından ${TB_IDS.length} soru. Görmediklerin ve yanlış yaptıkların önce gelir.</p><p class="num"><small>${tbSeen()} / ${TB_IDS.length} soru görüldü</small></p><button class="btn ghost block" data-act="tb">Test bankası çöz</button></div>` : '');
     bindActs($('#aside'));
@@ -209,13 +213,13 @@
   function bindActs(el) {
     el.querySelectorAll('[data-act]').forEach(b => b.addEventListener('click', () => {
       const a = b.dataset.act;
-      if (a === 'exam') startExam();
+      if (a === 'exam') startExam(b.dataset.kind || 'final');
       else if (a === 'mist') startMist();
       else if (a === 'tb') startTB();
       else if (a === 'next') { const n = nextLesson(); n ? openLessonIntro(n) : startPractice(weakestUnit()); }
     }));
   }
-  const weakestUnit = () => Object.keys(EXAM_W).sort((a, b) => unitAcc(a).acc - unitAcc(b).acc)[0];
+  const weakestUnit = () => Object.keys(FINAL_W).sort((a, b) => unitAcc(a).acc - unitAcc(b).acc)[0];
 
   /* ---------- görünümler ---------- */
   const OFF = [0, 30, 54, 30];
@@ -226,8 +230,8 @@
         <path d="M8 18 C 70 18, 112 44, 120 80" stroke="var(--ink-3)" stroke-width="3" fill="none"/>
         <path d="M30 6 L 140 74" stroke="var(--pen)" stroke-width="3" stroke-linecap="round" fill="none"/>
         <circle cx="86" cy="41" r="5" fill="var(--pen)"/><circle cx="56" cy="22" r="4.5" fill="var(--ink-3)"/></svg>
-      <button class="iconbtn gear phone-only" data-go="ayarlar" aria-label="Ayarlar">${I.gear}</button><div class="eyebrow">ECN311E · Feenstra–Taylor Bölüm 1–5 · WTO ve bölgeselcilik</div><h1>Ticaret Patikası</h1>
-      <p>Konuyu oku, soruları çöz, yanlışlarını tekrar et. Sorular sınavdaki gibi İngilizce ve çoktan seçmeli, açıklamalar Türkçe.</p>
+      <button class="iconbtn gear phone-only" data-go="ayarlar" aria-label="Ayarlar">${I.gear}</button><div class="eyebrow">ECN311E · Feenstra–Taylor Bölüm 1–9 · WTO ve bölgeselcilik</div><h1>Ticaret Patikası</h1>
+      <p>Konuyu oku, soruları çöz, yanlışlarını tekrar et. Sorular sınavdaki gibi İngilizce ve çoktan seçmeli, açıklamalar Türkçe. <span class="tag-final">Final</span> etiketli üniteler (Bölüm 6–9) final konuları.</p>
       <div class="btnrow" style="margin-top:16px"><button class="btn" data-act="next">${nl ? (lessonDone(ORDER[0]) ? 'Devam et: ' : 'Başla: ') + esc(nl.title) : 'Zayıf ünitene çalış'}</button></div></section>`;
     const strip = `<div class="stats only-narrow"><div class="stat"><b>${predicted().n ? predicted().score : '–'}</b><span>tahmini puan</span></div><div class="stat hot"><b>${streak()}</b><span>gün seri</span></div><div class="stat"><b>${S.days[today()] || 0}</b><span>bugün XP</span></div></div>`;
     const units = UNITS.map(u => {
@@ -236,10 +240,10 @@
         const d = lessonDone(l.id), best = S.les[l.id] && S.les[l.id].best;
         const cls = d ? 'done' : (l.id === n ? 'next' : '');
         return `<div class="node-row" style="--k:${OFF[i % 4]}"><button class="node ${cls}" data-lesson="${l.id}" aria-label="${esc(l.title)}">${esc(l.glyph)}</button>
-          <div class="node-label"><b>${esc(l.title)}</b><span>${d ? `<span class="st">Tamamlandı</span> · en iyi %${Math.round((best || 0) * 100)}${d > 1 ? ' · ' + d + ' kez' : ''}` : l.qs.length + l.gens.length + ' soru tipi · ' + l.cards.length + ' konu kartı'}</span></div></div>`;
+          <div class="node-label"><b>${esc(l.title)}${isFinalU(u.id) ? ' <span class="tag-final sm">Final</span>' : ''}</b><span>${d ? `<span class="st">Tamamlandı</span> · en iyi %${Math.round((best || 0) * 100)}${d > 1 ? ' · ' + d + ' kez' : ''}` : l.qs.length + l.gens.length + ' soru tipi · ' + l.cards.length + ' konu kartı'}</span></div></div>`;
       }).join('');
       const ua = unitAcc(u.id);
-      return `<section class="unit" id="${u.id}"><header class="unit-head"><div class="eyebrow">${esc(u.week)}</div><h2>${esc(u.title)}</h2><p>${esc(u.sub)}</p><div class="uprog"><b class="num">${done}/${u.lessons.length}</b>ders</div></header>
+      return `<section class="unit" id="${u.id}"><header class="unit-head${isFinalU(u.id) ? ' final' : ''}"><div class="eyebrow">${esc(u.week.replace(' · Final', ''))}${isFinalU(u.id) ? ' <span class="tag-final">Final konusu</span>' : ''}</div><h2>${esc(u.title)}</h2><p>${esc(u.sub)}</p><div class="uprog"><b class="num">${done}/${u.lessons.length}</b>ders</div></header>
         <div class="path">${nodes}
         <div class="node-row" style="--k:${OFF[u.lessons.length % 4]}"><button class="node practice" data-practice="${u.id}" aria-label="${esc(u.title)} ünite tekrarı">${I.repeat}</button>
         <div class="node-label"><b>Ünite tekrarı</b><span>10 karışık soru${ua.raw != null ? ' · son başarı %' + Math.round(ua.raw * 100) : ''}</span></div></div></div></section>`;
@@ -249,14 +253,15 @@
 
   function viewExam() {
     const ex = S.exams.slice().reverse();
-    const wt = Object.entries(EXAM_W).map(([u, k]) => `<tr><td>${esc(UNIT[u].week)} · ${esc(UNIT[u].title)}</td><td class="num">${k}</td></tr>`).join('');
+    const wtab = (W) => Object.entries(W).map(([u, k]) => `<tr><td>${esc(UNIT[u].week.replace(' · Final', ''))} · ${esc(UNIT[u].title)}</td><td class="num">${k}</td></tr>`).join('');
     return `<div class="view"><section class="hero"><div class="eyebrow">40 soru · test</div><h1>Deneme sınavı</h1>
-      <p>Bütün bölümlerden 40 çoktan seçmeli soru; dağılım geçen yılın vizesindeki puanlara göre, en çok Ricardo (Bölüm 2) ve Heckscher–Ohlin (Bölüm 4). Cevaplar sona kadar gösterilmez. Bitirince her sorunun çözümünü görürsün.</p>
-      <div class="btnrow" style="margin-top:16px"><button class="btn" data-act="exam">${S.run ? 'Yarım kalan sınava dön' : 'Sınavı başlat'}</button></div></section>
-      <div class="panel"><h3>Soru dağılımı</h3><div class="tbl"><table><thead><tr><th>Konu</th><th>Soru</th></tr></thead><tbody>${wt}</tbody></table></div>
+      <p><span class="tag-final">Final</span> Final denemesi yalnızca final konularından (Bölüm 6–9) 40 çoktan seçmeli soru getirir. Vize denemesi Bölüm 1–5 ve WTO notundan. Cevaplar sona kadar gösterilmez; bitirince her sorunun çözümünü görürsün.</p>
+      <div class="btnrow" style="margin-top:16px">${S.run ? `<button class="btn" data-act="exam" data-kind="${S.run.kind || 'vize'}">Yarım kalan ${S.run.kind === 'final' ? 'final' : 'vize'} denemesine dön</button>` : '<button class="btn" data-act="exam" data-kind="final">Final denemesini başlat</button><button class="btn ghost" data-act="exam" data-kind="vize">Vize denemesi</button>'}</div></section>
+      <div class="panel"><h3>Final denemesinde soru dağılımı</h3><div class="tbl"><table><thead><tr><th>Konu</th><th>Soru</th></tr></thead><tbody>${wtab(FINAL_W)}</tbody></table></div><p>Final konularının hacmine göre: en çok tarifeler ve kotalar (Bölüm 8 ve 9).</p></div>
+      <div class="panel"><h3>Vize denemesinde soru dağılımı</h3><div class="tbl"><table><thead><tr><th>Konu</th><th>Soru</th></tr></thead><tbody>${wtab(EXAM_W)}</tbody></table></div>
       <p>Her denemede sorular değişir. Sayısal soruların yarısı her seferinde yeni sayılarla üretilir.</p></div>
       ${TB_IDS.length ? `<div class="panel"><h3>Test bankası</h3><p>Test bankasından ${TB_IDS.length} soru. Görmediklerin ve yanlış yaptıkların önce gelir.</p><p class="num"><small>${tbSeen()} / ${TB_IDS.length} soru görüldü</small></p><button class="btn ghost block" data-act="tb">Test bankası çöz</button></div>` : ''}
-      <div class="panel"><h3>Geçmiş denemeler</h3>${ex.length ? '<div class="rows">' + ex.map(e => `<div class="row"><div><b class="num">${e.score} puan</b> <small>· ${e.c}/40 doğru · ${fmtTime(e.dur)}</small><br><small>${new Date(e.at).toLocaleString('tr-TR', { dateStyle: 'medium', timeStyle: 'short' })}</small></div><span class="pill ${e.score >= 60 ? 'ok' : 'bad'}">${e.score >= 60 ? 'hedefte' : 'hedef altı'}</span></div>`).join('') + '</div>' : '<p>Henüz deneme çözmedin. Ünitelerin yarısını bitirince bir deneme çözmek iyi fikir.</p>'}</div></div>`;
+      <div class="panel"><h3>Geçmiş denemeler</h3>${ex.length ? '<div class="rows">' + ex.map(e => `<div class="row"><div><b class="num">${e.score} puan</b> <small>· ${e.kind === 'final' ? 'Final' : 'Vize'} · ${e.c}/40 doğru · ${fmtTime(e.dur)}</small><br><small>${new Date(e.at).toLocaleString('tr-TR', { dateStyle: 'medium', timeStyle: 'short' })}</small></div><span class="pill ${e.score >= 60 ? 'ok' : 'bad'}">${e.score >= 60 ? 'hedefte' : 'hedef altı'}</span></div>`).join('') + '</div>' : '<p>Henüz deneme çözmedin. Ünitelerin yarısını bitirince bir deneme çözmek iyi fikir.</p>'}</div></div>`;
   }
 
   function viewMist() {
@@ -626,9 +631,9 @@
 
   /* ---------- deneme sınavı ---------- */
   let timerI = 0;
-  function buildExam() {
+  function buildExam(kind) {
     const out = [];
-    for (const [u, k] of Object.entries(EXAM_W)) {
+    for (const [u, k] of Object.entries(WOF(kind))) {
       const unit = UNIT[u];
       const st = shuffle(unit.lessons.flatMap(l => l.qs.map(q => q.id)));
       const gens = shuffle([...new Set(unit.lessons.flatMap(l => l.gens))]);
@@ -638,8 +643,9 @@
     }
     return out;
   }
-  function startExam() {
-    if (!S.run) { Ink.clearPrefix('x:'); S.run = { qs: buildExam(), ans: Array(40).fill(null), flag: [], i: 0, prior: 0 }; save(); }
+  function startExam(kind) {
+    kind = kind === 'vize' ? 'vize' : 'final';
+    if (!S.run) { Ink.clearPrefix('x:'); S.run = { kind, qs: buildExam(kind), ans: Array(40).fill(null), flag: [], i: 0, prior: 0 }; save(); }
     S.run.start = Date.now();
     P = { mode: 'exam' }; playerShell(); renderExamQ();
     clearInterval(timerI); timerI = setInterval(() => { const t = $('#ex-t'); if (t && S.run) t.textContent = fmtTime(S.run.prior + Date.now() - S.run.start); }, 1000);
@@ -679,7 +685,7 @@
     R.qs.forEach((q, k) => { const ok = R.ans[k] != null && q.opts[R.ans[k]].ok; if (ok) c++; byU[q.unit] = byU[q.unit] || [0, 0]; byU[q.unit][1]++; if (ok) byU[q.unit][0]++; rec(q, ok, true, 'exam'); });
     const score = Math.round(c / 40 * 100), dur = R.prior;
     addXP(c * 3 + 20);
-    S.exams.push({ at: Date.now(), score, c, dur, byU });
+    S.exams.push({ at: Date.now(), score, c, dur, byU, kind: R.kind || 'vize' });
     const done = R; S.run = null; save();
     Ink.unbind(); Ink.clearPrefix('x:');
     renderExamResult(done, score, c, byU, dur);
@@ -687,10 +693,10 @@
   function renderExamResult(R, score, c, byU, dur) {
     const el = $('#player');
     Ink.unbind();
-    const rows = Object.keys(EXAM_W).map(u => { const v = byU[u] || [0, 0]; return `<tr><td>${esc(SHORT[u])} · ${esc(UNIT[u].title)}</td><td class="num">${v[0]}/${v[1]}</td><td class="num">%${v[1] ? Math.round(v[0] / v[1] * 100) : 0}</td></tr>`; }).join('');
+    const rows = Object.keys(WOF(R.kind)).map(u => { const v = byU[u] || [0, 0]; return `<tr><td>${esc(SHORT[u])} · ${esc(UNIT[u].title)}</td><td class="num">${v[0]}/${v[1]}</td><td class="num">%${v[1] ? Math.round(v[0] / v[1] * 100) : 0}</td></tr>`; }).join('');
     el.innerHTML = `<div class="p-top"><button class="iconbtn" id="p-x" aria-label="Kapat">${I.x}</button><div class="bar"><i style="width:100%"></i></div><span class="p-count num">${fmtTime(dur)}</span></div>
       <div class="p-body"><div class="p-inner">
-        <div class="finish"><div class="eyebrow">Deneme sonucu</div><div class="big num">${score} / 100</div><p>${c} doğru, ${40 - c} yanlış. ${score >= 70 ? 'Hedefin üstündesin.' : score >= 60 ? 'Hedef aralığındasın. Yanlışları çalışıp bir deneme daha çöz.' : 'Hedefe ' + (60 - score) + ' puan var. Aşağıdaki en zayıf konudan başla.'}</p></div>
+        <div class="finish"><div class="eyebrow">${R.kind === 'final' ? 'Final denemesi' : 'Vize denemesi'} sonucu</div><div class="big num">${score} / 100</div><p>${c} doğru, ${40 - c} yanlış. ${score >= 70 ? 'Hedefin üstündesin.' : score >= 60 ? 'Hedef aralığındasın. Yanlışları çalışıp bir deneme daha çöz.' : 'Hedefe ' + (60 - score) + ' puan var. Aşağıdaki en zayıf konudan başla.'}</p></div>
         <div class="tbl"><table><thead><tr><th>Konu</th><th>Doğru</th><th>Başarı</th></tr></thead><tbody>${rows}</tbody></table></div>
         <h2 style="font-size:22px">Soru soru çözümler</h2>
         <div class="review">${R.qs.map((q, k) => { const a = R.ans[k], ci = q.opts.findIndex(o => o.ok), ok = a === ci; return `<div class="rev ${ok ? 'r' : 'w'}"><div class="qmeta"><span class="pill ${ok ? 'ok' : 'bad'}">${k + 1}. ${ok ? 'doğru' : a == null ? 'boş' : 'yanlış'}</span><span class="eyebrow">${esc(SHORT[q.unit])}</span></div>

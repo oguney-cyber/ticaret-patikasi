@@ -1,11 +1,11 @@
 /* Çevrimdışı çalışma: uygulama dosyaları önbelleğe alınır. Sürüm değişince eski önbellek silinir.
    Aynı alan adında başka uygulamalar da var; yalnızca bu uygulamanın (ttp-) önbellekleri silinir. */
 const PREFIX = 'ttp-';
-const VERSION = PREFIX + '2026-11-12a';
+const VERSION = PREFIX + '2026-12-21a';
 const CORE = [
   './', 'index.html', 'styles.css', 'manifest.webmanifest',
   'js/stats.js', 'js/gen.js', 'js/parse.js', 'js/app.js', 'js/ink.js', 'js/calc.js', 'js/formulas.js', 'js/figs.js',
-  'js/content-u1.js', 'js/content-u2.js', 'js/content-u3.js', 'js/content-u4.js', 'js/content-u5.js', 'js/content-u6.js', 'js/content-u7.js',
+  'js/content-u1.js', 'js/content-u2.js', 'js/content-u3.js', 'js/content-u4.js', 'js/content-u5.js', 'js/content-u6.js', 'js/content-u7.js', 'js/content-u8.js', 'js/content-u9.js', 'js/content-u10.js', 'js/content-u11.js',
   'vendor/katex/katex.min.js', 'vendor/katex/katex.min.css', 'vendor/katex/auto-render.min.js',
   'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'
 ];

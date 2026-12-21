@@ -433,5 +433,336 @@
     return { t: 'Ticaret saptırma: ders notundaki örnek', n: 'Maliyetler yurt içi 140, ortak 110, dışarıdaki ülke 100; iki dış tedarikçiye %20 MFN tarifesi. Önce en ucuz dışarıdaki ülke (120, devlete 20 tarife). Anlaşma ortağın tarifesini kaldırınca alım ortağa (110) kayar: tüketici 10 kazanır, devlet 20 kaybeder. Ülke refahı 10 düşer: daha pahalı üreticiye geçildi.', svg: SVG(W, H, s) };
   })();
 
+  /* ======================= FİNAL KONULARI: Bölüm 6–9 ======================= */
+  const AREA = (A, pts, c) => PG(pts.map(p => [A.X(p[0]), A.Y(p[1])]), c);
+  const HL = (A, y, x2, lab) => L(A.X(0), A.Y(y), A.X(x2), A.Y(y), 'gd') + (lab ? T(A.X(0) - 8, A.Y(y) + 4.5, lab, { a: 'end', c: 'tk' }) : '');
+  const VL = (A, x, y2, lab) => L(A.X(x), A.Y(0), A.X(x), A.Y(y2), 'gd') + (lab ? T(A.X(x), A.Y(0) + 18, lab, { a: 'middle', c: 'tk' }) : '');
+  const LAB = (A, x, y, s, c, a) => T(A.X(x), A.Y(y), s, { c: c || 'hd', a: a || 'start' });
+  // doğrusal eğri P = a − bQ, yalnızca 0 ≤ P ≤ ym ve 0 ≤ Q ≤ xm aralığında
+  const lin = (A, a, b, xm, ym, c) => { const q0 = Math.max(0, (a - ym) / b), q1 = Math.min(xm, a / b); return A.P([[q0, a - b * q0], [q1, a - b * q1]], c); };
+
+  /* ---------- Bölüm 6 ---------- */
+  F.monop = (() => {
+    const A = E({ xm: 10, ym: 10, xl: 'Miktar, Q', yl: 'Fiyat, P', xt: [[4, 'Q_M']], yt: [[6, 'P_M'], [2, 'MC']] });
+    let s = A.s + lin(A, 10, 1, 10, 10, 'l1') + lin(A, 10, 2, 10, 10, 'l4 dsh') + A.P([[0, 2], [9.8, 2]], 'l3');
+    s += HL(A, 6, 4) + VL(A, 4, 6) + A.D(4, 6, 'A') + A.D(4, 2, '', 0, 0);
+    s += LAB(A, 9.2, 1.4, 'D', 'tp') + LAB(A, 5.1, 0.6, 'MR', 'tb') + LAB(A, 9.2, 2.5, 'MC', 'tg');
+    return { t: 'Şekil 6-1 · Tekel dengesi', n: 'Tekelci kârı en çoklayan miktarı, marjinal gelirin (MR: bir birim daha satmanın getirdiği ek gelir) marjinal maliyete (MC) eşit olduğu Q_M\'de seçer. Oradan talep eğrisine çıkıp fiyatı (P_M) okur: denge A noktası. Doğrusal talepte MR, talebin iki katı eğimle iner.', svg: SVG(A.W, A.H, s) };
+  })();
+  F.duopoly = (() => {
+    const A = E({ xm: 10, ym: 10, xl: 'Miktar, Q', yl: 'Fiyat, P', xt: [[2, 'Q2'], [4, 'Q1'], [4.5, 'Q4'], [6, 'Q3']], yt: [[6, 'P1'], [4, 'P2']] });
+    let s = A.s + lin(A, 10, 1, 10, 10, 'l1') + lin(A, 10, 2, 10, 10, 'l5') + lin(A, 7.6, 0.8, 9.5, 10, 'l2');
+    s += HL(A, 6, 4) + HL(A, 4, 6) + VL(A, 2, 6) + VL(A, 4, 6) + VL(A, 4.5, 4) + VL(A, 6, 4);
+    s += A.D(4, 6, 'A') + A.D(2, 6, 'B', -16, -8) + A.D(6, 4, 'C (aynı mal)', 8, -6) + A.D(4.5, 4, 'C (farklı mal)', -10, 22);
+    s += LAB(A, 9.3, 1.3, 'D', 'tp') + LAB(A, 3.7, 3.0, 'D/2', 'lg') + LAB(A, 8.6, 1.4, 'd', 'tb');
+    return { t: 'Şekil 6-2 · İki firmalı piyasada talep (düopol)', n: 'İki firma aynı fiyatı koyarsa pazarı yarı yarıya paylaşır: her biri D/2 eğrisiyle karşılaşır (P1\'de sektör Q1, firma Q2 = Q1/2). Ürünler aynıysa fiyatı P2\'ye indiren firma bütün talebi alır (D üzerinde C, Q3). Ürünler farklılaştırılmışsa rakibin müşterilerinin yalnızca bir kısmını kapar: daha yatık d eğrisi, Q4.', svg: SVG(A.W, A.H, s) };
+  })();
+  F.irs = (() => {
+    const A = E({ xm: 110, ym: 30, xl: 'Miktar, Q', yl: 'Maliyet ($)', xt: [[10, '10'], [20, '20'], [30, '30'], [50, '50'], [100, '100']], yt: [[10, '10'], [12, '12'], [15, '15'], [20, '20']] });
+    let s = A.s + A.P(smp(q => [q, 10 + 100 / q], 4, 108, 80).filter(p => p[1] <= 30), 'l1') + A.P([[0, 10], [108, 10]], 'l3');
+    [[10, 20], [20, 15], [30, 13.33], [40, 12.5], [50, 12], [100, 11]].forEach(p => { s += A.D(p[0], p[1], '', 0, 0); });
+    s += LAB(A, 60, 14, 'AC = 10 + 100/Q', 'tp') + LAB(A, 70, 8.4, 'MC = 10', 'tg');
+    return { t: 'Şekil 6-3 ve Tablo 6-2 · Ölçeğe göre artan getiri', n: 'Sabit maliyet 100 dolar, marjinal maliyet 10 dolar. Toplam maliyet = 10·Q + 100, ortalama maliyet AC = 10 + 100/Q. Sabit maliyet daha çok birime yayıldıkça AC düşer (Q = 10\'da 20, Q = 100\'de 11) ve 10\'a yaklaşır. MC sabit ve AC\'nin altında. Fiyat AC\'nin üstündeyse firma tekel kârı elde eder.', svg: SVG(A.W, A.H, s) };
+  })();
+  // tekelci rekabet: AC = 2 + 16/Q, MC = 2; teğetlik noktaları Q = 4 (A) ve Q = 6 (C)
+  function mcomp(o) {
+    const A = E({ xm: 10, ym: 12, xl: 'Firmanın miktarı, Q', yl: 'Fiyat', xt: o.xt, yt: o.yt });
+    const ac = (q) => 2 + 16 / q;
+    let s = A.s + A.P(smp(q => [q, ac(q)], 1.45, 9.8, 60), 'l5') + A.P([[0, 2], [9.8, 2]], 'l3');
+    s += LAB(A, 9.85, ac(9.8) + 0.5, 'AC', 'lg', 'end') + LAB(A, 9.85, 1.4, 'MC', 'tg', 'end');
+    return { A, s };
+  }
+  F.mcsr = (() => {
+    const { A, s: s0 } = mcomp({ xt: [[4.4, 'Q0']], yt: [[9.04, 'P0']] });
+    let s = AREA(A, [[0, 9.04], [4.4, 9.04], [4.4, 2 + 16 / 4.4], [0, 2 + 16 / 4.4]], 'shg') + s0;
+    s += lin(A, 16.08, 1.6, 10, 12, 'l1') + lin(A, 16.08, 3.2, 10, 12, 'l4 dsh') + HL(A, 9.04, 4.4) + VL(A, 4.4, 9.04) + A.D(4.4, 9.04, '') + A.D(4.4, 2, '', 0, 0);
+    s += LAB(A, 1.2, 7.1, 'tekel kârı', 'hd') + LAB(A, 8.2, 1.9, 'd0', 'tp') + LAB(A, 4.5, 1.2, 'mr0', 'tb');
+    return { t: 'Şekil 6-4 · Ticaretsiz kısa dönem dengesi', n: 'Kısa dönemde tekelci rekabetteki firma tekel gibi davranır: kendi talebi d0\'ın marjinal geliri mr0 = MC olan Q0\'ı üretir, fiyat P0. Fiyat ortalama maliyetin (AC) üstünde: yeşil alan tekel kârı. Bu kâr yeni firmaları sektöre çeker.', svg: SVG(A.W, A.H, s) };
+  })();
+  F.mclr = (() => {
+    const { A, s: s0 } = mcomp({ xt: [[4, 'Q1']], yt: [[6, 'P_A']] });
+    let s = s0 + lin(A, 10, 1, 10, 12, 'l1') + lin(A, 10, 2, 10, 12, 'l4 dsh') + lin(A, 14, 2, 10, 12, 'l2 dsh');
+    s += HL(A, 6, 4) + VL(A, 4, 6) + A.D(4, 6, 'A', 10, -10) + A.D(4, 2, '', 0, 0);
+    s += LAB(A, 8.4, 2.6, 'd1', 'tp') + LAB(A, 4.6, 0.5, 'mr1', 'tb') + LAB(A, 1.4, 11.5, 'D/N_A', 'tb');
+    return { t: 'Şekil 6-5 · Ticaretsiz uzun dönem dengesi', n: 'Kâr yeni firmaları çeker; her firmanın talebi sola kayar ve daha esnek (yatık) olur: d1. Uzun dönemde mr1 = MC olan Q1\'de fiyat AC\'ye eşit (A noktası, ticaretsiz fiyat P_A): kâr sıfır, giriş çıkış durur. D/N_A: bütün firmalar aynı fiyatı koyduğunda bir firmaya düşen pay (kesikli kırmızı, daha dik).', svg: SVG(A.W, A.H, s) };
+  })();
+  F.mctrsr = (() => {
+    const { A, s: s0 } = mcomp({ xt: [[4, 'Q1'], [4.5, ''], [6, 'Q2']], yt: [[6, 'P_A'], [5, 'P2']] });
+    let s = s0 + lin(A, 8, 0.5, 10, 12, 'l1') + lin(A, 8, 1, 10, 12, 'l4 dsh') + lin(A, 14, 2, 10, 12, 'l2 dsh');
+    s += HL(A, 6, 4) + HL(A, 5, 6) + VL(A, 6, 5) + A.D(4, 6, 'A', 8, -12) + A.D(4.5, 5, 'B', -16, 20) + A.D(6, 5, '', 0, 0);
+    s += LAB(A, 9.7, 2.5, 'd2', 'tp', 'end') + LAB(A, 7.3, 1.2, 'mr2', 'tb') + LAB(A, 1.4, 11.5, 'D/N_A', 'tb');
+    return { t: 'Şekil 6-6 · Ticaret açılınca kısa dönem', n: 'Ticaretle müşteri ve çeşit sayısı ikiye katlanır; firmanın kendi talebi daha esnek olur: d2. Firma mr2 = MC olan Q2\'yi seçip fiyatı P2\'ye indirir ve kâr bekler (P2 > AC). Ama BÜTÜN firmalar fiyatı P2\'ye indirince geçerli talep D/N_A olur: her firma ancak B noktasındaki miktarı satar. B\'de fiyat AC\'nin altında: herkes zarar eder ve bazı firmalar çıkar.', svg: SVG(A.W, A.H, s) };
+  })();
+  F.mctrlr = (() => {
+    const { A, s: s0 } = mcomp({ xt: [[4, 'Q1'], [6, 'Q3']], yt: [[6, 'P_A'], [4.67, 'P_W']] });
+    let s = s0 + lin(A, 7.33, 0.444, 10, 12, 'l1') + lin(A, 7.33, 0.889, 10, 12, 'l4 dsh') + lin(A, 16.67, 2, 10, 12, 'l2 dsh') + lin(A, 14, 2, 10, 12, 'l5 dsh');
+    s += HL(A, 6, 4) + HL(A, 4.67, 6) + VL(A, 6, 4.67) + A.D(4, 6, 'A', -18, -8) + A.D(6, 4.67, 'C', 6, -12);
+    s += LAB(A, 9.7, 2.4, 'd3', 'tp', 'end') + LAB(A, 1.1, 5.6, 'mr3', 'tb') + LAB(A, 2.6, 11.5, 'D/N_T', 'tb') + LAB(A, 0.4, 10.7, 'D/N_A', 'lg');
+    return { t: 'Şekil 6-7 · Ticaretle uzun dönem dengesi', n: 'Zarar eden firmalar çıkınca kalanların talebi büyür (D/N_T, D/N_A\'nın sağında) ve daha esnek kalır (d3; iki ülkede toplam çeşit 2N_T > N_A). Yeni denge C: mr3 = MC ve fiyat P_W = AC, kâr yine sıfır. A\'ya göre fiyat daha düşük, her firmanın satışı daha yüksek: ölçek ekonomisiyle verimlilik arttı.', svg: SVG(A.W, A.H, s) };
+  })();
+  F.mcnum = (() => {
+    const W = 520, H = 200; let s = '';
+    [['Ticaretsiz', 'ülke başına 10 firma', '10 çeşit', 'bx'], ['Ticaret açılır', 'pazar ve firmalar ×2', 'talep daha esnek', 'bxp'], ['Uzun dönem', 'ülke başına 8 firma', '2 × 8 = 16 çeşit', 'bxw']].forEach((b, k) => {
+      s += BOX(10 + k * 172, 20, 156, 96, [b[0], b[1], b[2]], b[3]);
+      if (k < 2) s += AR(166 + k * 172, 68, 182 + k * 172, 68, 'ar', 7);
+    });
+    s += T(260, 150, 'N_A < 2N_T < 2N_A:  10 < 16 < 20', { a: 'middle', c: 'hd' }) + T(260, 176, 'Ülke başına firma azalır, tüketicinin seçtiği çeşit artar.', { a: 'middle', c: 'lg' });
+    return { t: 'Slayttaki sayılarla firma ve çeşit sayısı', n: 'Slaytlardaki örnek: ticaretten önce her ülkede 10 firma. Ticaretle pazar ikiye katlanır; zarar eden firmalar çıkar ve her ülkede 8 firma kalır. Yine de tüketici iki ülkenin firmalarından seçebildiği için 16 çeşit görür. Kazanç iki kaynaktan: daha düşük fiyat ve daha çok çeşit.', svg: SVG(W, H, s) };
+  })();
+  F.mexico = (() => {
+    const W = 520, H = 230; let s = BOX(140, 10, 240, 44, ['NAFTA (1994): tarifeler düşer'], 'bxp');
+    s += AR(220, 56, 95, 92, 'ar', 7) + AR(260, 56, 260, 92, 'ar', 7) + AR(300, 56, 425, 92, 'ar', 7);
+    s += BOX(10, 94, 165, 74, ['Verimlilik ↑', 'maquiladora\'da', 'daha hızlı'], 'bxw') + BOX(178, 94, 165, 74, ['Reel ücret ↓ %20+', 'imalat ve tarımda', '(peso krizi)'], 'bxr') + BOX(346, 94, 165, 74, ['Mısır üretimi', 'düşmedi; yoksul', 'çiftçiye sübvansiyon'], 'bx');
+    s += T(260, 200, 'Kazananlar: maquiladora\'daki yüksek gelirli işçiler (reel kazançları arttı).', { a: 'middle', c: 'lg' }) + T(260, 220, 'Şekil 6-8 verisi burada özetlendi; sayılar slayttaki grafikte.', { a: 'middle', c: 'tk' });
+    return { t: 'Şekil 6-8 özeti · NAFTA\'nın Meksika\'ya etkisi', n: 'Panel (a): maquiladora (ABD\'ye ihracat için ithal girdiyle üretim yapan sınır bölgesi fabrikaları) işçilerinin verimliliği Meksika\'nın geri kalanından hızlı arttı. Panel (b): ücret ve aylık gelir maquiladora\'da daha hızlı büyüdü; ama genel olarak reel ücretler, Meksika NAFTA\'ya girdikten hemen sonraki peso krizi yüzünden %20\'den fazla düştü.', svg: SVG(W, H, s) };
+  })();
+  F.iit = { t: 'Tablo 6-5 · ABD\'de endüstri içi ticaret endeksi (%)', n: 'Endeks = min(ithalat, ihracat) ÷ [½ (ithalat + ihracat)]. %100: aynı miktar alınıp satılıyor; %0: ya yalnız ithalat ya yalnız ihracat. Doğal gaz %82 (6,546 ithalat, 4,551 ihracat); büyük yolcu uçağı %5 (ABD çok ihraç eder: 187,477); erkek şortu %4 (ABD çok ithal eder).',
+    svg: hbars([['Natural gas', 82], ['Whiskey', 77], ['Vaccines', 58], ['Telephones', 50], ['Golf clubs', 50], ['Mattresses', 41], ['Apples', 41], ['Golf carts', 41], ['Sunglasses', 39], ['Frozen orange juice', 33], ['Small cars', 28], ['Large passenger aircraft', 5, 'b2'], ["Men's shorts", 4, 'b2']], { lw: 170, rh: 22, max: 100, unit: '%' }) };
+  F.gravity = (() => {
+    const fr = frame({ x: [-2, 2], y: [0, 6], xt: [-2, -1, 0, 1, 2], yt: [1, 2, 3, 4, 5], xf: v => v === 0 ? '1' : (v > 0 ? '10^' + v : '10^' + v), yf: v => '', xl: 'Çekim terimi (log): GDP1·GDP2 / uzaklık^1.25', yl: 'İhracat (log)', h: 300 });
+    const pts = []; let seed = 7; const rnd = () => { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; };
+    for (let k = 0; k < 26; k++) { const x = -1.8 + 3.4 * rnd(); pts.push([x, 1.6 + 0.9 * x + (rnd() - 0.5) * 0.9, 0]); }
+    for (let k = 0; k < 16; k++) { const x = -1.5 + 3 * rnd(); pts.push([x, 2.75 + 0.9 * x + (rnd() - 0.5) * 0.8, 1]); }
+    let s = fr.s + fr.line([[-2, 1.6 - 1.8], [2, 1.6 + 1.8]], 'l5') + fr.line([[-2, 2.75 - 1.8], [2, 2.75 + 1.8]], 'l1');
+    pts.filter(p => p[1] > 0.1 && p[1] < 5.9).forEach(p => { s += CI(fr.X(p[0]), fr.Y(p[1]), 3.6, p[2] ? 'ptp' : 'pt'); });
+    s += LEG(60, 30, [['l1', 'Kanada illeri arası (il–il)'], ['l5', 'Kanada ili – ABD eyaleti']]);
+    s += T(fr.X(0) + 6, fr.Y(2.75) - 10, '1.3 milyar dolar', { c: 'tp' }) + T(fr.X(0) + 6, fr.Y(1.6) + 22, '93 milyon dolar', { c: 'lg' });
+    return { t: 'Şekil 6-9 · Kanada ve ABD için çekim denklemi, 1993 (şematik)', n: 'Her nokta bir il–eyalet ya da il–il çifti. Çekim terimi büyüdükçe (ekonomiler büyük, uzaklık az) ticaret artar: pozitif ilişki. Aynı çekim teriminde (=1) il ile eyalet arası ticaret 93 milyon dolar, iki Kanada ili arası 1.3 milyar dolar: yaklaşık 14 kat. Ülke içi ticaret ülkeler arası ticaretten çok fazla: sınır etkileri. Noktalar şematik; eğimler ve iki değer slayttan.', svg: SVG(fr.W, fr.H, s) };
+  })();
+
+  /* ---------- Bölüm 7 ---------- */
+  F.valuechain = (() => {
+    const W = 520, H = 250; let s = T(10, 22, '(a) Üretim sırasına göre', { c: 'hd' });
+    s += AR(20, 50, 500, 50, 'ax', 7); [['Ar-Ge', 60], ['Parça üretimi', 175], ['Montaj', 300], ['Pazarlama ve satış', 430]].forEach(a => { s += CI(a[1], 50, 5, 'pt') + T(a[1], 74, a[0], { a: 'middle', c: 'lg' }); });
+    s += T(10, 116, '(b) Gereken yüksek/düşük beceri oranına göre', { c: 'hd' });
+    s += AR(20, 150, 500, 150, 'ax', 7) + T(20, 176, 'düşük beceri', { c: 'tk' }) + T(500, 176, 'yüksek beceri', { a: 'end', c: 'tk' });
+    [['Montaj', 70], ['Parça üretimi', 175], ['Pazarlama ve satış', 330], ['Ar-Ge', 445]].forEach(a => { s += CI(a[1], 150, 5, 'pt') + T(a[1], 200, a[0], { a: 'middle', c: 'lg' }); });
+    s += L(250, 126, 250, 226, 'l2') + T(250, 242, 'A', { a: 'middle', c: 'tb' }) + T(130, 136, '← Yabancı ülkede', { a: 'middle', c: 'tb' }) + T(370, 136, 'Yurt içinde →', { a: 'middle', c: 'tp' });
+    return { t: 'Şekil 7-1 · Bir ürünün değer zinciri', n: '(a) Faaliyetler üretim sırasıyla. (b) Aynı faaliyetler yüksek beceri / düşük beceri emek oranına göre: montaj en az, Ar-Ge en çok beceri ister. Yurt içinde becerinin nispi ücreti daha yüksek ve sermaye ile ticaret maliyetleri bütün faaliyetlerde aynı oranda olduğu için bir A çizgisi var: solundaki (beceri az isteyen) faaliyetler yabancı ülkeye kaydırılır, sağındakiler yurt içinde yapılır.', svg: SVG(W, H, s) };
+  })();
+  F.offshift = (() => {
+    const W = 520, H = 186; let s = AR(20, 80, 500, 80, 'ax', 7) + T(20, 106, 'düşük beceri', { c: 'tk' }) + T(500, 106, 'yüksek beceri', { a: 'end', c: 'tk' });
+    s += RC(200, 64, 120, 32, 'sh', 0) + T(260, 178, 'A ile B arası: yabancı ülkeye geçen faaliyetler', { a: 'middle', c: 'lg' });
+    s += L(200, 40, 200, 120, 'l5 dsh') + T(200, 136, 'A', { a: 'middle', c: 'lg' }) + L(320, 40, 320, 120, 'l2') + T(320, 136, 'B', { a: 'middle', c: 'tb' }) + AR(208, 150, 312, 150, 'ar2', 7);
+    s += T(100, 36, 'Yabancı ülke', { a: 'middle', c: 'tb' }) + T(420, 36, 'Yurt içi', { a: 'middle', c: 'tp' });
+    return { t: 'Şekil 7-3 · Değer zincirinde offshoring artışı', n: 'Yabancı ülkede sermaye ya da ticaret maliyeti düşünce bölme çizgisi A\'dan B\'ye kayar. A–B arasındaki faaliyetler (eskiden yurt içinde) artık yabancı ülkede yapılır. Bu faaliyetler yabancı ülkenin eskiden yaptıklarından DAHA beceri yoğun, yurt içinde kalanlardan DAHA AZ beceri yoğundur. Bu yüzden iki ülkede de beceriye göreli talep artar.', svg: SVG(W, H, s) };
+  })();
+  F.reldem = (() => {
+    const W = 520, H = 280; let s = '';
+    const pan = (ox, lab, st) => {
+      const X = (v) => ox + 20 + v * 22, Y = (v) => 230 - v * 20; let t = AR(ox + 20, 230, ox + 20, 20, 'ax', 7) + AR(ox + 20, 230, ox + 245, 230, 'ax', 7);
+      t += PL([[X(1), Y(9)], [X(8), Y(2)]], 'l1') + PL([[X(3), Y(9.6)], [X(10), Y(2.6)]], 'l1 dsh') + PL([[X(1.6), Y(1.5)], [X(8.5), Y(9.5)]], 'l3');
+      t += CI(X(4.9), Y(5.1), 5, 'pt') + T(X(4.9) - 16, Y(5.1) + 4, st, { a: 'end', c: 'hd' }) + CI(X(6.0), Y(6.6), 5, 'ptp') + T(X(6.0) + 8, Y(6.6) - 8, st === 'A' ? 'B' : 'B*', { c: 'tp' });
+      t += T(ox + 26, 30, lab[0], { c: 'lb' }) + T(ox + 245, 262, lab[1], { a: 'end', c: 'lb' }) + T(X(8.1), Y(2) + 16, 'talep', { c: 'tp' }) + T(X(8.5) + 4, Y(9.5) + 4, 'arz', { c: 'tg' });
+      return t;
+    };
+    s += pan(0, ['W_H / W_L', 'H / L (yurt içi)'], 'A') + pan(262, ['W*_H / W*_L', 'H* / L* (yabancı)'], 'A*');
+    return { t: 'Şekil 7-2 ve 7-4 · Beceriye göreli talep iki ülkede de artar', n: 'Yatay eksen yüksek beceri / düşük beceri işçi oranı, dikey eksen göreli ücret. Offshoring artınca (A → B kayması) iki ülkede de göreli talep sağa kayar (kesikli): yurt içinde göreli ücret A\'dan B\'ye, yabancı ülkede A*\'dan B*\'a yükselir. Düşük beceri işçilerin göreli ücreti (bunun tersi) iki ülkede de düşer.', svg: SVG(W, H, s) };
+  })();
+  F.nonprod = (() => {
+    const A = E({ xm: 10, ym: 10, xl: 'Üretim dışı / üretim işçisi istihdamı', yl: 'Göreli ücret', xt: [], yt: [] });
+    let s = A.s + A.P([[1, 8], [7, 2]], 'l1') + A.P([[3.4, 9], [9.4, 3]], 'l1 dsh') + A.P([[2, 1.5], [8, 9]], 'l3');
+    s += A.D(4.44, 4.56, '1979', -40, 4) + A.D(5.96, 6.44, '1990', 10, 6) + LAB(A, 7.1, 1.6, 'talep 1979', 'tp') + LAB(A, 8.6, 3.6, 'talep 1990', 'tp') + LAB(A, 8.1, 9.3, 'göreli arz', 'tg');
+    return { t: 'Şekil 7-7 · 1980\'lerde üretim dışı işçilere göreli arz ve talep', n: 'ABD imalatında üretim dışı (beceri yüksek) işçilerin hem göreli ücreti hem göreli istihdamı 1980\'lerde arttı: ikisinin birlikte artması göreli TALEBİN sağa kaydığını gösterir (Şekil 7-5 ücreti, 7-6 istihdamı gösterir). Açıklama adayları: offshoring ve beceri yanlı teknolojik değişme; ikisi birlikte artışın yaklaşık %50\'sini açıklar.', svg: SVG(A.W, A.H, s) };
+  })();
+  F.polar = (() => {
+    const fr = frame({ x: [0, 100], y: [-10, 25], xt: [0, 20, 40, 60, 80, 100], yt: [-10, -5, 0, 5, 10, 15, 20, 25], xl: 'Mesleğin ücret yüzdeliği (en düşük → en yüksek)', yl: 'İstihdam payında değişim', h: 300 });
+    const c1 = (x) => -5 - 0.03 * x + 0.0029 * x * x, c2 = (x) => 6 - 0.45 * x + 0.0055 * x * x, c3 = (x) => 12 - 0.42 * x + 0.0032 * x * x;
+    let s = fr.s + L(fr.X(0), fr.Y(0), fr.X(100), fr.Y(0), 'ax0');
+    s += fr.line(smp(x => [x, c1(x)], 0, 100, 40), 'l2') + fr.line(smp(x => [x, c2(x)], 0, 100, 40), 'l1') + fr.line(smp(x => [x, c3(x)], 0, 100, 40), 'l3');
+    s += LEG(70, 30, [['l2', '1979–89'], ['l1', '1989–99'], ['l3', '1999–2007']], 110);
+    return { t: 'Şekil 7-9 · Ücret yüzdeliğine göre istihdam payı değişimi (şematik)', n: '326 ABD mesleği en düşük ücretliden en yüksek ücretliye dizildi. 1979–89\'da istihdam payı ücret arttıkça daha çok arttı. 1989–99 ve 1999–2007\'de U biçimi: en düşük ve en yüksek ücretli mesleklerin payı arttı, ortadakilerin payı düştü. Buna iş piyasasında kutuplaşma (job polarization) denir. Eğriler slayttaki grafiğin biçimini izler; değerler yaklaşık.', svg: SVG(fr.W, fr.H, s) };
+  })();
+  F.routine = (() => {
+    const fr = frame({ x: [0, 4], y: [-2, 3], xt: [], yt: [-2, -1, 0, 1, 2, 3], yl: 'Yıllık istihdam artışı (%)', h: 290, m: { b: 64 } });
+    const data = [['Rutin olmayan', 'el işi', [1.6, 2.2, 1.0]], ['Rutin', 'el işi', [1.0, 0.2, -0.9]], ['Rutin', 'bilişsel', [1.5, 0.0, -0.8]], ['Rutin olmayan', 'bilişsel', [2.8, 1.6, 1.0]]], cls = ['b2', 'b3', 'b1'];
+    let s = fr.s + L(fr.X(0), fr.Y(0), fr.X(4), fr.Y(0), 'ax0');
+    data.forEach((d, k) => { d[2].forEach((v, j) => { const x = fr.X(k + 0.2 + j * 0.2), y0 = fr.Y(0), y1 = fr.Y(v); s += RC(x, Math.min(y0, y1), fr.X(0.18) - fr.X(0), Math.abs(y1 - y0), cls[j], 0); }); s += T(fr.X(k + 0.5), fr.H - 40, d[0], { a: 'middle', c: 'lg' }) + T(fr.X(k + 0.5), fr.H - 24, d[1], { a: 'middle', c: 'lg' }); });
+    s += LEG(70, 26, [['l2', '1983–2000'], ['l3', '2001–07'], ['l1', '2008–14']], 110);
+    return { t: 'Şekil 7-10 · Meslek türüne göre istihdam artışı (yaklaşık)', n: 'Rutin olmayan işler (el işi: temizlik görevlisi, evde bakım; bilişsel: analiz, tıp, teknik meslekler) büyümeyi sürdürdü. Rutin işler (el işi ve bilişsel; çoğu orta ücretli) yavaşladı, 2008–14\'te küçüldü: bunlar bilgisayarla ya da offshoring\'le yerine konabilir. Çubuk boyları slayttaki grafikten yaklaşık okunmuştur.', svg: SVG(fr.W, fr.H, s) };
+  })();
+  // offshoring PPF'i: x = parçalar, y = Ar-Ge
+  function offppf(o) {
+    // eşürünler Y = √(x·y) ailesi (kesişmez): y = Y²/x; PPF çeyrek elips a = 8, b = 7
+    const A = E({ xm: 12, ym: 10, xl: 'Parçalar, Q_C', yl: 'Ar-Ge, Q_R', xt: [], yt: [], h: 340 });
+    const a = 8, b = 7, pA = [a / Math.SQRT2, b / Math.SQRT2], iso = (Y2, c, lab, dy) => A.P(smp(x => [x, Y2 / x], Math.max(Y2 / 9.8, 0.5), 11.8, 60), c) + LAB(A, 11.9, Y2 / 11.8 + (dy == null ? 0.35 : dy), lab, 'tg', 'end');
+    let s = A.s + A.P(ppfE(a, b), 'l5') + iso(pA[0] * pA[1], 'l3 thin', 'Y0', -0.6) + A.D(pA[0], pA[1], 'A', -18, -8) + LAB(A, 0.9, 9.6, 'PPF', 'lg');
+    (o.lines || []).forEach(ln => {
+      const B = ppfAt(a, b, ln.k), xc = (B[1] + ln.k * B[0]) / (2 * ln.k), C = [xc, ln.k * xc];
+      s += A.P([[B[0] - 1.6, B[1] + 1.6 * ln.k], [C[0] + 1.4, C[1] - 1.4 * ln.k]], ln.c) + iso(C[0] * C[1], 'l3' + (ln.thin ? ' thin' : ''), ln.y, ln.dy);
+      s += A.D(B[0], B[1], ln.bl, -20, -8) + A.D(C[0], C[1], ln.cl, 8, -8);
+    });
+    return SVG(A.W, A.H, s);
+  }
+  F.offnt = { t: 'Şekil 7-11 · Firmanın ticaretsiz dengesi', n: 'PPF, firmanın elindeki emek ve sermayeyle yapabileceği parça (Q_C) ve Ar-Ge (Q_R) bileşimleri. Eşürün eğrisi (isoquant): aynı nihai mal miktarını veren bileşimler. Offshoring yoksa firma A\'da üretir ve Y0 kadar nihai mal yapar. A\'daki teğet, parçaların Ar-Ge\'ye göre değerini (P_C/P_R)_A gösterir. Daha yüksek Y1 eşürünü PPF\'in dışında: offshoring olmadan ulaşılamaz.', svg: offppf({}) };
+  F.offeq = { t: 'Şekil 7-12 · Offshoring dengesi', n: 'Dünya göreli fiyatında parçalar yurt içinden ucuz (daha yatık fiyat doğrusu). Firma B\'ye kayar: daha çok Ar-Ge, daha az parça üretir. Ar-Ge faaliyetini ihraç edip parçaları ithal eder ve fiyat doğrusu üzerinde C\'ye ulaşır: Y1 > Y0. Y1 − Y0 offshoring\'den kazançtır. Dünya fiyatı yurt içinden farklı olduğu sürece kazanç HER ZAMAN vardır.', svg: offppf({ lines: [{ k: 0.5, c: 'l1', bl: 'B', cl: 'C', y: 'Y1' }] }) };
+  F.offtotg = { t: 'Şekil 7-13 · Parçaların fiyatı düşer: dış ticaret hadleri kazancı', n: 'Yabancı ülke ihraç ettiği malda (parçalar) verimliliğini artırınca parçaların göreli fiyatı (P_C/P_R)_W1\'den W2\'ye düşer: fiyat doğrusu daha yatık. Firma daha da çok Ar-Ge yapar (B′) ve C′\'ye ulaşır: Y2 > Y1. Yurt içinin dış ticaret hadleri (ihraç fiyatı / ithal fiyatı = P_R/P_C) iyileşti, kazanç büyüdü.', svg: offppf({ lines: [{ k: 0.5, c: 'l5 dsh', bl: 'B', cl: 'C', y: 'Y1', thin: true }, { k: 0.35, c: 'l1', bl: 'B′', cl: 'C′', y: 'Y2' }] }) };
+  F.offtotl = { t: 'Şekil 7-14 · Ar-Ge\'nin fiyatı düşer: dış ticaret hadleri kaybı', n: 'Yabancı ülke YURT İÇİNİN ihraç ettiği hizmette (Ar-Ge) verimliliğini artırırsa Ar-Ge ucuzlar: fiyat doğrusu dikleşir ((P_C/P_R)_W3). Firma Ar-Ge\'yi azaltıp parçayı artırır (B″) ve C″\'ye ulaşır: Y3 < Y1, ama Y3 hâlâ Y0\'dan büyük. Ticaretsiz duruma göre hâlâ kazanç var, ilk offshoring dengesine göre kayıp var (Samuelson\'un uyarısı).', svg: offppf({ lines: [{ k: 0.5, c: 'l5 dsh', bl: 'B', cl: 'C', y: 'Y1', thin: true, dy: 0.75 }, { k: 0.65, c: 'l2', bl: 'B″', cl: 'C″', y: 'Y3' }] }) };
+  F.svc = { t: 'Tablo 7-1 · ABD hizmet ticareti, 2018 (milyon $): seçilmiş kalemler', n: 'Mavi çubuk ihracat, kırmızı ithalat. ABD iş hizmetlerinde (yönetim danışmanlığı, Ar-Ge, finans, fikrî mülkiyet kullanımı) net ihracatçı: toplam özel hizmet ihracatı 805,745, ithalatı 544,347. Sigorta hizmetlerinde ise net ithalatçı.',
+    svg: (() => { const W = 520, rows = [['Yönetim ve danışmanlık', 86868, 47612], ['Ar-Ge ve test', 42555, 34618], ['Finansal hizmetler', 112015, 21545], ['Sigorta', 17466, 53420], ['Seyahat', 214680, 144463], ['Fikrî mülkiyet kullanımı', 128748, 56117]], H = 24 + rows.length * 40, lw = 190, mx = 220000; let s = '';
+      rows.forEach((r, k) => { const y = 14 + k * 40; s += T(lw - 8, y + 18, r[0], { a: 'end', c: 'lg' }) + RC(lw, y + 2, (W - lw - 70) * r[1] / mx, 14, 'b1', 2) + T(lw + (W - lw - 70) * r[1] / mx + 6, y + 13, r[1].toLocaleString('en-US'), { c: 'tk' }) + RC(lw, y + 18, (W - lw - 70) * r[2] / mx, 14, 'b2', 2) + T(lw + (W - lw - 70) * r[2] / mx + 6, y + 29, r[2].toLocaleString('en-US'), { c: 'tk' }); });
+      return SVG(W, H, s); })() };
+
+  /* ---------- Bölüm 8 ---------- */
+  F.surplus = (() => {
+    const W = 520, H = 290; let s = '';
+    const pan = (ox, dem) => {
+      const X = (v) => ox + 30 + v * 21, Y = (v) => 240 - v * 21; let t = AR(ox + 30, 240, ox + 30, 20, 'ax', 7) + AR(ox + 30, 240, ox + 250, 240, 'ax', 7) + T(ox + 36, 30, 'Fiyat', { c: 'lb' }) + T(ox + 250, 272, 'Miktar', { a: 'end', c: 'lb' });
+      if (dem) { t += PG([[X(0), Y(10)], [X(0), Y(5)], [X(5), Y(5)]], 'shg') + PL([[X(0), Y(10)], [X(10), Y(0)]], 'l1') + PL([[X(0), Y(5)], [X(5), Y(5)]], 'gd') + T(X(1.4), Y(6.5), 'CS', { c: 'hd' }) + T(X(9.4), Y(1.2), 'D', { c: 'tp' }) + T(ox + 24, Y(5) + 4, 'P1', { a: 'end', c: 'tk' }) + CI(X(2), Y(8), 4, 'pt') + T(X(2) + 8, Y(8) - 6, 'D2: P2 öder', { c: 'lg' }); }
+      else { t += PG([[X(0), Y(1)], [X(0), Y(6)], [X(5), Y(6)]], 'b0') + PL([[X(0), Y(1)], [X(9), Y(10)]], 'l3') + PL([[X(0), Y(6)], [X(5), Y(6)]], 'gd') + T(X(1.2), Y(4.6), 'PS', { c: 'hd' }) + T(X(8.6), Y(9.6), 'S', { c: 'tg' }) + T(ox + 24, Y(6) + 4, 'P1', { a: 'end', c: 'tk' }) + CI(X(2), Y(3), 4, 'pt') + T(X(2) + 8, Y(3) + 16, 'S0: maliyeti P0', { c: 'lg' }); }
+      return t;
+    };
+    s += pan(0, true) + pan(262, false);
+    return { t: 'Şekil 8-1 · Tüketici artığı ve üretici artığı', n: '(a) Tüketici artığı (CS): talep eğrisinin altı, fiyatın üstü. D2. birimi alan tüketici P2 ödemeye razıydı ama P1 öder; aradaki fark onun artığı. (b) Üretici artığı (PS): fiyatın altı, arz eğrisinin üstü. S0. birimin marjinal maliyeti P0 ama P1\'e satılır. PS sektördeki sabit faktörlerin getirisidir.', svg: SVG(W, H, s) };
+  })();
+  // küçük ülke piyasası: D: P = 10 − Q, S: P = 1 + Q (Q ≥ 0); otarşi P_A = 5.5
+  function mkt(o) {
+    const A = E({ w: 300, h: 320, xm: 10, ym: 10, xl: 'Miktar', yl: 'Fiyat', xt: o.xt || [], yt: o.yt || [], m: { l: 46, r: 16 } });
+    let s = A.s;
+    (o.areas || []).forEach(ar => { s += AREA(A, ar[0], ar[1]) + (ar[2] ? LAB(A, ar[3][0], ar[3][1], ar[2], 'hd', 'middle') : ''); });
+    s += A.P([[0, 10], [9.6, 0.4]], 'l1') + A.P([[0, 1], [8.8, 9.8]], 'l3') + LAB(A, 9.5, 1.3, 'D', 'tp', 'end') + LAB(A, 8.6, 9.6, 'S', 'tg', 'end');
+    return { A, s };
+  }
+  function mpanel(o) {
+    const A = E({ w: 220, h: 320, xm: 9, ym: 10, xl: 'İthalat', yl: '', xt: o.xt || [], yt: [], m: { l: 20, r: 18 } });
+    let s = A.s + (o.noM ? '' : A.P([[0, 5.5], [9, 1]], 'l1') + LAB(A, 8.8, 1.6, 'M', 'tp', 'end'));
+    (o.areas || []).forEach(ar => { s += AREA(A, ar[0], ar[1]) + (ar[2] ? LAB(A, ar[3][0], ar[3][1], ar[2], 'hd', 'middle') : ''); });
+    (o.lines || []).forEach(ln => { s += A.P(ln[0], ln[1]) + (ln[2] ? LAB(A, ln[3][0], ln[3][1], ln[2], ln[4] || 'lg', 'end') : ''); });
+    (o.pts || []).forEach(p => { s += A.D(p[0], p[1], p[2], p[3], p[4]); });
+    return { A, s };
+  }
+  const two = (a, b) => `<svg viewBox="0 0 520 320" xmlns="http://www.w3.org/2000/svg" focusable="false"><g>${a}</g><g transform="translate(300 0)">${b}</g></svg>`;
+  F.gft = (() => {
+    const L1 = mkt({ xt: [[2, 'S1'], [4.5, 'Q0'], [7, 'D1']], yt: [[5.5, 'P_A'], [3, 'P_W']], areas: [[[[0, 5.5], [4.5, 5.5], [2, 3], [0, 3]], 'b0', 'b', [1.6, 4.1]], [[[4.5, 5.5], [7, 3], [2, 3]], 'shg', 'd', [4.5, 3.8]]] });
+    let a = L1.s + L(L1.A.X(0), L1.A.Y(3), L1.A.X(9.6), L1.A.Y(3), 'l2') + L1.A.D(4.5, 5.5, 'A', 8, -6) + L1.A.D(2, 3, '', 0, 0) + L1.A.D(7, 3, '', 0, 0);
+    const R1 = mpanel({ xt: [[5, 'M1']], pts: [[0, 5.5, 'A′', 8, -4], [5, 3, 'B', 8, -6]], lines: [[[[0, 3], [5, 3]], 'gd']] });
+    return { t: 'Şekil 8-2 ve 8-3 · Serbest ticaretten kazanç ve ithalat talebi', n: 'Ticaretsiz denge A (fiyat P_A). Dünya fiyatı P_W daha düşük: talep D1\'e çıkar, yurt içi arz S1\'e iner, fark ithal edilir: M1 = D1 − S1. Tüketici artığı (b + d) artar, üretici artığı b azalır: net kazanç d. Sağda ithalat talebi eğrisi M: P_A\'da ithalat sıfır (A′), P_W\'de M1 (B). Not: küçük ülke dünya fiyatını etkileyemez (fiyat alıcı).', svg: two(a, R1.s) };
+  })();
+  F.tsmall = (() => {
+    const t1 = 3, t2 = 4.5, S1 = 2, S2 = 3.5, D1 = 7, D2 = 5.5;
+    const L1 = mkt({ xt: [[S1, 'S1'], [S2, 'S2'], [D2, 'D2'], [D1, 'D1']], yt: [[t2, 'P_W + t'], [t1, 'P_W']], areas: [[[[0, t2], [S2, t2], [S1, t1], [0, t1]], 'b0', 'a', [1.2, 3.75]], [[[S1, t1], [S2, t2], [S2, t1]], 'wd2', 'b', [3.0, 3.35]], [[[S2, t1], [S2, t2], [D2, t2], [D2, t1]], 'shg', 'c', [4.5, 3.75]], [[[D2, t1], [D2, t2], [D1, t1]], 'wd2', 'd', [6.0, 3.35]]] });
+    let a = L1.s + L(L1.A.X(0), L1.A.Y(t1), L1.A.X(9.6), L1.A.Y(t1), 'l2') + L(L1.A.X(0), L1.A.Y(t2), L1.A.X(9.6), L1.A.Y(t2), 'l2 dsh');
+    const R1 = mpanel({ xt: [[2, 'M2'], [5, 'M1']], areas: [[[[2, 3], [2, 4.5], [5, 3]], 'wd2', 'b+d', [3.0, 3.4]]], lines: [[[[0, 3], [9, 3]], 'l2', 'X*', [9, 2.6], 'tb'], [[[0, 4.5], [9, 4.5]], 'l2 dsh', 'X* + t', [9, 4.9], 'tb']], pts: [[5, 3, 'B', 6, 16], [2, 4.5, 'C', 6, -8]] });
+    return { t: 'Şekil 8-4 ve 8-5 · Küçük ülkede tarife', n: 't tarifesi ithal fiyatını P_W\'den P_W + t\'ye, yurt içi fiyatı da aynı miktarda yükseltir. Arz S1 → S2 artar, talep D1 → D2 azalır, ithalat M1 → M2 düşer (B → C). Tüketici artığı −(a + b + c + d), üretici artığı +a, devlet geliri +c (= t × M2). Net: −(b + d), ölü ağırlık kaybı. b: üretim kaybı (dünya fiyatının üstündeki maliyetle üretim). d: tüketim kaybı (artık alınamayan birimler). Küçük ülkede dış ticaret hadleri kazancı yok.', svg: two(a, R1.s) };
+  })();
+  F.xsupply = (() => {
+    const A = E({ w: 300, h: 320, xm: 10, ym: 10, xl: 'Miktar', yl: 'Fiyat', xt: [[3, 'D*1'], [4.5, ''], [6, 'S*1']], yt: [[5.5, 'P_A*'], [7, 'P_W']], m: { l: 46, r: 16 } });
+    let a = A.s + A.P([[0, 10], [9.6, 0.4]], 'l1') + A.P([[0, 1], [8.8, 9.8]], 'l3') + LAB(A, 9.5, 1.3, 'D*', 'tp', 'end') + LAB(A, 8.6, 9.6, 'S*', 'tg', 'end');
+    a += L(A.X(0), A.Y(7), A.X(9.6), A.Y(7), 'l2') + A.D(4.5, 5.5, 'A*', 8, 8) + A.D(3, 7, '', 0, 0) + A.D(6, 7, '', 0, 0) + AR(A.X(3.2), A.Y(7.6), A.X(5.8), A.Y(7.6), 'ar2', 6) + LAB(A, 4.5, 8.1, 'X*1', 'tb', 'middle');
+    const R1 = mpanel({ noM: true, xt: [[3, 'X*1']], lines: [[[[0, 5.5], [8.6, 9.8]], 'l3', 'X*', [8.6, 9.4], 'tg'], [[[0, 7], [3, 7]], 'gd']], pts: [[0, 5.5, 'A*', 8, 14], [3, 7, 'B*', 8, -6]] });
+    return { t: 'Şekil 8-6 · Yabancı ülkenin ihracat arzı', n: 'Yabancı ülkenin (ör. Çin) ticaretsiz fiyatı P_A*. Dünya fiyatı P_W daha yüksekse yabancı arz (S*1) talebi (D*1) aşar ve fark ihraç edilir: X*1 = S*1 − D*1. A* ile B*\'yı birleştiren yukarı eğimli eğri ihracat arzı X*. Büyük ülke (ör. ABD) bu eğri üzerinde fiyatı etkileyebilir; küçük ülke için X* yataydır.', svg: two(a, R1.s) };
+  })();
+  F.tlarge = (() => {
+    // ev ülkesi: P_W = 3.5 → tarifeyle yurt içi P*+t = 4.4, yabancı fiyat P* = 2.9 (t = 1.5)
+    const pw = 3.5, ph = 4.4, pf = 2.9, S1 = 2.5, S2 = 3.4, D1 = 6.5, D2 = 5.6;
+    const L1 = mkt({ xt: [[S1, 'S1'], [S2, 'S2'], [D2, 'D2'], [D1, 'D1']], yt: [[ph, 'P* + t'], [pw, 'P_W'], [pf, 'P*']], areas: [[[[0, ph], [S2, ph], [S1, pw], [0, pw]], 'b0', 'a', [1.2, 3.95]], [[[S1, pw], [S2, ph], [S2, pw]], 'wd2', 'b', [3.15, 3.75]], [[[S2, pw], [S2, ph], [D2, ph], [D2, pw]], 'shg', 'c', [4.5, 3.95]], [[[D2, pw], [D2, ph], [D1, pw]], 'wd2', 'd', [5.9, 3.75]], [[[S2, pf], [S2, pw], [D2, pw], [D2, pf]], 'sh', 'e', [4.5, 3.15]]] });
+    let a = L1.s + L(L1.A.X(0), L1.A.Y(pw), L1.A.X(9.6), L1.A.Y(pw), 'l2') + L(L1.A.X(0), L1.A.Y(ph), L1.A.X(9.6), L1.A.Y(ph), 'l2 dsh') + L(L1.A.X(0), L1.A.Y(pf), L1.A.X(9.6), L1.A.Y(pf), 'gd');
+    const R1 = mpanel({ xt: [[2.2, 'M2'], [4, 'M1']], areas: [[[[2.2, pw], [2.2, ph], [4, pw]], 'wd2', '', [0, 0]], [[[0, pf], [2.2, pf], [2.2, pw], [0, pw]], 'sh', 'e', [1.1, 3.15]], [[[2.2, pf], [2.2, pw], [4, pw]], 'wd2', 'f', [2.8, 3.15]]], lines: [[[[0, 2.167], [9, 5.167]], 'l3', 'X*', [9, 5.5], 'tg'], [[[0, 3.667], [9, 6.667]], 'l3 dsh', 'X* + t', [8.6, 7.1], 'tg']], pts: [[4, pw, 'B*', 4, 18], [2.2, ph, 'C', 6, -8]] });
+    return { t: 'Şekil 8-7 · Büyük ülkede tarife', n: 'Tarife ihracat arzını X*\'ten X* + t\'ye kaydırır. Büyük ülkenin ithalatı azalınca yabancı ihracatçı fiyatını P*\'a indirir; yurt içi fiyat P* + t\'ye çıkar, yani tarifenin tamamı kadar değil. Yurt içinde: tüketici −(a + b + c + d), üretici +a, devlet geliri +(c + e). Net: e − (b + d). e dış ticaret hadleri kazancı (ithal malını daha ucuza almak). Yabancı ülke (e + f) kaybeder; dünya refahı (b + d + f) kadar düşer.', svg: two(a, R1.s) };
+  })();
+  F.optimal = (() => {
+    const fr = frame({ x: [0, 10], y: [0, 10], xt: [], yt: [], xl: 'İthalat tarifesi', yl: 'Ev ülkesinin refahı', h: 280 });
+    const wf = (t) => t <= 8 ? 5 + 2.2 * t - 0.42 * t * t - 0.0 : 0;
+    let s = fr.s + fr.line(smp(t => [t, Math.max(1.2, 5 + 1.9 * t - 0.36 * t * t)], 0, 7.6, 60), 'l1') + fr.line([[7.6, Math.max(1.2, 5 + 1.9 * 7.6 - 0.36 * 7.6 * 7.6)], [9.6, 1.2]], 'l1') + L(fr.X(0), fr.Y(5), fr.X(9.6), fr.Y(5), 'gd');
+    const tc = 1.9 / 0.72, wc = 5 + 1.9 * tc - 0.36 * tc * tc, tb = 1.9 / 0.36;
+    s += CI(fr.X(0), fr.Y(5), 5, 'pt') + T(fr.X(0) + 8, fr.Y(5) + 18, 'B (serbest ticaret)', { c: 'hd' }) + CI(fr.X(tc), fr.Y(wc), 5, 'ptp') + T(fr.X(tc), fr.Y(wc) - 12, 'C: optimal tarife', { a: 'middle', c: 'tp' }) + CI(fr.X(tb), fr.Y(5), 5, 'pt') + T(fr.X(tb) + 8, fr.Y(5) - 10, 'B′', { c: 'hd' }) + CI(fr.X(6.82), fr.Y(1.2), 5, 'pt') + T(fr.X(6.82), fr.Y(1.2) - 12, 'A: yasaklayıcı tarife (ticaretsiz düzey)', { a: 'middle', c: 'hd' });
+    s += T(fr.X(1.2), fr.Y(8.6), 'e > b + d', { c: 'tg' }) + T(fr.X(7.4), fr.Y(3.4), 'e < b + d', { c: 'tb' });
+    return { t: 'Şekil 8-8 · Büyük ülkede tarife ve refah', n: 'Küçük bir tarife büyük ülkenin refahını artırır, çünkü dış ticaret hadleri kazancı (e) ölü ağırlık kaybından (b + d) büyüktür. Refah optimal tarifeye (C) kadar artar, sonra düşer. Tarife B′\'den büyükse refah serbest ticaretin altına iner; ithalatı sıfırlayan yasaklayıcı tarifede ticaretsiz düzeye (A) iner. Optimal tarife = 1 / E*_X (yabancı ihracat arzının esnekliği). Küçük ülke için optimal tarife sıfır.', svg: SVG(fr.W, fr.H, s) };
+  })();
+  F.quota = (() => {
+    const t1 = 3, t2 = 4.5, S1 = 2, S2 = 3.5, D1 = 7, D2 = 5.5;
+    const L1 = mkt({ xt: [[S1, 'S1'], [S2, 'S2'], [D2, 'D2'], [D1, 'D1']], yt: [[t2, 'P2'], [t1, 'P_W']], areas: [[[[0, t2], [S2, t2], [S1, t1], [0, t1]], 'b0', 'a', [1.2, 3.75]], [[[S1, t1], [S2, t2], [S2, t1]], 'wd2', 'b', [3.0, 3.35]], [[[S2, t1], [S2, t2], [D2, t2], [D2, t1]], 'sh', 'c', [4.5, 3.75]], [[[D2, t1], [D2, t2], [D1, t1]], 'wd2', 'd', [6.0, 3.35]]] });
+    let a = L1.s + L(L1.A.X(0), L1.A.Y(t1), L1.A.X(9.6), L1.A.Y(t1), 'l2') + L(L1.A.X(0), L1.A.Y(t2), L1.A.X(9.6), L1.A.Y(t2), 'gd');
+    const R1 = mpanel({ xt: [[2, 'M2 (kota)'], [5, 'M1']], areas: [[[[0, 3], [0, 4.5], [2, 4.5], [2, 3]], 'sh', 'c', [1, 3.75]], [[[2, 3], [2, 4.5], [5, 3]], 'wd2', 'b+d', [3.0, 3.4]]], lines: [[[[0, 3], [9, 3]], 'l2', 'X*', [9, 2.6], 'tb'], [[[2, 0], [2, 9.5]], 'l2', 'kota', [2.1, 9.4], 'tb']], pts: [[5, 3, 'B', 6, 16], [2, 4.5, 'C', 6, -8]] });
+    return { t: 'Şekil 8-9 · Küçük ülkede ithalat kotası', n: 'Kota ithalatı M2 ile sınırlar; ithalat talebi M2\'de dikey kota çizgisini keser ve yurt içi fiyat P2\'ye çıkar. P2 − P_W farkı, aynı ithalatı veren "eşdeğer tarife" gibi. Fark c alanında: tarifede c devlet geliridir, kotada c ==kota rantı==: ithalat iznini (lisansı) kim tutuyorsa onun kazancı. Net kayıp, rantı kimin aldığına bağlı: yurt içi firmalar ya da açık artırmada devlet alırsa −(b + d); rant kollama ya da "gönüllü" ihracat kısıtlamasında (VER) −(b + c + d).', svg: two(a, R1.s) };
+  })();
+
+  F.adthreat = (() => {
+    const t1 = 3, t2 = 4.5, S1 = 2, S2 = 3.5, D1 = 7, D2 = 5.5;
+    const L1 = mkt({ xt: [[S1, 'S1'], [S2, 'S2'], [D2, 'D2'], [D1, 'D1']], yt: [[t2, 'P2'], [t1, 'P1']], areas: [[[[0, t2], [S2, t2], [S1, t1], [0, t1]], 'b0', 'a', [1.2, 3.75]], [[[S1, t1], [S2, t2], [S2, t1]], 'wd2', 'b', [3.0, 3.35]], [[[S2, t1], [S2, t2], [D2, t2], [D2, t1]], 'wd2', 'c', [4.5, 3.75]], [[[D2, t1], [D2, t2], [D1, t1]], 'wd2', 'd', [6.0, 3.35]]] });
+    let a = L1.s + L(L1.A.X(0), L1.A.Y(t1), L1.A.X(9.6), L1.A.Y(t1), 'l2') + L(L1.A.X(0), L1.A.Y(t2), L1.A.X(9.6), L1.A.Y(t2), 'l2 dsh');
+    const R1 = mpanel({ xt: [[2, 'M2'], [5, 'M1']], areas: [[[[0, 3], [0, 4.5], [2, 4.5], [2, 3]], 'wd2', 'c', [1, 3.75]], [[[2, 3], [2, 4.5], [5, 3]], 'wd2', 'b+d', [3.0, 3.4]]], lines: [[[[0, 3], [9, 3]], 'l2', 'X*1', [9, 2.6], 'tb'], [[[0, 4.5], [9, 4.5]], 'l2 dsh', 'X*2', [9, 4.9], 'tb']], pts: [[5, 3, 'B', 6, 16], [2, 4.5, 'C', 6, -8]] });
+    return { t: 'Şekil 9-9 · Vergi tehdidinin bedeli', n: 'Damping suçlaması yabancı firmaları, vergi konmadan, fiyatı P1\'den P2\'ye çıkarmaya itebilir (ihracat arzı X*1\'den X*2\'ye). Yurt içi tüketici −(a + b + c + d), üretici +a. Vergi uygulanmadığı için c alanı devlete değil yabancı firmalara gider. Net kayıp (b + c + d): kırmızı alanlar.', svg: two(a, R1.s) };
+  })();
+  /* ---------- Bölüm 9 ---------- */
+  // yurt içi tekel: D: P = 10 − Q, MR = 10 − 2Q, MC: P = 1 + 0.8Q
+  function hmono() {
+    const A = E({ xm: 10, ym: 10, xl: 'Miktar', yl: 'Fiyat', xt: [], yt: [], h: 330 });
+    let s = A.s + lin(A, 10, 1, 10, 10, 'l1') + lin(A, 10, 2, 10, 10, 'l4 dsh') + A.P([[0, 1], [10, 9]], 'l3');
+    s += LAB(A, 9.6, 1.0, 'D', 'tp', 'end') + LAB(A, 5.4, 0.5, 'MR', 'tb') + LAB(A, 9.9, 8.3, 'MC', 'tg', 'end');
+    return { A, s };
+  }
+  F.hm1 = (() => {
+    const { A, s: s0 } = hmono(); const qm = 9 / 2.8, pm = 10 - qm, qc = 5, pc = 5;
+    let s = s0 + HL(A, pm, qm, 'P_M') + VL(A, qm, pm, 'Q_M') + HL(A, pc, qc, 'P_C') + VL(A, qc, pc, 'Q_C') + A.D(qm, pm, 'A') + A.D(qc, pc, 'B', 8, -8) + A.D(qm, 10 - 2 * qm, '', 0, 0);
+    return { t: 'Şekil 9-1 · Ticaretsiz denge: yurt içi tekel', n: 'Ticaret yokken tekel MR = MC olan Q_M\'yi üretir ve talep eğrisinden P_M fiyatını alır (A). Tam rekabette sektör arzı MC olurdu ve denge talebin arzı kestiği B olurdu (Q_C, P_C). Tekel miktarı kısıp fiyatı yükseltir.', svg: SVG(A.W, A.H, s) };
+  })();
+  F.hm2 = (() => {
+    const { A, s: s0 } = hmono(); const pw = 3.4, s1 = (pw - 1) / 0.8, d1 = 10 - pw;
+    let s = s0 + L(A.X(0), A.Y(pw), A.X(9.8), A.Y(pw), 'l2') + LAB(A, 9.8, pw + 0.4, 'X* = MR*', 'tb', 'end') + VL(A, s1, pw, 'S1') + VL(A, d1, pw, 'D1') + A.D(s1, pw, 'B', -8, -10) + AR(A.X(s1 + 0.15), A.Y(pw - 0.6), A.X(d1 - 0.15), A.Y(pw - 0.6), 'ar2', 6) + LAB(A, (s1 + d1) / 2, pw - 1.2, 'M1 = D1 − S1', 'tb', 'middle');
+    return { t: 'Şekil 9-2 · Serbest ticarette yurt içi tekel', n: 'Küçük ülkede sabit dünya fiyatı P_W\'de yabancı ihracat arzı X* yataydır. Tekel P_W\'nin üstüne çıkarsa bütün müşterilerini ithalata kaptırır: X* onun talep eğrisi ve marjinal geliri (MR*) olur. MR* = MC olan B\'de S1 üretir; tüketiciler D1 ister, fark ithal edilir. Fiyat = MC: tam rekabetle aynı sonuç. İthalat rekabeti tekelin piyasa gücünü yok eder.', svg: SVG(A.W, A.H, s) };
+  })();
+  F.hm3 = (() => {
+    const { A, s: s0 } = hmono(); const pw = 3.4, t = 1.2, s1 = (pw - 1) / 0.8, s2 = (pw + t - 1) / 0.8, d1 = 10 - pw, d2 = 10 - pw - t;
+    let s = AREA(A, [[0, pw + t], [s2, pw + t], [s1, pw], [0, pw]], 'b0') + AREA(A, [[s1, pw], [s2, pw + t], [s2, pw]], 'wd2') + AREA(A, [[s2, pw], [s2, pw + t], [d2, pw + t], [d2, pw]], 'shg') + AREA(A, [[d2, pw], [d2, pw + t], [d1, pw]], 'wd2') + s0;
+    s += L(A.X(0), A.Y(pw), A.X(9.8), A.Y(pw), 'l2') + L(A.X(0), A.Y(pw + t), A.X(9.8), A.Y(pw + t), 'l2 dsh') + LAB(A, 9.8, pw + t + 0.4, 'X* + t', 'tb', 'end') + LAB(A, 9.8, pw - 0.5, 'X*', 'tb', 'end');
+    s += LAB(A, 1.2, pw + 0.45, 'a', 'hd') + LAB(A, s2 - 0.35, pw + 0.3, 'b', 'hd') + LAB(A, (s2 + d2) / 2, pw + 0.45, 'c', 'hd', 'middle') + LAB(A, d2 + 0.3, pw + 0.3, 'd', 'hd') + A.D(s1, pw, 'B', -8, 18) + A.D(s2, pw + t, 'C', -16, -8);
+    s += T(A.X(0) - 8, A.Y(pw) + 4, 'P_W', { a: 'end', c: 'tk' }) + T(A.X(0) - 8, A.Y(pw + t) + 4, 'P_W + t', { a: 'end', c: 'tk' });
+    return { t: 'Şekil 9-3 · Yurt içi tekelde tarife', n: 'Tarifeyle yabancılar P_W + t istemek zorunda; tekel de fiyatı P_W + t\'ye çıkarabilir ama daha fazlasına değil (yoksa müşteriler ithalata gider). Yine fiyat = MC olan C\'de üretir: tam rekabetteki tarifeyle aynı sonuç. Tüketici −(a + b + c + d), üretici +a, devlet +c; net −(b + d).', svg: SVG(A.W, A.H, s) };
+  })();
+  F.hm4 = (() => {
+    const { A, s: s0 } = hmono(); const pw = 3.4, t = 1.2, m2 = (10 - pw - t) - (pw + t - 1) / 0.8;
+    // kota M2 = D2 − S2; kalan talep D − M2: P = (10 − M2) − Q, MR = (10 − M2) − 2Q; MR = MC → (10 − M2) − 2Q = 1 + 0.8Q
+    const a2 = 10 - m2, qe = (a2 - 1) / 2.8, pe = a2 - qe;
+    let s = s0 + lin(A, a2, 1, 10, 10, 'l1 dsh') + lin(A, a2, 2, 10, 10, 'l4 thin') + L(A.X(0), A.Y(pw), A.X(9.8), A.Y(pw), 'l2') + L(A.X(0), A.Y(pw + t), A.X(9.8), A.Y(pw + t), 'gd');
+    s += HL(A, pe, qe, 'P3') + VL(A, qe, pe) + A.D(qe, pe, 'E′', 8, -6) + A.D(qe, a2 - 2 * qe, 'E', 8, 14) + LAB(A, a2 - 0.6, 0.9, 'D − M2', 'tp', 'end') + LAB(A, 0.2, pw + t + 0.35, 'P_W + t', 'lg');
+    return { t: 'Şekil 9-4 · Yurt içi tekelde kota', n: 'Tarifedeki ithalat miktarı M2 kota olarak konursa, M2 birim ithal edildikten sonra pazarda yalnız tekel kalır: talebi D − M2 (sola kaymış), marjinal geliri ona ait MR. MR = MC olan E\'de üretir ve D − M2 üzerinden P3 fiyatını koyar. P3 > P_W + t: kota, tekele "korunaklı" bir pazar verir ve piyasa gücünü geri getirir. Tüketici kaybı tarifedekinden büyük, tekelin kârı da büyük. Tekel varken tarife ile kota eşdeğer değildir.', svg: SVG(A.W, A.H, s) };
+  })();
+  F.jcars = (() => {
+    const W = 520, H = 220, y0 = 30, sc = 300 / 8050; let s = '';
+    const seg = [['1980 fiyatı', 5150, 'b0'], ['serbest ticarette artış', 150, 'b3'], ['kalite artışı', 1650, 'b1'], ['kota rantı', 1100, 'b2']];
+    let x = 20; seg.forEach((g, k) => { const w = g[1] * sc; s += RC(x, y0, w, 44, g[2], 0) + (k ? T(x + w / 2, y0 + 52 + k * 18, g[0] + ': ' + g[1].toLocaleString('en-US'), { a: 'middle', c: 'lg' }) : T(x + w / 2, y0 + 28, '5,150 (1980)', { a: 'middle', c: 'hd' })); x += w; });
+    s += T(x + 8, y0 + 28, '8,050 (1985)', { c: 'hd' }) + T(260, 180, 'Artış 2,900 = 150 (serbest ticaret) + 1,650 (kalite) + 1,100 (kota rantı)', { a: 'middle', c: 'hd' });
+    return { t: 'Şekil 9-5 · Japon otomobil ithalatının fiyatı, 1980–85 (VER dönemi)', n: '"Gönüllü" ihracat kısıtlaması (VER) altında ortalama ithal araba fiyatı 5,150 dolardan 8,050 dolara çıktı. 2,900 dolarlık artışın 1,100\'ü Japon üreticilerin kazandığı kota rantı, 1,650\'si kalite artışı (daha ağır, geniş, güçlü arabalar), yalnızca 150\'si serbest ticarette de olacak artış.', svg: SVG(W, H, s) };
+  })();
+  F.fmono = (() => {
+    const A = E({ xm: 10, ym: 10, xl: 'İthalat', yl: 'Fiyat', xt: [], yt: [], h: 330 });
+    // talep P = 10 − Q, MR = 10 − 2Q, MC* = 2, t = 2 → X1 = 4, P1 = 6; X2 = 3, P2 = 7, P3 = 5
+    let s = AREA(A, [[0, 7], [3, 7], [3, 6], [0, 6]], 'shg') + AREA(A, [[0, 6], [3, 6], [3, 5], [0, 5]], 'sh') + AREA(A, [[3, 7], [4, 6], [3, 6]], 'wd2') + A.s;
+    s += lin(A, 10, 1, 10, 10, 'l1') + lin(A, 10, 2, 10, 10, 'l4 dsh') + A.P([[0, 2], [9.8, 2]], 'l3') + A.P([[0, 4], [9.8, 4]], 'l3 dsh');
+    s += HL(A, 7, 3, 'P2') + HL(A, 6, 4, 'P1') + HL(A, 5, 3, 'P3 = P2 − t') + VL(A, 3, 7, 'X2') + VL(A, 4, 6, 'X1') + A.D(3, 7, '') + A.D(4, 6, '');
+    s += LAB(A, 1.4, 6.35, 'c', 'hd') + LAB(A, 1.4, 5.35, 'e', 'hd') + LAB(A, 3.2, 6.25, 'd', 'hd') + LAB(A, 9.8, 2.4, 'MC*', 'tg', 'end') + LAB(A, 9.8, 4.4, 'MC* + t', 'tg', 'end') + LAB(A, 9.0, 0.5, 'D', 'tp', 'end') + LAB(A, 5.3, 0.4, 'MR', 'tb');
+    return { t: 'Şekil 9-7 · Yabancı tekele tarife', n: 'Serbest ticarette yabancı tekel MR = MC* olan X1\'i ihraç eder, fiyat P1. t tarifesi (anti-damping vergisi) marjinal maliyetini MC* + t\'ye çıkarır: ihracat X2\'ye düşer, yurt içi fiyat P2\'ye çıkar, ama tarifenin tamamı kadar değil. Tekelin vergi sonrası eline geçen fiyat P3 = P2 − t düşer: e alanı dış ticaret hadleri kazancı. Tüketici −(c + d), devlet +(c + e): net +(e − d). Küçük tarifede e > d: ev ülkesi kazanır (stratejik ticaret politikası).', svg: SVG(A.W, A.H, s) };
+  })();
+  F.dump = (() => {
+    const A = E({ xm: 10, ym: 10, xl: 'Miktar', yl: 'Fiyat', xt: [], yt: [], h: 330 });
+    // yerel D*: P = 10 − Q, MR* = 10 − 2Q; ihracat fiyatı P = 4; MC*: P = 1 + 0.5Q → Q2: 10 − 2Q = 4 → 3; Q1: 1 + 0.5Q = 4 → 6
+    let s = A.s + lin(A, 10, 1, 10, 10, 'l1') + lin(A, 10, 2, 10, 10, 'l4 dsh') + A.P([[0, 1], [10, 6]], 'l3') + L(A.X(0), A.Y(4), A.X(9.8), A.Y(4), 'l2');
+    s += HL(A, 7, 3, 'P*') + VL(A, 3, 7, 'Q2') + VL(A, 6, 4, 'Q1') + A.D(3, 7, 'yerel fiyat') + A.D(3, 4, 'C', -16, 18) + A.D(6, 4, 'B', 8, -8);
+    s += LAB(A, 9.8, 4.4, 'P = MR (ihracat)', 'tb', 'end') + LAB(A, 9.6, 1.0, 'D*', 'tp', 'end') + LAB(A, 5.3, 0.4, 'MR*', 'tb') + LAB(A, 9.9, 6.3, 'MC*', 'tg', 'end') + T(A.X(0) - 8, A.Y(4) + 4, 'P', { a: 'end', c: 'tk' });
+    s += AR(A.X(3.2), A.Y(2.6), A.X(5.8), A.Y(2.6), 'ar2', 6) + LAB(A, 4.5, 2.0, 'ihracat Q1 − Q2', 'tb', 'middle');
+    return { t: 'Şekil 9-8 · Ayrımcı yabancı tekel (damping)', n: 'Yabancı tekel yerel pazarda eğimli talep D* (marjinal geliri MR*), ihracat pazarında ise P fiyatında yatay talep görür (ihracatta MR = P). Toplam üretim Q1: MC* = MR (B). Yerel satış Q2: MR* = MR (C). Yerelde P*, ihracatta P fiyatı koyar. Kâr koşulu: MR* = MR = MC*. P < P* olduğu için firma damping yapıyor.', svg: SVG(A.W, A.H, s) };
+  })();
+  F.infant = (() => {
+    const pw = 4, t = 1.5;
+    const pan = (fut) => {
+      const A = E({ w: 260, h: 320, xm: 10, ym: 10, xl: 'Miktar', yl: 'Fiyat', xt: fut ? [[3.8, 'S3']] : [[3, 'S1'], [4.5, 'S2']], yt: fut ? [[pw, 'P_W']] : [[pw + t, 'P_W+t'], [pw, 'P_W']], m: { l: 50, r: 14 } });
+      let s = A.s + (fut ? A.P([[0, 0.2], [9.6, 9.8]], 'l3') + LAB(A, 9.4, 9.6, 'S′ = MC′', 'tg', 'end') : A.P([[0, 1], [9, 10]], 'l3') + LAB(A, 8.8, 9.6, 'S = MC', 'tg', 'end'));
+      if (!fut) {
+        s += A.P(smp(q => [q, 3 + 9 / q + 0.12 * q], 1.6, 9.6, 50).filter(p => p[1] <= 10), 'l5') + LAB(A, 9.6, 3 + 9 / 9.6 + 1.6, 'AC', 'lg', 'end');
+        s += AREA(A, [[3, pw], [4.5, pw + t], [4.5, pw]], 'wd2') + L(A.X(0), A.Y(pw), A.X(9.8), A.Y(pw), 'l2') + L(A.X(0), A.Y(pw + t), A.X(9.8), A.Y(pw + t), 'l2 dsh') + A.D(3, pw, '', 0, 0) + A.D(4.5, pw + t, '', 0, 0) + LAB(A, 3.9, pw + 0.3, 'b', 'hd');
+      } else {
+        s += A.P(smp(q => [q, 1.2 + 6 / q + 0.08 * q], 1.2, 9.6, 50).filter(p => p[1] <= 10), 'l5') + LAB(A, 9.6, 1.2 + 6 / 9.6 + 1.3, 'AC′', 'lg', 'end');
+        s += AREA(A, [[0, pw], [0, 0.2], [3.8, pw]], 'shg') + L(A.X(0), A.Y(pw), A.X(9.8), A.Y(pw), 'l2') + A.D(3.8, pw, '', 0, 0) + LAB(A, 0.6, 3.1, 'e', 'hd');
+      }
+      return A.s ? s : s;
+    };
+    return { t: 'Şekil 9-10 · Bebek endüstri korumacılığı', n: '(a) Bugün: dünya fiyatında P_W = MC olan S1\'de üretim yapılırdı, ama P_W ortalama maliyetin altında: sektör zarar edip kapanırdı. Tarife fiyatı P_W + t\'ye çıkarır, sektör S2\'de üretip ayakta kalır; bedeli (b + d) ölü ağırlık kaybı (burada b gösterildi). (b) Gelecek: bugün üretmek öğrenmeyle maliyetleri düşürür (MC′, ortalama maliyet AC′); firma korumasız P_W\'de S3 üretir ve üretici artığı e kazanır. Koruma, gelecekteki e bugünkü kayıptan büyükse haklı.', svg: `<svg viewBox="0 0 520 320" xmlns="http://www.w3.org/2000/svg" focusable="false"><g>${pan(false)}</g><g transform="translate(260 0)">${pan(true)}</g><text x="130" y="14" text-anchor="middle" class="hd">(a) Bugün</text><text x="390" y="14" text-anchor="middle" class="hd">(b) Gelecek</text></svg>` };
+  })();
+  F.brazil = { t: 'Tablo 9-1 · Brezilya\'da bilgisayar fiyatı / ABD fiyatı (%)', n: 'Brezilya kişisel bilgisayar ithalatını yasakladı. Brezilya fiyatı ABD\'ninkinin 1984\'te %189\'u, 1988\'de hâlâ %127\'si: fark (teknoloji açığı) hiç kapanmadı. Brezilya korumasız rekabetçi fiyata hiç ulaşamadı: bebek endüstri koruması başarısız. Net kayıp 1986\'da 164 milyon dolar (GSYH\'nin %0.06\'sı).',
+    svg: hbars([['1984', 189, 'b2'], ['1985', 159, 'b2'], ['1986', 143, 'b2'], ['1987', 119, 'b2'], ['1988', 127, 'b2']], { lw: 80, rh: 30, max: 200, unit: '%', cap: '100 = ABD fiyatıyla aynı' }) };
+  F.chinamk = { t: 'Şekil 9-12 · Çin\'de otomobil firmalarının kâr marjları, 1995–2001 (yaklaşık)', n: 'Marj = fiyatın marjinal maliyetin üstündeki yüzdesi. En yüksek marjı Şanghay\'da yerel tekeli olan Shanghai Volkswagen koydu (yaklaşık %43); öteki firmalar yaklaşık %7–18. Kota yerel tekel varken fiyatı çok yükseltir: Şanghay pazarında fiyatlar 1995–2001\'de ortalama %42 yüksekti. Değerler slayttaki grafikten yaklaşık okunmuştur.',
+    svg: hbars([['Shanghai Volkswagen', 43, 'b2'], ['Tianjin Auto Xiali', 18], ['Shanghai GM', 14], ['Guangzhou Peugeot', 14], ['Beijing Jeep', 13], ['Chang\'an Suzuki', 12], ['Guangzhou Honda', 8], ['Dongfeng Citroen', 7]], { lw: 170, rh: 24, max: 50, unit: '%' }) };
+
   root.FIGS = F;
 })(typeof window !== 'undefined' ? window : globalThis);

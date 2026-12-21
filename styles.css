@@ -574,3 +574,7 @@ ol.steps, ul.steps { display: grid; gap: 8px; margin: 0; padding-left: 1.3em; co
 .tbl, .panel > p, .prose > p { position: relative; }
 /* Konu kartı ve formül kağıdındaki tablolarda uzun açıklamalar alt satıra geçsin */
 .prose .tbl th, .prose .tbl td { white-space: normal; min-width: 4.5em; vertical-align: top; }
+
+/* Final konusu etiketi (Bölüm 6–9) */
+.tag-final { display: inline-flex; align-items: center; padding: 1px 8px; border-radius: 99px; font: 700 .68rem/1.5 var(--f-mono); letter-spacing: .06em; text-transform: uppercase; background: var(--bad-soft); color: var(--bad); vertical-align: middle; white-space: nowrap; }
+.tag-final.sm { font-size: .6rem; padding: 0 6px; margin-left: 4px; }

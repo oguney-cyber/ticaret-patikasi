@@ -572,6 +572,142 @@
     };
   };
 
+
+  /* ---------- FİNAL: Bölüm 6–9 ---------- */
+  // diğer şıklar: W = [[değer, neden], ...]
+  const whyF = (opts, W, fmt) => { const m = {}; W.forEach(w => { if (w[0] != null && isFinite(w[0])) { const s = fmt(w[0]); if (!(s in m)) m[s] = w[1]; } }); return '\n\n**Diğer şıklar neden yanlış?**\n' + opts.slice(1).map(o => `• ${o}: ${m[o] || 'hiçbir doğru adım bu sayıyı vermez; dikkatsiz okumaya karşı konmuş yakın bir sayı.'}`).join('\n'); };
+  const num = (d) => (x) => g0(x, d);
+  G.irsCost = () => {
+    const FC = pick([100, 120, 150, 200, 240, 300]), MC = pick([5, 8, 10, 12, 15]), Q = pick([10, 20, 25, 30, 40, 50, 60]), ask = R(0, 1);
+    const AC = MC + FC / Q, P = Math.round(AC + R(-3, 4)), prof = (P - AC) * Q;
+    if (!ask) {
+      const W = [[MC, 'marjinal maliyet; sabit maliyetin birim payı eklenmemiş.'], [FC / Q, 'yalnızca birim başına sabit maliyet.'], [FC + MC * Q, 'toplam maliyet; miktara bölünmemiş.']];
+      const opts = nopts(AC, W.map(w => w[0]), 2, { fmt: num(2) });
+      return { en: `A firm has fixed costs of ${FC} dollars and a constant marginal cost of ${MC} dollars. What is its average cost when it produces ${Q} units?`, tr: `Sabit maliyet ${FC}, marjinal maliyet ${MC} dolar, üretim ${Q} birim. Ortalama maliyet kaçtır?`, opts,
+        ex: steps(['Toplam maliyet', `TC = FC + MC·Q = ${FC} + ${MC}·${Q} = ${FC + MC * Q}`], ['Ortalama maliyet', `AC = TC/Q = ${FC + MC * Q} / ${Q} = ${g0(AC)}`]) + `\n\nÜretim arttıkça FC/Q küçülür ve AC, MC'ye (${MC}) yaklaşır: ölçeğe göre artan getiri.` + whyF(opts, W, num(2)) };
+    }
+    const W = [[(P - MC) * Q, 'fiyattan ortalama yerine marjinal maliyet çıkarılmış: sabit maliyet unutulmuş.'], [P * Q, 'toplam gelir; maliyet düşülmemiş.'], [-prof, 'işaret ters.']];
+    const opts = nopts(prof, W.map(w => w[0]), 1, { fmt: num(1) });
+    return { en: `A firm has fixed costs of ${FC} dollars and a constant marginal cost of ${MC} dollars. It sells ${Q} units at a price of ${P} dollars. What is its profit?`, tr: `Sabit maliyet ${FC}, MC ${MC}; ${Q} birim ${P} dolardan satılıyor. Kâr kaçtır?`, opts,
+      ex: steps(['Ortalama maliyet', `AC = ${MC} + ${FC}/${Q} = ${g0(AC)}`], ['Kâr', `(P − AC)·Q = (${P} − ${g0(AC)})·${Q} = ${g0(prof, 1)}`]) + `\n\n${prof > 0 ? 'Fiyat AC\'nin üstünde: tekel kârı var, uzun dönemde giriş çeker.' : 'Fiyat AC\'nin altında: zarar var, uzun dönemde bazı firmalar çıkar.'}` + whyF(opts, W, num(1)) };
+  };
+  G.mcVariety = () => {
+    const NA = R(8, 20), NT = R(Math.ceil(NA / 2) + 1, NA - 1);
+    const W = [[NT, 'yalnızca yurt içi firmalar sayılmış; tüketici iki ülkeden seçer.'], [2 * NA, 'hiç firma çıkmamış sanılmış.'], [NA, 'ticaretten önceki sayı.']];
+    const opts = nopts(2 * NT, W.map(w => w[0]), 0, { fmt: num(0) });
+    return { en: `Two identical countries each have ${NA} firms in a monopolistically competitive industry before trade. In the long-run equilibrium with trade, each country has ${NT} firms. How many product varieties can consumers in each country buy after trade?`, tr: `Ticaretten önce her ülkede ${NA} firma, sonra her ülkede ${NT} firma. Tüketici kaç çeşit alabilir?`, opts,
+      ex: steps(['İki ülkenin firmaları', `Tüketici iki ülkenin firmalarından seçer: 2 × ${NT} = ${2 * NT}.`], ['Kontrol', `N_A < 2N_T < 2N_A: ${NA} < ${2 * NT} < ${2 * NA} ✓. Ülke başına firma azaldı (${NA} → ${NT}), toplam çeşit arttı (${NA} → ${2 * NT}).`]) + whyF(opts, W, num(0)) };
+  };
+  G.taaCost = () => {
+    const yrs = pick([1, 2, 3]), wage = pick([28000, 31000, 35000, 40000]), n = pick([40000, 50000, 58000, 60000]);
+    const v = yrs * wage * n / 1e9;
+    const W = [[wage * n / 1e9, 'işsizlik süresi 1 yıl alınmış.'], [yrs * wage * n / 1e8, 'birim kaydırılmış.'], [yrs * wage / 1e6, 'işçi sayısıyla çarpılmamış (tek işçinin kaybı, milyon dolar).']];
+    const opts = nopts(v, yrs === 1 ? W.slice(1).map(w => w[0]) : W.map(w => w[0]), 2, { fmt: (x) => g0(x, 2) + ' billion' });
+    return { en: `Suppose ${n.toLocaleString('en-US')} workers per year are displaced by a free-trade agreement, each is unemployed for ${yrs} year${yrs > 1 ? 's' : ''}, and average yearly earnings are ${wage.toLocaleString('en-US')} dollars. What is the annual wage loss (in dollars)?`, tr: `Yılda ${n.toLocaleString('tr-TR')} işçi, işsizlik ${yrs} yıl, yıllık kazanç ${wage.toLocaleString('tr-TR')} dolar. Yıllık ücret kaybı kaç dolardır?`, opts,
+      ex: steps(['İşçi başına kayıp', `${yrs} × ${wage.toLocaleString('tr-TR')} = ${(yrs * wage).toLocaleString('tr-TR')} dolar`], ['Toplam', `${n.toLocaleString('tr-TR')} × ${(yrs * wage).toLocaleString('tr-TR')} ≈ ${g0(v, 2)} milyar dolar`]) + '\n\nSlayttaki NAFTA hesabı: 58,000 işçi × 3 yıl × 31,000 dolar ≈ 5.4 milyar dolar; ortalama refah kazancı 5.5 milyar.' + whyF(opts, W, (x) => g0(x, 2) + ' billion') };
+  };
+  G.iitIdx = () => {
+    const M = R(20, 900), X = R(5, 900); if (M === X) return G.iitIdx();
+    const mn = Math.min(M, X), idx = mn / ((M + X) / 2) * 100;
+    const W = [[mn / Math.max(M, X) * 100, 'küçük büyüğe bölünmüş; payda yarı toplam olmalı.'], [mn / (M + X) * 100, 'yarı toplam yerine toplamın tamamına bölünmüş.'], [100 - idx, 'tümleyen alınmış.']];
+    const opts = nopts(idx, W.map(w => w[0]), 0, { fmt: (x) => g0(x, 0) + '%', min: 0, max: 100 });
+    return { en: `A country imports ${M} million dollars and exports ${X} million dollars of a product. What is the index of intra-industry trade?`, tr: `Bir üründe ithalat ${M}, ihracat ${X} milyon dolar. Endüstri içi ticaret endeksi kaçtır?`, opts,
+      ex: steps(['Formül', 'IIT = min(ithalat, ihracat) ÷ [½ (ithalat + ihracat)]'], ['Sayılar', `min = ${mn}; ½ (${M} + ${X}) = ${g0((M + X) / 2, 1)}; ${mn} ÷ ${g0((M + X) / 2, 1)} = ${g0(idx / 100, 3)} ≈ %${g0(idx, 0)}`]) + `\n\n${idx > 60 ? 'Yüksek endeks: ürün hem alınıp hem satılıyor.' : idx < 20 ? 'Düşük endeks: ticaret neredeyse tek yönlü.' : 'Orta düzey iki yönlü ticaret.'}` + whyF(opts, W, (x) => g0(x, 0) + '%') };
+  };
+  G.gravityQ = () => {
+    const k1 = pick([1, 2, 3]), k2 = pick([1, 2]), dm = pick([1, 2]), n = pick([1, 2]);
+    if (k1 === 1 && k2 === 1 && dm === 1) return G.gravityQ();
+    const f = k1 * k2 / Math.pow(dm, n);
+    const W = [[k1 * k2 * Math.pow(dm, n), 'uzaklıkla çarpılmış; uzaklık paydada.'], [(k1 + k2) / Math.pow(dm, n), 'GDP değişimleri çarpılacağına toplanmış.'], [k1 * k2 / dm, n === 2 ? 'uzaklığın üssü (n = 2) unutulmuş.' : 'yakın bir sayı.']];
+    const opts = nopts(f, W.map(w => w[0]), 2, { fmt: (x) => g0(x, 2) + ' times' });
+    return { en: `The gravity equation is Trade = B · GDP1 · GDP2 / dist^${n}. If GDP1 becomes ${k1} times as large, GDP2 becomes ${k2} times as large${dm > 1 ? ' and the effective distance doubles' : ' and distance is unchanged'}, trade becomes how many times its original level?`, tr: `Trade = B·GDP1·GDP2/dist^${n}. GDP1 ${k1} kat, GDP2 ${k2} kat${dm > 1 ? ', uzaklık 2 kat' : ', uzaklık aynı'}. Ticaret kaç katına çıkar?`, opts,
+      ex: steps(['Çarpanlar', `GDP çarpımı ${k1} × ${k2} = ${k1 * k2}; uzaklık terimi ${dm}^${n} = ${Math.pow(dm, n)}`], ['Sonuç', `${k1 * k2} ÷ ${Math.pow(dm, n)} = ${g0(f, 2)} kat`]) + '\n\nBüyük ve yakın ülkeler daha çok ticaret yapar: GDP pay, uzaklık paydada.' + whyF(opts, W, (x) => g0(x, 2) + ' times') };
+  };
+  G.totChange = () => {
+    const ex = R(-4, 8), im = R(-4, 8); if (ex === im) return G.totChange();
+    const v = ((1 + ex / 100) / (1 + im / 100) - 1) * 100;
+    const W = [[((1 + im / 100) / (1 + ex / 100) - 1) * 100, 'oran ters kurulmuş (ithal ÷ ihraç).'], [ex + im, 'değişimler toplanmış.'], [ex, 'yalnızca ihraç fiyatı.']];
+    const opts = popt(v, W.map(w => w[0]), 1);
+    return { en: `A country's export prices change by ${pcs(ex, 0)} and its import prices change by ${pcs(im, 0)}. By about how much do its terms of trade change?`, tr: `İhraç fiyatları ${pcs(ex, 0)}, ithal fiyatları ${pcs(im, 0)} değişiyor. Dış ticaret hadleri yaklaşık ne kadar değişir?`, opts,
+      ex: steps(['Tanım', 'Dış ticaret hadleri = ihraç fiyatı ÷ ithal fiyatı'], ['Hesap', `${g0(1 + ex / 100, 2)} ÷ ${g0(1 + im / 100, 2)} = ${g0(1 + v / 100, 4)} → ${pcs(v, 1)} (yaklaşık ${ex} − (${im}) = ${ex - im} puan)`]) + `\n\n${v > 0 ? 'Hadler iyileşti: ihracat görece pahalandı ya da ithalat ucuzladı.' : 'Hadler kötüleşti.'} Bölüm 7: yabancı ülke ithal ettiğimiz malda verimlileşirse hadlerimiz iyileşir; ihraç ettiğimiz hizmette (Ar-Ge) verimlileşirse kötüleşir.` + whyF(opts, W, (x) => pcs(x, 1)) };
+  };
+  // doğrusal küçük ülke piyasası: D: P = A − Q, S: P = c + Q
+  function smallMkt() {
+    const A = R(16, 24), c = R(2, 6), pa = (A + c) / 2, pw = Math.round(c + R(2, Math.floor(pa - c) - 1));
+    return { A, c, pa, pw, S1: pw - c, D1: A - pw };
+  }
+  G.gainArea = () => {
+    const m = smallMkt(); if (m.pw >= m.pa - 0.5) return G.gainArea();
+    const Q0 = m.pa - m.c, b = (m.pa - m.pw) * m.S1 + 0.5 * (m.pa - m.pw) * (Q0 - m.S1), d = 0.5 * (m.pa - m.pw) * (m.D1 - m.S1);
+    const W = [[b + d, 'tüketici kazancının tamamı; üreticinin kaybı (b) düşülmemiş.'], [b, 'b üreticiden tüketiciye aktarım; net kazanç değil.'], [(m.pa - m.pw) * (m.D1 - m.S1), 'üçgen yerine dikdörtgen alınmış (½ unutulmuş).']];
+    const opts = nopts(d, W.map(w => w[0]), 2, { fmt: num(2) });
+    return { en: `In a small country, demand is P = ${m.A} − Q and supply is P = ${m.c} + Q. The no-trade price is ${g0(m.pa, 1)}. With free trade at a world price of ${m.pw}, what is the net gain from trade (area d)?`, tr: `D: P = ${m.A} − Q, S: P = ${m.c} + Q, otarşi fiyatı ${g0(m.pa, 1)}, dünya fiyatı ${m.pw}. Ticaretten net kazanç (d alanı) kaçtır?`, opts,
+      ex: steps(['Ticaretle miktarlar', `Talep D1 = ${m.A} − ${m.pw} = ${m.D1}; arz S1 = ${m.pw} − ${m.c} = ${m.S1}; ithalat ${m.D1 - m.S1}`], ['d üçgeni', `½ × (P_A − P_W) × ithalat = ½ × ${g0(m.pa - m.pw, 1)} × ${m.D1 - m.S1} = ${g0(d, 2)}`]) + `\n\nTüketici +(b + d), üretici −b, net +d.` + whyF(opts, W, num(2)) };
+  };
+  G.tariffWelfare = () => {
+    const m = smallMkt(), t = R(1, Math.max(1, Math.floor((m.pa - m.pw) / 2)));
+    const p2 = m.pw + t, S2 = p2 - m.c, D2 = m.A - p2, M2 = D2 - S2;
+    if (M2 <= 0) return G.tariffWelfare();
+    const a = t * (m.S1 + S2) / 2, b = 0.5 * t * (S2 - m.S1), c = t * M2, d = 0.5 * t * (m.D1 - D2), ask = R(0, 2);
+    const names = ['the deadweight loss (b + d)', 'the tariff revenue (area c)', 'the fall in consumer surplus (a + b + c + d)'], vals = [b + d, c, a + b + c + d];
+    const W = [[b + d, 'ölü ağırlık kaybı b + d.'], [c, 'tarife geliri c = t × M2.'], [a + b + c + d, 'tüketici kaybı a + b + c + d.'], [a, 'üretici kazancı a.'], [t * (m.D1 - m.S1), 'serbest ticaret ithalatı tarifeyle çarpılmış.']].filter(w => Math.abs(w[0] - vals[ask]) > 1e-9);
+    const opts = nopts(vals[ask], W.map(w => w[0]), 1, { fmt: num(1) });
+    return { en: `A small country has demand P = ${m.A} − Q and supply P = ${m.c} + Q. The world price is ${m.pw} and the country imposes a tariff of ${t} per unit. What is ${names[ask]}?`, tr: `D: P = ${m.A} − Q, S: P = ${m.c} + Q, P_W = ${m.pw}, tarife ${t}. ${['Ölü ağırlık kaybı', 'Tarife geliri', 'Tüketici artığındaki düşüş'][ask]} kaçtır?`, opts,
+      ex: steps(['Serbest ticaret', `D1 = ${m.D1}, S1 = ${m.S1}, ithalat M1 = ${m.D1 - m.S1}`], ['Tarifeyle', `fiyat ${p2}: D2 = ${D2}, S2 = ${S2}, ithalat M2 = ${M2}`], ['Alanlar', `a = ${g0(a, 1)} (üretici), b = ½·${t}·${S2 - m.S1} = ${g0(b, 1)}, c = ${t}·${M2} = ${g0(c, 1)} (gelir), d = ½·${t}·${m.D1 - D2} = ${g0(d, 1)}`], ['Sonuç', `${['b + d', 'c', 'a + b + c + d'][ask]} = ${g0(vals[ask], 1)}`]) + `\n\nNet refah −(b + d) = −${g0(b + d, 1)}: küçük ülkede tarife her zaman kayıp.` + whyF(opts, W, num(1)) };
+  };
+  G.dwlRatio = () => {
+    const t = pick([10, 15, 20, 25, 30, 35, 40, 45]), dm = pick([10, 15, 17, 20, 25, 30, 40]);
+    const v = 0.5 * t * dm / 100;
+    const W = [[t * dm / 100, '½ unutulmuş.'], [t / 2, 'ithalattaki yüzde düşüş unutulmuş.'], [(t - dm) / 2, 'çarpacağına çıkarılmış.']];
+    const opts = nopts(v, W.map(w => w[0]), 2, { fmt: (x) => g0(x, 2) + '%', min: 0.01 });
+    return { en: `A tariff of ${t}% reduces the quantity of imports by ${dm}%. Using DWL/(P^W · M) = ½ · (t/P^W) · %ΔM, what is the deadweight loss as a percentage of the value of imports?`, tr: `%${t} tarife ithalatı %${dm} azaltıyor. Ölü ağırlık kaybının ithalat değerine oranı kaçtır?`, opts,
+      ex: steps(['Formül', '½ × tarife oranı × ithalattaki yüzde düşüş'], ['Hesap', `½ × ${g0(t / 100, 2)} × ${g0(dm / 100, 2)} = ${g0(v / 100, 4)} = %${g0(v, 2)}`]) + '\n\nSlayttaki örnekler: Harley-Davidson 1983: ½ × 0.45 × 0.17 = %3.8.' + whyF(opts, W, (x) => g0(x, 2) + '%') };
+  };
+  G.optTariff = () => {
+    const E = pick([0.25, 0.4, 0.5, 0.8, 1, 2, 4, 5, 10, 20]), v = 100 / E;
+    const W = [[E * 100, 'esneklik tarife sanılmış (ters çevrilmemiş).'], [v / 10, 'ondalık kaydırılmış.'], [v * 2, 'iki katı alınmış.']];
+    const opts = nopts(v, W.map(w => w[0]), 1, { fmt: (x) => g0(x, 1) + '%' });
+    return { en: `The elasticity of Foreign export supply is ${E}. Using the optimal tariff formula, what is the optimal tariff for the large importing country?`, tr: `Yabancı ihracat arzı esnekliği ${E}. Büyük ithalatçı ülke için optimal tarife kaçtır?`, opts,
+      ex: steps(['Formül', 'Optimal tarife = 1 / E*_X'], ['Hesap', `1 / ${E} = ${g0(1 / E, 3)} = %${g0(v, 1)}`]) + `\n\nEsneklik ${E < 1 ? 'düşük: yabancı ihracatçı fiyatını kolayca indirir, optimal tarife yüksek' : 'yüksek: optimal tarife düşük; esneklik sonsuza gidince (küçük ülke) sıfır'}. Tablo 8-4: 0.27 → %370, 0.80 → %125, 17 → %6, 90 → %1.` + whyF(opts, W, (x) => g0(x, 1) + '%') };
+  };
+  G.largeWelfare = () => {
+    const e = R(4, 30), bd = R(2, 30); if (e === bd) return G.largeWelfare();
+    const v = e - bd;
+    const W = [[-bd, 'hadler kazancı (e) unutulmuş: küçük ülke sonucu.'], [e + bd, 'ölü ağırlık kaybı eklenmiş.'], [e, 'yalnızca hadler kazancı.']];
+    const opts = nopts(v, W.map(w => w[0]), 0, { fmt: (x) => (x > 0 ? '+' : '') + g0(x, 0) });
+    return { en: `A large country imposes a tariff. The terms-of-trade gain (area e) is ${e} and the deadweight loss (areas b + d) is ${bd}. What is the net change in Home welfare?`, tr: `Büyük ülke tarife koyuyor: e = ${e}, b + d = ${bd}. Yurt içi net refah değişimi kaçtır?`, opts,
+      ex: steps(['Formül', 'Net = e − (b + d)'], ['Hesap', `${e} − ${bd} = ${v}`]) + `\n\n${v > 0 ? 'e > b + d: tarife küçük ve optimal tarifenin altında; ev ülkesi kazanıyor (yabancı ülkenin pahasına; dünya kaybediyor).' : 'e < b + d: tarife fazla büyük; ev ülkesi kaybediyor.'}` + whyF(opts, W, (x) => (x > 0 ? '+' : '') + g0(x, 0)) };
+  };
+  G.quotaRent = () => {
+    const pw = R(5, 20), gap = R(1, 6), M2 = R(10, 80), bd = R(5, 40), who = R(0, 3);
+    const c = gap * M2, loss = who === 0 || who === 2 ? bd : bd + c;
+    const names = ['given to Home firms', 'allocated through rent seeking', 'auctioned by the Home government', 'administered by the exporting country as a "voluntary" export restraint'];
+    const W = [[who === 0 || who === 2 ? bd + c : bd, who === 0 || who === 2 ? 'rant yurt içinde kalıyor; c kayıp değil.' : 'rant ülke dışına gidiyor ya da israf ediliyor; c de kayıp.'], [c, 'yalnızca kota rantı.'], [bd + 2 * c, 'rant iki kez sayılmış.']];
+    const opts = nopts(loss, W.map(w => w[0]), 0, { fmt: num(0) });
+    return { en: `A small country imposes an import quota of ${M2} units. The Home price rises from the world price of ${pw} to ${pw + gap}, and the deadweight loss (areas b + d) is ${bd}. If the quota licenses are ${names[who]}, what is the total loss in Home welfare?`, tr: `Kota ${M2} birim, fiyat ${pw} → ${pw + gap}, b + d = ${bd}. Lisanslar ${['yurt içi firmalara veriliyor', 'rant kollamayla dağıtılıyor', 'devletçe açık artırmayla satılıyor', 'ihracatçı ülkeye bırakılıyor (VER)'][who]}. Yurt içi toplam kayıp kaçtır?`, opts,
+      ex: steps(['Kota rantı', `c = (P2 − P_W) × M2 = ${gap} × ${M2} = ${c}`], ['Rant kime?', who === 0 ? 'Yurt içi firmalara: c yurt içinde kalır.' : who === 1 ? 'Rant kollama: c kadar kaynak israf edilir.' : who === 2 ? 'Açık artırma geliri devlete: c yurt içinde kalır (tarifeyle aynı).' : 'VER: rantı yabancı üreticiler alır.'], ['Kayıp', who === 0 || who === 2 ? `b + d = ${bd}` : `b + c + d = ${bd} + ${c} = ${bd + c}`]) + whyF(opts, W, num(0)) };
+  };
+  G.fmonoTariff = () => {
+    const A = R(16, 30), mc = R(2, 6), t = 2 * R(1, 3);
+    const X1 = (A - mc) / 2, P1 = (A + mc) / 2, X2 = (A - mc - t) / 2, P2 = (A + mc + t) / 2, P3 = P2 - t;
+    if (X2 <= 0) return G.fmonoTariff();
+    const ask = R(0, 1), v = ask ? P2 - P1 : (P1 - P3) * X2 - 0.5 * (P2 - P1) * (X1 - X2);
+    const e = (P1 - P3) * X2, d = 0.5 * (P2 - P1) * (X1 - X2);
+    const W = ask ? [[t, 'fiyat tarifenin tamamı kadar artar sanılmış; yabancı tekel tarifenin yarısını üstlenir.'], [P3 - P1 + t, 'yakın bir sayı.'], [P2, 'yeni fiyatın kendisi.']] : [[e, 'ölü ağırlık kaybı (d) düşülmemiş.'], [-d, 'hadler kazancı (e) unutulmuş.'], [e + d, 'd eklenmiş.']];
+    const opts = nopts(v, W.map(w => w[0]), 2, { fmt: num(2) });
+    return { en: `A Foreign monopoly faces Home demand P = ${A} − X and has a constant marginal cost of ${mc}. Home imposes a tariff of ${t} per unit. ${ask ? 'By how much does the Home price rise?' : 'What is the net change in Home welfare (e − d)?'}`, tr: `Yabancı tekel: talep P = ${A} − X, MC* = ${mc}, tarife ${t}. ${ask ? 'Yurt içi fiyat ne kadar artar?' : 'Yurt içi net refah değişimi (e − d) kaçtır?'}`, opts,
+      ex: steps(['Serbest ticaret', `MR = ${A} − 2X = ${mc} → X1 = ${g0(X1)}, P1 = ${g0(P1)}`], ['Tarifeyle', `MR = MC* + t = ${mc + t} → X2 = ${g0(X2)}, P2 = ${g0(P2)}; tekelin aldığı P3 = P2 − t = ${g0(P3)}`], ['Alanlar', `e = (P1 − P3)·X2 = ${g0(e)}; d = ½·(P2 − P1)·(X1 − X2) = ${g0(d)}; net e − d = ${g0(e - d)}`]) + `\n\nDoğrusal talepte yurt içi fiyat tarifenin yarısı kadar (${t / 2}) artar; öbür yarısı tekelin fiyatından düşer: dış ticaret hadleri kazancı.` + whyF(opts, W, num(2)) };
+  };
+  G.dumpProfit = () => {
+    const FC = pick([50, 100, 150, 200]), mc = R(5, 15), pl = mc + R(8, 20), ql = pick([10, 20, 30]), px = mc + R(-3, 8), qx = pick([10, 20]);
+    if (px === mc) return G.dumpProfit();
+    const p0 = (pl - mc) * ql - FC, p1 = p0 + (px - mc) * qx, ac = (FC + mc * ql) / ql;
+    const W = [[p0, 'ihracat kârı eklenmemiş.'], [p0 + px * qx, 'ihracatın değişken maliyeti düşülmemiş.'], [p0 + (px - ac) * qx, 'ihracat ortalama maliyetle değerlendirilmiş; sabit maliyet zaten ödenmiş.']];
+    const opts = nopts(p1, W.map(w => w[0]), 0, { fmt: num(0) });
+    return { en: `A Foreign firm has fixed costs of ${FC} and marginal costs of ${mc} per unit. It sells ${ql} units locally at ${pl}. It can also export ${qx} units at ${px}. What is its total profit if it exports?`, tr: `Sabit maliyet ${FC}, MC ${mc}; yerelde ${ql} birim ${pl}'den. Ayrıca ${qx} birimi ${px}'ten ihraç ederse toplam kâr kaçtır?`, opts,
+      ex: steps(['Yalnız yerel', `(${pl} − ${mc})·${ql} − ${FC} = ${p0}; ortalama maliyet ${g0(ac)}`], ['İhracat', `ek kâr (${px} − ${mc})·${qx} = ${(px - mc) * qx}`], ['Toplam', `${p0} + ${(px - mc) * qx} = ${p1}`]) + `\n\n${px < pl ? 'İhraç fiyatı yerel fiyatın altında: damping. ' : ''}${px > mc ? 'İhraç fiyatı MC\'nin üstünde olduğu sürece ihracat kârlı, ortalama maliyetin altında olsa bile.' : 'İhraç fiyatı MC\'nin altında: ihracat kârı azaltır.'}` + whyF(opts, W, num(0)) };
+  };
+  G.dwlRatio2 = G.dwlRatio;   // Bölüm 9'daki aynı formül (Harley-Davidson); ünite dağılımı için ayrı ad
   root.GENS = G;
 })(typeof window !== 'undefined' ? window : globalThis);
 
@@ -610,7 +746,22 @@
     worldLabor: () => ({ how: T`Ücretleri eşitleyen göç sayısını bul; kazanç üçgenleri ½ × göç × ücret farkı.`, traps: [T`Üçgen yerine dikdörtgen almak.`] }),
     tradeDiv: () => ({ how: T`Önce ve sonra en ucuz tedarikçiyi bul; refah = tüketici kazancı − kaybedilen tarife geliri.`, traps: [T`Yalnızca tüketici fiyatına bakıp refah arttı demek.`] }),
     wtoCase: () => ({ how: T`MFN: yabancılar arası eşitlik. Ulusal muamele: ithal ve yerli mal eşitliği. Bağlı tarife tavandır.`, traps: [T`Sınırdaki gümrük vergisini ulusal muamele ihlali sanmak.`] }),
-    integType: () => ({ how: T`FTA → gümrük birliği (ortak dış tarife) → ortak pazar (faktör serbestliği) → ekonomik birlik → parasal birlik.`, traps: [T`FTA ile gümrük birliğini karıştırmak (fark: ortak dış tarife).`] })
+    integType: () => ({ how: T`FTA → gümrük birliği (ortak dış tarife) → ortak pazar (faktör serbestliği) → ekonomik birlik → parasal birlik.`, traps: [T`FTA ile gümrük birliğini karıştırmak (fark: ortak dış tarife).`] }),
+    irsCost: () => ({ how: T`AC = FC/Q + MC; kâr = (P − AC)·Q.`, traps: [T`Kârda AC yerine MC kullanmak (sabit maliyeti unutmak).`] }),
+    mcVariety: () => ({ how: T`Ticaretle tüketici iki ülkenin firmalarından seçer: çeşit = 2·N_T.`, traps: [T`Yalnızca yurt içi firmaları saymak.`] }),
+    taaCost: () => ({ how: T`Kayıp = işçi sayısı × işsizlik yılı × yıllık kazanç.`, traps: [T`Yıl sayısıyla çarpmayı unutmak.`] }),
+    iitIdx: () => ({ how: T`IIT = min(M, X) ÷ [½ (M + X)].`, traps: [T`Yarı toplam yerine toplama bölmek.`, T`Küçüğü büyüğe bölmek.`] }),
+    gravityQ: () => ({ how: T`Ticaret GDP'lerin çarpımıyla orantılı, uzaklığın n'inci kuvvetiyle ters orantılı.`, traps: [T`GDP değişimlerini toplamak.`, T`Uzaklığın üssünü unutmak.`] }),
+    totChange: () => ({ how: T`Hadler = ihraç fiyatı ÷ ithal fiyatı; değişim ≈ ihraç değişimi − ithal değişimi.`, traps: [T`Oranı ters kurmak.`] }),
+    gainArea: () => ({ how: T`d = ½ × (P_A − P_W) × ithalat.`, traps: [T`Tüketici kazancının tamamını (b + d) net kazanç sanmak.`] }),
+    tariffWelfare: () => ({ how: T`Küçük ülke: fiyat t kadar artar. a üretici, c = t × M2 gelir, b ve d üçgenleri ölü ağırlık kaybı.`, traps: [T`Tarife gelirini serbest ticaret ithalatıyla hesaplamak.`, T`Üçgenlerde ½'yi unutmak.`] }),
+    dwlRatio2: () => ({ how: T`DWL / ithalat değeri = ½ × tarife oranı × ithalattaki yüzde düşüş (Harley-Davidson 1983: ½ × 0.45 × 0.17 = %3.8).`, traps: [T`½'yi unutmak.`] }),
+    dwlRatio: () => ({ how: T`DWL / ithalat değeri = ½ × tarife oranı × ithalattaki yüzde düşüş.`, traps: [T`½'yi unutmak.`] }),
+    optTariff: () => ({ how: T`Optimal tarife = 1 / (yabancı ihracat arzı esnekliği).`, traps: [T`Esnekliği tarife sanmak.`, T`Küçük ülke için pozitif optimal tarife söylemek (sıfırdır).`] }),
+    largeWelfare: () => ({ how: T`Büyük ülke: net = e − (b + d); yabancı −(e + f); dünya −(b + d + f).`, traps: [T`e'yi unutup küçük ülke sonucunu yazmak.`] }),
+    quotaRent: () => ({ how: T`Rant c = (P2 − P_W) × M2. Yurt içi firma ya da açık artırma: kayıp b + d; rant kollama ya da VER: b + c + d.`, traps: [T`VER'de rantın yurt içinde kaldığını sanmak.`] }),
+    fmonoTariff: () => ({ how: T`Yabancı tekel: MR = MC* + t. Fiyat t'den az artar; net e − d.`, traps: [T`Fiyatın tarifenin tamamı kadar arttığını sanmak.`] }),
+    dumpProfit: () => ({ how: T`İhracat kârı = (ihraç fiyatı − MC) × ihracat; sabit maliyet zaten ödenmiş.`, traps: [T`İhraç fiyatını ortalama maliyetle karşılaştırıp zarar sanmak.`] }),
   };
   function enrich(name, q) {
     const g = G[name], r = g ? g(q) : null;
