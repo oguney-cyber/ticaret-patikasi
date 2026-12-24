@@ -1,5 +1,5 @@
 CONTENT.push(String.raw`
-=== UNIT u9 | Bölüm 7 · Final | Mal ve Hizmetlerin Offshoring'i | Değer zinciri, beceriye göreli talep ve ücret, iş piyasasında kutuplaşma, offshoring'den kazanç, dış ticaret hadleri, hizmet ticareti
+=== UNIT u9 | Bölüm 7 | Mal ve Hizmetlerin Offshoring'i | Değer zinciri, beceriye göreli talep ve ücret, iş piyasasında kutuplaşma, offshoring'den kazanç, dış ticaret hadleri, hizmet ticareti
 
 --- LESSON u9a | VC | Offshoring modeli ve değer zinciri
 FX: Offshoring = ara girdi ticareti :: parçaların ya da hizmetlerin farklı ülkelerde üretilip başka yerde birleştirilmesi

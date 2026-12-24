@@ -87,7 +87,7 @@ window.FORMULAS = String.raw`
 | Reel rant | $R/P = (P_K/P)(i + d)$ | |
 | Dünya kazancı | Home: ABC üçgeni; Foreign: A*BC üçgeni | |
 
-## WTO ve bölgeselcilik
+## WTO ve bölgeselcilik (Bölüm 11 semineri · 2. Vize)
 | Kavram | Özet |
 | MFN | yabancı tedarikçiler birbirine göre eşit |
 | Ulusal muamele | ithal mal içeride yerli malla eşit; sınırdaki vergi ihlal değil |
@@ -99,7 +99,7 @@ window.FORMULAS = String.raw`
 | Ticaret saptırma | verimli dışarıdaki yerine pahalı ortak; refah = tüketici kazancı − kayıp tarife geliri |
 | Örnek | 140 / 110 / 100, %20: tüketici +10, tarife −20, refah −10 |
 
-## Final · Semboller (Bölüm 6–9)
+## 2. Vize · Semboller (Bölüm 6–9)
 | Sembol | Okunuşu | Anlamı |
 | $MR$, $MC$ | marjinal gelir, marjinal maliyet | bir birim daha satmanın ek geliri, üretmenin ek maliyeti |
 | $AC$ | ortalama maliyet | toplam maliyet ÷ miktar; $AC = FC/Q + MC$ |
@@ -113,7 +113,7 @@ window.FORMULAS = String.raw`
 | $a, b, c, d, e, f$ | alanlar | a üretici kazancı, c gelir ya da kota rantı, b + d ölü ağırlık kaybı, e hadler kazancı, f yabancının kaybı |
 | $MC^*$, $MR^*$ | yabancı tekelin marjinal maliyeti ve yerel marjinal geliri | damping koşulu $MR^* = MR = MC^*$ |
 
-## Bölüm 6 · Tekelci rekabet (Final)
+## Bölüm 6 · Tekelci rekabet (2. Vize)
 | Kavram | Formül ya da özet |
 | Varsayımlar | farklılaştırılmış mal, çok firma, ölçeğe göre artan getiri, serbest giriş (uzun dönemde kâr 0) |
 | Kısa dönem | $MR = MC$, $P > AC$: kâr, giriş |
@@ -125,7 +125,7 @@ window.FORMULAS = String.raw`
 | IIT endeksi | $\dfrac{\min(M, X)}{\tfrac12 (M + X)}$; golf sopası 140/281 ≈ %50 |
 | Çekim denklemi | $Trade = B\cdot \dfrac{GDP_1\cdot GDP_2}{dist^n}$; il–il ticareti il–eyalet ticaretinin 14 katı (sınır etkileri) |
 
-## Bölüm 7 · Offshoring (Final)
+## Bölüm 7 · Offshoring (2. Vize)
 | Kavram | Özet |
 | Offshoring | ara girdi ticareti; parçalar farklı ülkelerde, birleştirme başka yerde |
 | Değer zinciri | A çizgisinin solu (az beceri) yabancı ülkeye; maliyet düşünce A → B |
@@ -135,7 +135,7 @@ window.FORMULAS = String.raw`
 | Kazanç | dünya fiyatı farklıysa her zaman $Y_1 > Y_0$ |
 | Hadler | ihraç fiyatı / ithal fiyatı; parça ucuzlarsa kazanç ($Y_2$), Ar-Ge ucuzlarsa kayıp ama $Y_3 > Y_0$ |
 
-## Bölüm 8 · Tarife ve kota, tam rekabet (Final)
+## Bölüm 8 · Tarife ve kota, tam rekabet (2. Vize)
 | Kavram | Formül ya da özet |
 | Serbest ticaret (küçük) | tüketici $+(b + d)$, üretici $-b$, net $+d$ |
 | Küçük ülkede tarife | fiyat $P^W + t$; tüketici $-(a+b+c+d)$, üretici $+a$, gelir $+c$, net $-(b + d)$ |
@@ -149,7 +149,7 @@ window.FORMULAS = String.raw`
 | GATT | I MFN, VI anti-damping, XI kota yasağı, XVI sübvansiyon, XIX korunma, XXI güvenlik, XXIV bölgesel |
 | ABD yasası | 201 korunma, 232 ulusal güvenlik, 301 ticaret anlaşmaları |
 
-## Bölüm 9 · Tarife ve kota, eksik rekabet (Final)
+## Bölüm 9 · Tarife ve kota, eksik rekabet (2. vizede yalnız damping ve kota satırları)
 | Kavram | Formül ya da özet |
 | Yurt içi tekel, serbest ticaret | $P = P^W = MC$: tam rekabetle aynı |
 | Tarife | tekel $P^W + t$ koyar, fiyat = MC; kayıp $-(b + d)$ |
@@ -161,4 +161,18 @@ window.FORMULAS = String.raw`
 | Telafi edici vergi | yabancı hükümetin ihracat sübvansiyonuna karşı (güneş panelleri) |
 | Bebek endüstri | öğrenme ya da bilgi taşması (piyasa başarısızlığı); başarı: gelecekteki kazanç > $(b + d)$ |
 | Örnekler | Brezilya bilgisayar: başarısız (fiyat oranı %189 → %127); Harley: DWL 112.5 < gelecekteki kazanç 131; Çin otomobil: Shanghai VW marjı en yüksek, hâlâ %15 tarife |
+
+## Bölüm 9 · Üç ticaret çaresi notu (2. Vize)
+| Kavram | Özet |
+| Anti-damping (AD) | tetik: ihraç fiyatı < normal değer; maddi zarar + nedensellik; vergi ≤ damping marjı; soruşturulan kaynaklara |
+| Telafi edici vergi (CVD) | tetik: ithalata yarayan özgül sübvansiyon (mali katkı + fayda + özgüllük); maddi zarar + nedensellik; vergi ≤ birim sübvansiyon |
+| Küresel korunma | tetik: ithalat artışı (mutlak ya da yurt içi üretime göre); ciddi zarar (maddi zarardan yüksek eşik) + nedensellik; GATT XIX öngörülemeyen gelişmeler; bütün kaynaklara |
+| Damping marjı | (normal değer − ihraç fiyatı) ÷ ihraç fiyatı: (25 − 15) ÷ 15 ≈ %66.7; fayans 20 ÷ 80 = %25 |
+| Normal değer yoksa | üçüncü ülke fiyatı ya da maliyet + makul gider + kâr (oluşturulmuş normal değer) |
+| Zarar (AD) | maddi zarar, maddi zarar tehdidi ya da sektörün kurulmasının maddi gecikmesi |
+| Sübvansiyon türleri | ihracat sübvansiyonu: yurt içi fiyat artar, tüketim düşer; üretim sübvansiyonu: tüketici dünya fiyatını öder. WTO ihracata ya da yerli girdiye bağlı sübvansiyonu yasaklar |
+| Sübvansiyona iki yol | yurt içi CVD soruşturması ya da WTO uyuşmazlık çözümü (Airbus–Boeing, DS316) |
+| Korunma tasarımı | tarife, kota ya da tarife kotası; gerekli olanla sınırlı; 1 yıldan uzunsa aşamalı serbestleşme |
+| Süre | AD ve CVD 5 yıl (sunset gözden geçirmesi); korunma 4 + toplam 8 yıl (gelişmekte olan +2) |
+| Örnekler | göreli artış 100,000 ÷ 500,000 = %20 → 100,000 ÷ 400,000 = %25; AB çeliği (DS595): kota içi %0, kota dışı %25; ABD güneş: 2012 AD + CVD (Çin), 2017–2018 Bölüm 201 korunma |
 `;

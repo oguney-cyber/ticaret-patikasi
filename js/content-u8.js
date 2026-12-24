@@ -1,5 +1,5 @@
 CONTENT.push(String.raw`
-=== UNIT u8 | Bölüm 6 · Final | Ölçeğe Göre Artan Getiri ve Tekelci Rekabet | Farklılaştırılmış mallar, tekelci rekabet dengesi, ticaretten iki kazanç, NAFTA ve USMCA, endüstri içi ticaret, çekim denklemi
+=== UNIT u8 | Bölüm 6 | Ölçeğe Göre Artan Getiri ve Tekelci Rekabet | Farklılaştırılmış mallar, tekelci rekabet dengesi, ticaretten iki kazanç, NAFTA ve USMCA, endüstri içi ticaret, çekim denklemi
 
 --- LESSON u8a | IRS | Eksik rekabetin temelleri
 FX: MR = MC :: tekelin (ve tekelci rekabetteki firmanın) kârı en çoklama koşulu

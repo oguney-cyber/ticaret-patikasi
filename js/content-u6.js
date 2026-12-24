@@ -1,5 +1,5 @@
 CONTENT.push(String.raw`
-=== UNIT u6 | Ders notu | Çok Taraflılık ve Bölgeselcilik | GATT ve WTO, MFN ve ulusal muamele, uyuşmazlık çözümü, entegrasyon türleri, ticaret yaratma ve saptırma
+=== UNIT u6 | Seminer · Bölüm 11 | Çok Taraflılık ve Bölgeselcilik | GATT ve WTO, MFN ve ulusal muamele, uyuşmazlık çözümü, entegrasyon türleri, ticaret yaratma ve saptırma
 
 --- LESSON u6a | WTO | Neden anlaşma? GATT'tan WTO'ya
 FX: çok taraflılık :: bütün WTO üyelerine uygulanan ortak kurallar

@@ -599,7 +599,7 @@
       ex: steps(['İki ülkenin firmaları', `Tüketici iki ülkenin firmalarından seçer: 2 × ${NT} = ${2 * NT}.`], ['Kontrol', `N_A < 2N_T < 2N_A: ${NA} < ${2 * NT} < ${2 * NA} ✓. Ülke başına firma azaldı (${NA} → ${NT}), toplam çeşit arttı (${NA} → ${2 * NT}).`]) + whyF(opts, W, num(0)) };
   };
   G.taaCost = () => {
-    const yrs = pick([1, 2, 3]), wage = pick([28000, 31000, 35000, 40000]), n = pick([40000, 50000, 58000, 60000]);
+    const yrs = pick([1, 2, 3]), wage = pick([20000, 30000, 40000, 50000]), n = pick([10000, 20000, 40000, 50000]);
     const v = yrs * wage * n / 1e9;
     const W = [[wage * n / 1e9, 'işsizlik süresi 1 yıl alınmış.'], [yrs * wage * n / 1e8, 'birim kaydırılmış.'], [yrs * wage / 1e6, 'işçi sayısıyla çarpılmamış (tek işçinin kaybı, milyon dolar).']];
     const opts = nopts(v, yrs === 1 ? W.slice(1).map(w => w[0]) : W.map(w => w[0]), 2, { fmt: (x) => g0(x, 2) + ' billion' });
@@ -607,7 +607,7 @@
       ex: steps(['İşçi başına kayıp', `${yrs} × ${wage.toLocaleString('tr-TR')} = ${(yrs * wage).toLocaleString('tr-TR')} dolar`], ['Toplam', `${n.toLocaleString('tr-TR')} × ${(yrs * wage).toLocaleString('tr-TR')} ≈ ${g0(v, 2)} milyar dolar`]) + '\n\nSlayttaki NAFTA hesabı: 58,000 işçi × 3 yıl × 31,000 dolar ≈ 5.4 milyar dolar; ortalama refah kazancı 5.5 milyar.' + whyF(opts, W, (x) => g0(x, 2) + ' billion') };
   };
   G.iitIdx = () => {
-    const M = R(20, 900), X = R(5, 900); if (M === X) return G.iitIdx();
+    const pr = pick([[1, 9], [1, 4], [1, 3], [3, 7], [1, 2], [3, 5], [2, 3], [9, 11]]), k = pick([10, 20, 50, 100]), sw = R(0, 1), M = (sw ? pr[0] : pr[1]) * k, X = (sw ? pr[1] : pr[0]) * k;   // hesap makinesiz: oranlar sade
     const mn = Math.min(M, X), idx = mn / ((M + X) / 2) * 100;
     const W = [[mn / Math.max(M, X) * 100, 'küçük büyüğe bölünmüş; payda yarı toplam olmalı.'], [mn / (M + X) * 100, 'yarı toplam yerine toplamın tamamına bölünmüş.'], [100 - idx, 'tümleyen alınmış.']];
     const opts = nopts(idx, W.map(w => w[0]), 0, { fmt: (x) => g0(x, 0) + '%', min: 0, max: 100 });
@@ -656,7 +656,7 @@
       ex: steps(['Serbest ticaret', `D1 = ${m.D1}, S1 = ${m.S1}, ithalat M1 = ${m.D1 - m.S1}`], ['Tarifeyle', `fiyat ${p2}: D2 = ${D2}, S2 = ${S2}, ithalat M2 = ${M2}`], ['Alanlar', `a = ${g0(a, 1)} (üretici), b = ½·${t}·${S2 - m.S1} = ${g0(b, 1)}, c = ${t}·${M2} = ${g0(c, 1)} (gelir), d = ½·${t}·${m.D1 - D2} = ${g0(d, 1)}`], ['Sonuç', `${['b + d', 'c', 'a + b + c + d'][ask]} = ${g0(vals[ask], 1)}`]) + `\n\nNet refah −(b + d) = −${g0(b + d, 1)}: küçük ülkede tarife her zaman kayıp.` + whyF(opts, W, num(1)) };
   };
   G.dwlRatio = () => {
-    const t = pick([10, 15, 20, 25, 30, 35, 40, 45]), dm = pick([10, 15, 17, 20, 25, 30, 40]);
+    const t = pick([10, 20, 30, 40, 50]), dm = pick([10, 20, 30, 40, 50]);
     const v = 0.5 * t * dm / 100;
     const W = [[t * dm / 100, '½ unutulmuş.'], [t / 2, 'ithalattaki yüzde düşüş unutulmuş.'], [(t - dm) / 2, 'çarpacağına çıkarılmış.']];
     const opts = nopts(v, W.map(w => w[0]), 2, { fmt: (x) => g0(x, 2) + '%', min: 0.01 });
@@ -706,6 +706,33 @@
     const opts = nopts(p1, W.map(w => w[0]), 0, { fmt: num(0) });
     return { en: `A Foreign firm has fixed costs of ${FC} and marginal costs of ${mc} per unit. It sells ${ql} units locally at ${pl}. It can also export ${qx} units at ${px}. What is its total profit if it exports?`, tr: `Sabit maliyet ${FC}, MC ${mc}; yerelde ${ql} birim ${pl}'den. Ayrıca ${qx} birimi ${px}'ten ihraç ederse toplam kâr kaçtır?`, opts,
       ex: steps(['Yalnız yerel', `(${pl} − ${mc})·${ql} − ${FC} = ${p0}; ortalama maliyet ${g0(ac)}`], ['İhracat', `ek kâr (${px} − ${mc})·${qx} = ${(px - mc) * qx}`], ['Toplam', `${p0} + ${(px - mc) * qx} = ${p1}`]) + `\n\n${px < pl ? 'İhraç fiyatı yerel fiyatın altında: damping. ' : ''}${px > mc ? 'İhraç fiyatı MC\'nin üstünde olduğu sürece ihracat kârlı, ortalama maliyetin altında olsa bile.' : 'İhraç fiyatı MC\'nin altında: ihracat kârı azaltır.'}` + whyF(opts, W, num(0)) };
+  };
+  // 2. vize: ticaret çareleri notu. Sayılar hesap makinesiz çözülecek kadar sade.
+  G.remedyCalc = () => {
+    const v = R(0, 2);
+    if (v === 0) {
+      const ep = pick([20, 40, 60, 80, 100, 120, 200]), m = pick([10, 20, 25, 50, 75, 100]), nv = ep * (100 + m) / 100, gap = nv - ep;
+      const W = [[gap / nv * 100, 'fark normal değere bölünmüş; payda ihraç fiyatı olmalı.'], [ep / nv * 100, 'ihraç fiyatı normal değere bölünmüş.'], [nv / ep * 100, 'normal değer ihraç fiyatına bölünmüş; farkı almadan oran.']];
+      const opts = nopts(m, W.map(w => w[0]), 1, { fmt: (x) => g0(x, 1) + '%', min: 1 });
+      return { en: `An exporter charges ${nv} dollars in its home market (the comparable normal value) and exports the same product at ${ep} dollars. What is the dumping margin as a percentage of the export price?`, tr: `Normal değer ${nv}, ihraç fiyatı ${ep} dolar. Damping marjı ihraç fiyatının yüzde kaçı?`, opts,
+        ex: steps(['Fark', `${nv} − ${ep} = ${gap} dolar (anti-damping vergisi en çok bu kadar olabilir)`], ['Marj', `${gap} ÷ ${ep} = %${m}`]) + '\n\nNottaki örnek: (25 − 15) ÷ 15 ≈ %66.7; fayans örneği: 20 ÷ 80 = %25.' + whyF(opts, W, (x) => g0(x, 1) + '%') };
+    }
+    if (v === 1) {
+      const ep = pick([40, 50, 60, 80, 100]), gap = pick([5, 10, 15, 20]), sub = pick([2, 3, 4, 6, 8]), ask = R(0, 1);
+      if (gap === sub) return G.remedyCalc();
+      const val = ask ? sub : gap;
+      const W = ask ? [[gap, 'damping farkı alınmış; o anti-damping vergisinin sınırı.'], [gap + sub, 'iki sınır toplanmış.'], [2 * sub, 'cezalandırıcı vergi yok; sınır birim sübvansiyon.']] : [[sub, 'birim sübvansiyon alınmış; o telafi edici verginin sınırı.'], [gap + sub, 'iki sınır toplanmış.'], [ep + gap, 'normal değerin kendisi.']];
+      const opts = nopts(val, W.map(w => w[0]), 0, { fmt: (x) => g0(x, 0) + ' dollars', min: 1 });
+      return { en: `Imports of a product sell for ${ep} dollars, while its comparable normal value is ${ep + gap} dollars. The exporting government also gives a specific subsidy of ${sub} dollars per unit. Material injury and causation are established for both. What is the maximum ${ask ? 'countervailing duty' : 'antidumping duty'} per unit?`, tr: `İhraç fiyatı ${ep}, normal değer ${ep + gap}; birim başına ${sub} dolar özgül sübvansiyon. ${ask ? 'Telafi edici verginin (CVD)' : 'Anti-damping vergisinin'} birim başına üst sınırı nedir?`, opts,
+        ex: steps(['Anti-damping', `vergi ≤ damping marjı = ${ep + gap} − ${ep} = ${gap} dolar`], ['Telafi edici', `vergi ≤ birim sübvansiyon = ${sub} dolar`]) + `\n\nSoru ${ask ? 'CVD' : 'AD vergisi'} istiyor: ${val} dolar.` + whyF(opts, W, (x) => g0(x, 0) + ' dollars') };
+    }
+    const pairs = [[100000, 500000, 400000], [50000, 500000, 250000], [60000, 600000, 400000], [40000, 400000, 200000], [100000, 1000000, 500000], [30000, 300000, 200000]];
+    const p = pick(pairs), r1 = p[0] / p[1] * 100, r2 = p[0] / p[2] * 100;
+    const W = [[r1, 'ilk dönemin oranı.'], [r2 - r1, 'yüzde puan artışı; soru ikinci dönemin oranını istiyor.'], [(r1 + r2) / 2, 'iki dönemin ortalaması alınmış.']];
+    const opts = nopts(r2, W.map(w => w[0]), 1, { fmt: (x) => g0(x, 1) + '%', min: 1 });
+    const fm = (x) => x.toLocaleString('en-US');
+    return { en: `Imports stay at ${fm(p[0])} units in both periods, while domestic production falls from ${fm(p[1])} to ${fm(p[2])} units. What is the ratio of imports to domestic production in period 2?`, tr: `İthalat iki dönemde de ${fm(p[0])}; yurt içi üretim ${fm(p[1])} → ${fm(p[2])}. 2. dönemde ithalat ÷ yurt içi üretim kaçtır?`, opts,
+      ex: steps(['Dönem 1', `${fm(p[0])} ÷ ${fm(p[1])} = %${g0(r1, 1)}`], ['Dönem 2', `${fm(p[0])} ÷ ${fm(p[2])} = %${g0(r2, 1)}`]) + '\n\nİthalat miktarı aynı, ama yurt içi üretime oranı arttı: **göreli artış**. Korunma önleminde artış mutlak ya da göreli olabilir; ciddi zarar ve nedensellik yine ayrıca kanıtlanır.' + whyF(opts, W, (x) => g0(x, 1) + '%') };
   };
   G.dwlRatio2 = G.dwlRatio;   // Bölüm 9'daki aynı formül (Harley-Davidson); ünite dağılımı için ayrı ad
   root.GENS = G;
@@ -762,6 +789,7 @@
     quotaRent: () => ({ how: T`Rant c = (P2 − P_W) × M2. Yurt içi firma ya da açık artırma: kayıp b + d; rant kollama ya da VER: b + c + d.`, traps: [T`VER'de rantın yurt içinde kaldığını sanmak.`] }),
     fmonoTariff: () => ({ how: T`Yabancı tekel: MR = MC* + t. Fiyat t'den az artar; net e − d.`, traps: [T`Fiyatın tarifenin tamamı kadar arttığını sanmak.`] }),
     dumpProfit: () => ({ how: T`İhracat kârı = (ihraç fiyatı − MC) × ihracat; sabit maliyet zaten ödenmiş.`, traps: [T`İhraç fiyatını ortalama maliyetle karşılaştırıp zarar sanmak.`] }),
+    remedyCalc: () => ({ how: T`Damping marjı = (normal değer − ihraç fiyatı) ÷ ihraç fiyatı. AD vergisi ≤ damping marjı, CVD ≤ birim sübvansiyon. Korunmada ithalatın yurt içi üretime oranındaki artış (göreli artış) da sayılır.`, traps: [T`Farkı normal değere bölmek.`, T`AD ile CVD üst sınırlarını karıştırmak.`] }),
   };
   function enrich(name, q) {
     const g = G[name], r = g ? g(q) : null;

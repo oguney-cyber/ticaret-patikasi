@@ -433,7 +433,7 @@
     return { t: 'Ticaret saptırma: ders notundaki örnek', n: 'Maliyetler yurt içi 140, ortak 110, dışarıdaki ülke 100; iki dış tedarikçiye %20 MFN tarifesi. Önce en ucuz dışarıdaki ülke (120, devlete 20 tarife). Anlaşma ortağın tarifesini kaldırınca alım ortağa (110) kayar: tüketici 10 kazanır, devlet 20 kaybeder. Ülke refahı 10 düşer: daha pahalı üreticiye geçildi.', svg: SVG(W, H, s) };
   })();
 
-  /* ======================= FİNAL KONULARI: Bölüm 6–9 ======================= */
+  /* ======================= 2. VİZE KONULARI: Bölüm 6–9 ======================= */
   const AREA = (A, pts, c) => PG(pts.map(p => [A.X(p[0]), A.Y(p[1])]), c);
   const HL = (A, y, x2, lab) => L(A.X(0), A.Y(y), A.X(x2), A.Y(y), 'gd') + (lab ? T(A.X(0) - 8, A.Y(y) + 4.5, lab, { a: 'end', c: 'tk' }) : '');
   const VL = (A, x, y2, lab) => L(A.X(x), A.Y(0), A.X(x), A.Y(y2), 'gd') + (lab ? T(A.X(x), A.Y(0) + 18, lab, { a: 'middle', c: 'tk' }) : '');
@@ -763,6 +763,37 @@
     svg: hbars([['1984', 189, 'b2'], ['1985', 159, 'b2'], ['1986', 143, 'b2'], ['1987', 119, 'b2'], ['1988', 127, 'b2']], { lw: 80, rh: 30, max: 200, unit: '%', cap: '100 = ABD fiyatıyla aynı' }) };
   F.chinamk = { t: 'Şekil 9-12 · Çin\'de otomobil firmalarının kâr marjları, 1995–2001 (yaklaşık)', n: 'Marj = fiyatın marjinal maliyetin üstündeki yüzdesi. En yüksek marjı Şanghay\'da yerel tekeli olan Shanghai Volkswagen koydu (yaklaşık %43); öteki firmalar yaklaşık %7–18. Kota yerel tekel varken fiyatı çok yükseltir: Şanghay pazarında fiyatlar 1995–2001\'de ortalama %42 yüksekti. Değerler slayttaki grafikten yaklaşık okunmuştur.',
     svg: hbars([['Shanghai Volkswagen', 43, 'b2'], ['Tianjin Auto Xiali', 18], ['Shanghai GM', 14], ['Guangzhou Peugeot', 14], ['Beijing Jeep', 13], ['Chang\'an Suzuki', 12], ['Guangzhou Honda', 8], ['Dongfeng Citroen', 7]], { lw: 170, rh: 24, max: 50, unit: '%' }) };
+
+
+  /* ---------- 2. vize: Bölüm 9 ticaret çareleri notu ---------- */
+  F.remflow = (() => {
+    const W = 520, H = 214; let s = '';
+    [['1 · Damping', 'normal değeri', 'ihraç fiyatıyla', 'karşılaştır', 'bx'], ['2 · Maddi zarar', 'yurt içi sektörün', 'performansını', 'incele', 'bx'], ['3 · Nedensellik', 'zararı damping mi', 'yaptı? Diğer', 'nedenleri ayır', 'bxp']].forEach((b, k) => {
+      s += BOX(10 + k * 172, 14, 156, 104, [b[0], b[1], b[2], b[3]], b[4]);
+      if (k < 2) s += AR(166 + k * 172, 66, 182 + k * 172, 66, 'ar', 7);
+    });
+    s += T(260, 150, 'Üçü de kanıtlanırsa: vergi ≤ damping marjı', { a: 'middle', c: 'hd' });
+    s += T(260, 176, 'Zarar: maddi zarar, maddi zarar tehdidi', { a: 'middle', c: 'lg' }) + T(260, 196, 'ya da bir sektörün kurulmasının maddi gecikmesi', { a: 'middle', c: 'lg' });
+    return { t: 'Anti-damping soruşturmasında üç karar', n: 'Notun 3. sayfası. Önce damping: ihraç fiyatı normal değerin altında mı? Sonra maddi zarar: yurt içi sektör zarar görüyor mu? Son olarak nedensellik: zararı damping mi yaptı? Talebin düşmesi gibi diğer nedenlerin etkisi ayrılır. Üçü de kanıtlanırsa vergi konur; üst sınırı damping marjıdır.', svg: SVG(W, H, s) };
+  })();
+  F.remtrq = (() => {
+    const A = E({ w: 520, h: 290, xm: 10, ym: 10, xl: 'İthalat miktarı', yl: 'Tarife oranı', xt: [[5, 'kota eşiği']], yt: [[1.6, 'düşük'], [7, 'yüksek']], m: { l: 66 } });
+    let s = A.s + L(A.X(5), A.Y(0), A.X(5), A.Y(9.4), 'gd');
+    s += A.P([[0, 1.6], [5, 1.6]], 'l1') + A.D(5, 1.6) + A.P([[5, 7], [9.2, 7]], 'l2') + AR(A.X(9.1), A.Y(7), A.X(9.8), A.Y(7), 'ar', 9);
+    s += LAB(A, 0.3, 2.6, 'Kota içi: düşük tarife', 'tb') + LAB(A, 0.3, 4.1, 'AB çeliği: %0 (vergisiz)', 'lg');
+    s += LAB(A, 5.3, 8, 'Kota dışı: yüksek tarife', 'tp') + LAB(A, 5.3, 5.6, 'AB çeliği: %25', 'lg') + LAB(A, 5.3, 4.3, 'ithalat sürer, ama', 'lg') + LAB(A, 5.3, 3.1, 'daha yüksek oranla', 'lg');
+    return { t: 'Tarife kotası: eşikte oran değişir', n: 'Notun 7. sayfası. Eşiğe (kotaya) kadar ithalat düşük tarifeyle girer; eşiğin üstünde de ithalat sürebilir, ama yüksek tarifeyle. Katı kotadan farkı bu: eşiğin üstü yasak değil. AB çelik korunma önleminde kota içi vergisiz, kota dışı %25 idi.', svg: SVG(A.W, A.H, s) };
+  })();
+  F.remsolar = (() => {
+    const W = 520, H = 190; let s = '';
+    [['2012', 'AD + CVD (Çin)', 'test: maddi zarar', 'bx'], ['2017', 'korunma soruşturması', 'test: ciddi zarar', 'bxw'], ['2018', 'korunma önlemi', 'hücre: tarife kotası', 'bxp']].forEach((b, k) => {
+      s += BOX(10 + k * 172, 14, 156, 96, [b[0], b[1], b[2]], b[3]);
+      if (k < 2) s += AR(166 + k * 172, 62, 182 + k * 172, 62, 'ar', 7);
+    });
+    s += T(432, 130, 'modül: daha yüksek tarife', { a: 'middle', c: 'lg' });
+    s += T(260, 162, 'Önce Çin\'e özel AD ve CVD; sonra bütün kaynaklara', { a: 'middle', c: 'hd' }) + T(260, 182, 'Bölüm 201 korunma önlemi. Farklı testler, farklı kapsam.', { a: 'middle', c: 'lg' });
+    return { t: 'ABD güneş paneli: Çin\'e özel önlemlerden küresel korunmaya', n: 'Notun 8. sayfası. 2012: Çin\'den gelen ürünlere damping ve sübvansiyon bulguları; ITC maddi zarar buldu, Ticaret Bakanlığı AD ve CVD kararları çıkardı. 2017: ayrı bir Bölüm 201 soruşturması; artan ithalat ciddi zararın önemli nedeni bulundu. 2018: bazı hücrelere tarife kotası, modüllere daha yüksek tarife.', svg: SVG(W, H, s) };
+  })();
 
   root.FIGS = F;
 })(typeof window !== 'undefined' ? window : globalThis);

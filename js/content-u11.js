@@ -1,5 +1,512 @@
 CONTENT.push(String.raw`
-=== UNIT u11 | Bölüm 9 · Final | Eksik Rekabette İthalat Tarifeleri ve Kotaları | Yurt içi tekel, tarife ile kota farkı, Japon otomobil VER'i, yabancı tekel ve stratejik ticaret politikası, damping ve anti-damping, bebek endüstri
+=== UNIT u11 | Bölüm 9 | Eksik Rekabette İthalat Tarifeleri ve Kotaları | 2. vizede bu bölümden yalnız ticaret çareleri notu var: ilk ders. Damping ve yurt içi tekelde kota nota bağlı; yabancı tekel ve bebek endüstri sınav dışı
+
+--- LESSON u11e | REM | Üç ticaret çaresi (ders notu)
+FX: Anti-damping vergisi (AD) :: tetik: ihraç fiyatı < normal değer; maddi zarar + nedensellik; vergi ≤ damping marjı
+FX: Telafi edici vergi (CVD) :: tetik: ithal ürüne yarayan özgül sübvansiyon; maddi zarar + nedensellik; vergi ≤ birim sübvansiyon
+FX: Küresel korunma önlemi (safeguard) :: tetik: ithalat artışı (mutlak ya da yurt içi üretime göre); ciddi zarar; bütün kaynaklara
+FX: Damping marjı :: (normal değer − ihraç fiyatı) ÷ ihraç fiyatı; örnek (25 − 15) ÷ 15 ≈ %66.7
+FX: Süre :: AD ve CVD 5 yıl (sunset, gözden geçirmeyle uzar); korunma ilk etapta en çok 4, toplam 8 yıl
+
+## CARD Üç çare ve ne zaman uygulandıkları
+• ==Ticaret çaresi (trade remedy)==: ithalatçı ülkenin bir **soruşturmadan sonra** belirli ithalatı kısıtlamasına izin veren araç. Üç tane var:
+| Çare | Tetikleyen durum |
+| Anti-damping vergisi (antidumping duty) | ihraç fiyatı normal değerin (normal value) altında |
+| Telafi edici vergi (countervailing duty, CVD) | ithal ürüne yarayan özgül sübvansiyon (specific subsidy) |
+| Küresel korunma önlemi (global safeguard) | ciddi zarar veren ya da zarar tehdidi oluşturan ithalat artışı |
+• ==Korunma önlemi==, tedarikçiler **olağan ticari fiyatlarla** satsa bile uygulanabilir. Haksız bir davranış gerekmez; amaç yurt içi sektöre **uyum için zaman** kazandırmak.
+• **Kapsam:** AD ve CVD normalde yalnız **soruşturulan kaynaklara** (belirli ihracatçılar ya da ülkeler) uygulanır. Küresel korunma önlemi ürünü **bütün kaynaklardan** kapsar (istisnalar olabilir).
+• Üçünde de yetkili makam yurt içi sektördeki **zararı** incelemeli ve zararla ilgili ithalat arasındaki **nedensellik bağını** kurmalı.
+:::ipucu Akılda tut
+Fiyat normal değerin altında → **AD**. Devlet desteği → **CVD**. Haksızlık yok, yalnız ithalat patlaması → **korunma (safeguard)**.
+:::
+
+## CARD Damping bir fiyatlama kararı
+• Piyasa gücü olan firma, pazarlar ayrıysa ve yeniden satış zorsa iki pazarda farklı fiyat koyabilir.
+:::ornek Notun sayısal örneği (Feenstra–Taylor)
+Yurt içinde 10 birim 25 dolardan, yurt dışında 10 birim 15 dolardan satılıyor. Marjinal maliyet 10 dolar, sabit maliyet 100 dolar.
+:::
+| Pazar | Birim | Fiyat | Hasılat | Değişken maliyet | Sabit maliyetten önceki katkı |
+| Yurt içi | 10 | 25 | 250 | 100 | 150 |
+| İhracat | 10 | 15 | 150 | 100 | 50 |
+| Toplam | 20 | – | 400 | 200 | 200 |
+• Sabit maliyet **bir kez** düşülür: ihracatla kâr 200 − 100 = **100**; ihracat olmadan 150 − 100 = **50**. İhracat kârı 50'den 100'e çıkarır.
+• 25 dolar karşılaştırılabilir normal değerse damping tutarı birim başına **10 dolar**. Bu ihraç fiyatının yaklaşık **%66.7**'si: $$\text{marj} = \frac{25 - 15}{15} \approx 0.667$$
+• Firma bu ihracattan, rakiplerini piyasadan atma **niyeti olmadan** da kâr eder. Damping yıkıcı (predatory) niyet gerektirmez.
+:::dikkat Payda
+Marj **ihraç fiyatına** (15) bölünür, normal değere (25) değil. 10 ÷ 25 = %40 yanlış cevaptır.
+:::
+
+## CARD Dampingten anti-damping vergisine
+• **Normal değer:** yetkililer ihraç fiyatını, benzer ürünün ihracatçının **kendi pazarındaki** olağan ticaret fiyatıyla karşılaştırır.
+• Bu fiyat uygun bir karşılaştırma vermiyorsa iki seçenek var: temsil edici bir **üçüncü ülke fiyatı** ya da üretim maliyeti + makul giderler + kârla ==oluşturulmuş normal değer (constructed normal value)==.
+@fig remflow
+• Soruşturma üç şeyi kanıtlamalı: **damping, zarar ve nedensellik**. Zarar şunlardan biri: ==maddi zarar (material injury)==, maddi zarar **tehdidi** ya da bir sektörün kurulmasının **maddi gecikmesi** (material retardation).
+• Yetkililer **diğer nedenleri** (örneğin talebin düşmesi) incelemeli ve onların etkisini ayırmalı.
+• ==Damping marjı (dumping margin)== verginin **üst sınırıdır**: vergi marjı aşamaz.
+
+## CARD Sübvansiyon nedir?
+• WTO kurallarında sübvansiyon: hükümet ya da bir kamu kuruluşu **mali katkı** yapar ve bu bir **fayda** sağlar. Gelir ya da fiyat desteği fayda sağlıyorsa o da sayılır.
+• ==Özgüllük (specificity)==: sübvansiyona erişim yasada ya da uygulamada belirli **işletmelerle, sektörlerle ya da bölgelerle** sınırlı mı?
+• Feenstra–Taylor'ın küçük ihracatçı ülke modeli (notta özetlenen kadarı):
+| Etki | İhracat sübvansiyonu | Üretim sübvansiyonu |
+| Ödeme neye yapılır | ihraç edilen her birime | üretilen her birime |
+| Üreticinin aldığı | artar | artar |
+| Yurt içi tüketicinin ödediği fiyat | artar | dünya fiyatında kalır |
+| Üretim ve tüketim | üretim artar, tüketim düşer | üretim artar, tüketim değişmez |
+• WTO genelde ==ihracat performansına bağlı== sübvansiyonları ve **yerli malı ithal mala tercih etme** şartına bağlı sübvansiyonları **yasaklar**.
+:::dikkat Bölüm 10 sınavda yok
+Bu tablo notta özetlendiği kadarıyla bilinmeli. Bölüm 10'un geri kalanı (büyük ülkede sübvansiyon, ihracat tarifesi ve kotası, Airbus–Boeing oyunu) kapsam dışı.
+:::
+
+## CARD Telafi edici vergi (CVD)
+• ==Telafi edici vergi (countervailing duty, CVD)==: uygun bir sübvansiyonu dengelemek için ithalata konan vergi.
+• Yurt içi soruşturma üç şeyi kanıtlamalı: **özgül sübvansiyon**, **maddi zarar** ve zararı sübvansiyonlu ithalatın **yaptığı** (nedensellik).
+• İhracata bağlı olmayan bir **üretim sübvansiyonu** da CVD'ye konu olabilir.
+• Birim başına sübvansiyon **6 dolar** bulunursa CVD birim başına **6 doları aşamaz**.
+| Yol | Kim harekete geçer | Neyi ele alır |
+| Yurt içi CVD soruşturması | ithalatçı ülkenin soruşturma makamı | sübvansiyonlu ithalatın verdiği zarar; vergi en çok birim sübvansiyon kadar |
+| WTO uyuşmazlık çözümü | bir WTO üyesi öbürünün önlemine itiraz eder | sübvansiyonun kendisi ya da olumsuz etkileri; WTO izniyle karşı önlem gelebilir |
+• Bölüm 10'daki **Airbus–Boeing** davaları (DS316) ikinci yolu ve WTO'nun izin verdiği karşı önlemleri gösterir.
+
+## CARD Korunma önlemi ve ciddi zarar testi
+• Küresel korunma önlemi ==ithalat artışına== yanıttır. Artış **mutlak** olabilir ya da **yurt içi üretime göre (göreli)**.
+• Artış, benzer ya da doğrudan rakip ürün üreten yurt içi sektöre ==ciddi zarar (serious injury)== vermeli ya da tehdit etmeli. Ciddi zarar **önemli genel bozulma** demektir; **maddi zarardan daha yüksek bir eşik**.
+• GATT **Madde XIX** ayrıca artışı ==öngörülemeyen gelişmelere (unforeseen developments)== ve GATT yükümlülüklerinin etkisine bağlar.
+| Ölçü | Dönem 1 | Dönem 2 |
+| İthalat (birim) | 100,000 | 100,000 |
+| Yurt içi üretim (birim) | 500,000 | 400,000 |
+| İthalat ÷ yurt içi üretim | %20 | %25 |
+• İthalat miktarı **aynı kaldı**, ama yurt içi üretime oranı %20'den %25'e çıktı: bu bir **göreli artış**. Yetkililer yine nedenselliği incelemeli ve zararı diğer nedenlerden ayırmalı.
+
+## CARD Korunma önleminin tasarımı ve AB çelik davası
+• Biçim: **tarife, kota ya da** ==tarife kotası (tariff-rate quota)==.
+• Önlem ciddi zararı gidermek ve uyumu kolaylaştırmak için **gerekli olanla sınırlı** olmalı. **Bir yıldan uzun** süren önlem ==aşamalı olarak serbestleştirilmeli== (progressively liberalized).
+• Bölüm 9 bağlantısı: bağlayıcı bir **miktar sınırı (kota)** yurt içi tekele fiyatı yükseltmek için daha çok alan verir. Yurt içi tekel varken kota tarifeden pahalıdır.
+@fig remtrq
+• **Türkiye – AB çelik korunma önlemi (DS595):** AB tarife kotaları içinde **vergisiz** ithalata izin verdi, kota dışındaki ithalata **%25** vergi koydu. Panel, AB'nin **öngörülemeyen gelişmelerin** çelik ithalatını nasıl artırdığını **yeterince açıklamadığını** buldu.
+
+## CARD ABD güneş paneli: aynı sektörde üç çare
+@fig remsolar
+• **2012:** ABD makamları Çin'den gelen kristal silikon güneş paneli ürünleri için ayrı ayrı **damping** ve **sübvansiyon** bulguları yaptı. ITC (Uluslararası Ticaret Komisyonu) **maddi zarar** buldu; Ticaret Bakanlığı hem **anti-damping** hem **telafi edici vergi** kararı çıkardı. Bunlar Çin'e özeldi.
+• **2017:** ayrı bir soruşturmada ITC, artan güneş paneli ithalatının **ciddi zararın önemli bir nedeni** olduğunu buldu (ABD korunma yasası, **Bölüm 201**).
+• **2018:** ABD daha geniş bir korunma önlemi koydu: bazı **hücrelere tarife kotası**, kapsanan **modüllere daha yüksek tarife**.
+• Ders: aynı sektör, farklı yasal testleri ve kapsamları olan farklı soruşturmalarla karşılaşabilir.
+
+## CARD Üç çare yan yana
+| Özellik | Anti-damping | Telafi edici | Küresel korunma |
+| Tetik | ihraç fiyatı < normal değer | ithalata yarayan özgül sübvansiyon | ithalat artışı |
+| Zarar eşiği | maddi zarar | maddi zarar | ciddi zarar |
+| Olağan kapsam | soruşturulan ihracatçılar ya da kaynaklar | soruşturulan sübvansiyonlu kaynaklar | bütün kaynaklar (istisnalarla) |
+| Önlem ve sınırı | vergi ≤ damping marjı | vergi ≤ birim sübvansiyon | uyum ihtiyacıyla sınırlı tarife ya da kota |
+| Standart süre | 5 yıl (sunset), gözden geçirmeyle yenilenebilir | 5 yıl (sunset), gözden geçirmeyle yenilenebilir | ilk etapta en çok 4, toplam 8 yıl |
+• ==Sunset gözden geçirmesi (sunset review)==: önlem kalkarsa damping ya da sübvansiyon ile zararın **sürmesi ya da yeniden ortaya çıkması** olası mı?
+• Korunma önlemi uygulayan **gelişmekte olan ülkeler** toplam süreyi **2 yıl** daha uzatabilir.
+
+## CARD Sınıf alıştırması: ithal fayans
+:::ornek Notun son sayfası
+İthal fayans 80 dolar; ihracatçının kendi pazarında benzer fayans 100 dolar. Yabancı hükümet seçilmiş fayans üreticilerine birim başına 6 dolar veriyor olabilir. Birkaç kaynaktan fayans ithalatı hızla arttı; yurt içi inşaat sektörü küçülüyor.
+:::
+| Çare | İlk kanıt | Gereken ek bulgu |
+| Anti-damping | 20 dolar fiyat farkı | adil karşılaştırma, damping, maddi zarar ve nedensellik |
+| Telafi edici | birim başına 6 dolar olası hibe | fayda ve özgüllük, maddi zarar ve nedensellik |
+| Korunma | ithalatta hızlı artış | uygun bir artış, ciddi zarar ve nedensellik |
+• Fiyatlar karşılaştırılabilirse fiyat farkı ihraç fiyatının **%25**'i: 20 ÷ 80.
+• Her soruşturmada **inşaat talebinin zayıflamasından** gelen zarar, ilgili ithalatın verdiği zarardan **ayrılmalı**.
+
+## GEN remedyCalc
+
+## Q
+SRC: Not s. 1
+EN: Which trade remedy can be applied even when foreign suppliers sell at ordinary commercial prices?
+TR: Yabancı tedarikçiler olağan ticari fiyatlarla satsa bile hangi çare uygulanabilir?
++ A global safeguard
+- An antidumping duty
+- A countervailing duty
+- None of them, since every remedy requires unfair pricing or a subsidy
+HINT: Hangi çarenin tetiği yalnız ithalat artışı?
+EX: **Doğru cevap: küresel korunma önlemi (safeguard).**
+Korunma önleminin tetiği haksız fiyat ya da sübvansiyon değil, ciddi zarar veren **ithalat artışıdır**. Amaç sektöre uyum için zaman vermek.
+**Diğer şıklar neden yanlış?**
+• antidumping: ihraç fiyatının normal değerin altında olmasını ister.
+• countervailing: özgül bir sübvansiyon ister.
+• none of them: korunma önlemi tam da bu durum için var.
+
+## Q
+SRC: Not s. 1
+EN: An investigation finds that imports are priced below their normal value and are causing material injury. Which remedy addresses this?
+TR: İthalat normal değerin altında fiyatlanıyor ve maddi zarar veriyor. Hangi çare?
++ An antidumping duty
+- A countervailing duty
+- A global safeguard
+- A voluntary export restraint
+HINT: Normal değerin altında fiyat = ?
+EX: **Doğru cevap: anti-damping vergisi.**
+Tetik: ihraç fiyatı < normal değer (damping). Gerekenler: damping, maddi zarar, nedensellik.
+**Diğer şıklar neden yanlış?**
+• countervailing: sübvansiyona karşıdır.
+• safeguard: tetiği ithalat artışı ve ciddi zarar; haksız fiyat gerekmez.
+• VER: ihracatçının "gönüllü" miktar kısıtlaması; bir ticaret çaresi değil.
+
+## Q
+SRC: Not s. 1 ve 9
+EN: Which remedy generally covers a product from all origins, rather than only the investigated sources?
+TR: Hangi çare genelde ürünü bütün kaynaklardan kapsar?
++ A global safeguard
+- An antidumping duty
+- A countervailing duty
+- Both antidumping and countervailing duties
+HINT: "Global" kelimesi ipucu.
+EX: **Doğru cevap: küresel korunma önlemi.**
+Korunma önlemi ürünü kaynağı ne olursa olsun kapsar (istisnalarla). AD ve CVD normalde soruşturulan ihracatçılara ya da ülkelere uygulanır.
+**Diğer şıklar neden yanlış?**
+• antidumping / countervailing: soruşturulan kaynaklara özgü.
+• both: ikisi de kaynağa özgü.
+
+## Q
+SRC: Not s. 2
+EN: A firm sells at home for 25 dollars and exports at 15 dollars. If 25 dollars is the comparable normal value, what is the dumping margin as a share of the export price?
+TR: Yurt içi fiyat 25, ihraç fiyatı 15. Damping marjı ihraç fiyatının yüzde kaçı?
++ About 66.7%
+- 40%
+- 10%
+- 60%
+HINT: Fark ÷ ihraç fiyatı.
+EX: **Doğru cevap: yaklaşık %66.7.**
+**Adım adım:** fark 25 − 15 = 10 dolar; 10 ÷ 15 = 2/3 ≈ %66.7.
+**Diğer şıklar neden yanlış?**
+• %40: 10 ÷ 25; payda normal değer alınmış.
+• %10: dolar farkı yüzde sanılmış.
+• %60: 15 ÷ 25.
+
+## Q
+SRC: Not s. 2
+EN: According to the note, which statement about dumping is correct?
+TR: Notta damping için hangisi doğru?
++ A firm can earn additional profit from exports priced below normal value without any intent to drive competitors out of the market
+- Dumping is only defined when the exporter intends to monopolize the foreign market
+- Exporting below the home price always reduces the exporter's total profit
+- Dumping occurs whenever the government subsidizes an export
+HINT: Örnekte kâr 50'den 100'e çıktı.
+EX: **Doğru cevap: niyet olmadan da kâr eder.**
+Örnekte 15 dolarlık ihracat MC'nin (10) üstünde: her birim 5 kâr bırakır, kâr 50'den 100'e çıkar. Damping bir fiyatlama kararıdır, yıkıcı niyet şart değil.
+**Diğer şıklar neden yanlış?**
+• intends to monopolize: tanımda niyet yok.
+• always reduces profit: örnekte kârı artırdı.
+• subsidy: o telafi edici verginin konusu.
+
+## Q
+SRC: Not s. 3
+EN: If the exporter's home-market price cannot support a proper comparison, how may authorities determine normal value?
+TR: İhracatçının yurt içi fiyatı uygun karşılaştırma vermiyorsa normal değer nasıl belirlenir?
++ Use a representative third-country price, or construct it from production costs plus reasonable expenses and profit
+- Use the importing country's own domestic price for the product
+- Use the export price plus the importing country's tariff
+- Normal value cannot be determined, so no antidumping duty is possible
+HINT: İki seçenek: üçüncü ülke ya da maliyetten oluşturma.
+EX: **Doğru cevap: üçüncü ülke fiyatı ya da oluşturulmuş normal değer.**
+Oluşturulmuş normal değer = üretim maliyeti + makul giderler + kâr. (Bölüm 9'daki güneş paneli örneğinde maliyetler Tayland verisiyle tahmin edilmişti.)
+**Diğer şıklar neden yanlış?**
+• importing country's price: karşılaştırma ihracatçının tarafındaki fiyatla yapılır.
+• export price plus tariff: böyle bir kural yok.
+• cannot be determined: iki alternatif yöntem var.
+
+## Q
+SRC: Not s. 3
+EN: An antidumping investigation must establish:
+TR: Anti-damping soruşturması neyi kanıtlamalı?
++ Dumping, injury, and a causal link between the dumped imports and the injury
+- Dumping and the exporter's predatory intent
+- Serious injury and unforeseen developments
+- A specific subsidy and material injury
+HINT: Üç karar: damping → zarar → nedensellik.
+EX: **Doğru cevap: damping, zarar ve nedensellik.**
+**Diğer şıklar neden yanlış?**
+• predatory intent: niyet gerekmez.
+• serious injury and unforeseen developments: korunma önleminin testleri.
+• specific subsidy: telafi edici verginin testi.
+
+## Q
+SRC: Not s. 3
+EN: Under the Anti-Dumping Agreement, "injury" covers:
+TR: Anti-damping anlaşmasında "zarar" neleri kapsar?
++ Material injury, a threat of material injury, or material retardation of the establishment of an industry
+- Only serious injury, meaning significant overall impairment
+- Only bankruptcies of domestic firms
+- Any fall in domestic profits, whatever its cause
+HINT: Maddi zarar, tehdidi, kuruluşun gecikmesi.
+EX: **Doğru cevap: maddi zarar, maddi zarar tehdidi ya da sektörün kurulmasının maddi gecikmesi.**
+**Diğer şıklar neden yanlış?**
+• serious injury: korunma önleminin daha yüksek eşiği.
+• bankruptcies: zarar iflasla sınırlı değil.
+• any fall in profits: diğer nedenlerin (talep düşüşü gibi) etkisi ayrılmalı.
+
+## Q
+SRC: Not s. 3
+EN: What sets the maximum antidumping duty?
+TR: Anti-damping vergisinin üst sınırını ne belirler?
++ The dumping margin
+- The subsidy per unit
+- The importing country's bound tariff
+- The out-of-quota tariff rate
+HINT: Vergi neyi aşamaz?
+EX: **Doğru cevap: damping marjı.**
+**Diğer şıklar neden yanlış?**
+• subsidy per unit: telafi edici verginin sınırı.
+• bound tariff: bağlı tarife olağan tarifenin tavanıdır; AD vergisinin sınırı değil.
+• out-of-quota rate: tarife kotasının parçası.
+
+## Q
+SRC: Not s. 4
+EN: Under WTO rules, a subsidy is "specific" when:
+TR: Sübvansiyon ne zaman "özgül" sayılır?
++ Access to it is limited, in law or in practice, to particular enterprises, industries, or regions
+- It is paid as a fixed amount per unit
+- It is available equally to all firms in the economy
+- It is paid only to exporters in agriculture
+HINT: Erişim kimlerle sınırlı?
+EX: **Doğru cevap: erişim belirli işletme, sektör ya da bölgelerle sınırlı.**
+**Diğer şıklar neden yanlış?**
+• fixed amount per unit: ödeme biçimi özgüllüğü belirlemez.
+• available to all: bu özgül değildir.
+• only agriculture exporters: özgüllük tarıma ya da ihracata özgü değil.
+
+## Q
+SRC: Not s. 4
+EN: In a small exporting country, how does a production subsidy differ from an export subsidy?
+TR: Küçük ihracatçı ülkede üretim sübvansiyonu ihracat sübvansiyonundan nasıl farklı?
++ With a production subsidy, domestic consumers keep paying the world price; with an export subsidy, the domestic price rises and consumption falls
+- With a production subsidy, the domestic price rises more than with an export subsidy
+- Only the export subsidy raises the return received by producers
+- A production subsidy reduces domestic output
+HINT: Tüketici fiyatına bak.
+EX: **Doğru cevap: üretim sübvansiyonunda tüketici dünya fiyatını öder.**
+İki sübvansiyon da üreticinin aldığını ve üretimi artırır. Fark tüketicide: ihracat sübvansiyonu yurt içi fiyatı yükseltir (tüketim düşer), üretim sübvansiyonu yükseltmez.
+**Diğer şıklar neden yanlış?**
+• price rises more: üretim sübvansiyonunda yurt içi fiyat hiç artmaz.
+• only export subsidy raises return: ikisi de artırır.
+• reduces output: üretimi artırır.
+
+## Q
+SRC: Not s. 4
+EN: Which subsidies does the WTO generally prohibit?
+TR: WTO hangi sübvansiyonları genelde yasaklar?
++ Subsidies contingent on export performance or on the use of domestic over imported goods
+- All production subsidies
+- All subsidies given to firms in poorer regions
+- Any government payment that benefits consumers
+HINT: İhracata bağlı ya da yerli girdi şartlı.
+EX: **Doğru cevap: ihracat performansına ya da yerli malı tercih şartına bağlı sübvansiyonlar.**
+**Diğer şıklar neden yanlış?**
+• all production subsidies: yasak değil; ama özgülse ve zarar veriyorsa CVD'ye konu olabilir.
+• poorer regions: bölgesel destek özgül olabilir, ama kendiliğinden yasak değil.
+• benefits consumers: tanım üreticiye fayda üzerine kurulu.
+
+## Q
+SRC: Not s. 5
+EN: An investigation establishes a subsidy of 6 dollars per unit on an imported product, plus material injury and causation. What is the maximum countervailing duty?
+TR: Birim başına 6 dolar sübvansiyon, maddi zarar ve nedensellik bulundu. CVD en çok ne olabilir?
++ 6 dollars per unit
+- 12 dollars per unit, to deter future subsidies
+- The full gap between the export price and the normal value
+- There is no upper limit once injury is found
+HINT: CVD neyi dengeler?
+EX: **Doğru cevap: birim başına 6 dolar.**
+CVD sübvansiyonu dengelemek içindir; birim sübvansiyonu aşamaz.
+**Diğer şıklar neden yanlış?**
+• 12 dollars: cezalandırıcı vergi yok.
+• price gap: o damping marjı, AD vergisinin sınırı.
+• no limit: sınır birim sübvansiyon.
+
+## Q
+SRC: Not s. 5
+EN: Besides a domestic countervailing-duty investigation, how else can a government respond to a foreign subsidy?
+TR: Yurt içi CVD soruşturması dışında yabancı sübvansiyona nasıl karşılık verilebilir?
++ By challenging it through WTO dispute settlement, which can lead to WTO-authorized countermeasures, as in the Airbus–Boeing cases
+- By imposing a global safeguard on the subsidizing country only
+- By asking the exporting country for a voluntary export restraint
+- By imposing an antidumping duty equal to the subsidy
+HINT: İkinci yol WTO'dan geçer.
+EX: **Doğru cevap: WTO uyuşmazlık çözümü.**
+Bir WTO üyesi öbürünün sübvansiyonuna ya da onun olumsuz etkilerine itiraz eder; uyulmazsa WTO izniyle karşı önlem gelebilir (Airbus, DS316).
+**Diğer şıklar neden yanlış?**
+• safeguard on one country: küresel korunma kaynaktan bağımsızdır, sübvansiyona yanıt değildir.
+• VER: bir ticaret çaresi değil.
+• antidumping equal to subsidy: AD dampinge karşıdır; sübvansiyona karşı CVD konur.
+
+## Q
+SRC: Not s. 6 ve 9
+EN: How does the injury standard for a safeguard compare with that for antidumping and countervailing duties?
+TR: Korunma önleminin zarar eşiği AD ve CVD ile nasıl karşılaştırılır?
++ Safeguards require serious injury, a higher threshold than the material injury required for antidumping and countervailing duties
+- All three require only material injury
+- Safeguards require no injury finding at all
+- Antidumping duties require serious injury, while safeguards require only material injury
+HINT: Haksızlık yoksa eşik daha yüksek.
+EX: **Doğru cevap: korunma ciddi zarar ister; bu maddi zarardan yüksek bir eşik.**
+Korunma önlemi "adil" ticarete karşı kullanıldığı için daha zor bir test ister: önemli genel bozulma.
+**Diğer şıklar neden yanlış?**
+• all material: korunma için yanlış.
+• no injury: üçü de zarar ister.
+• reversed: eşikler ters yazılmış.
+
+## Q
+SRC: Not s. 6
+EN: Imports stay at 100,000 units while domestic production falls from 500,000 to 400,000 units. Which statement is correct?
+TR: İthalat 100,000'de sabit, yurt içi üretim 500,000'den 400,000'e düştü. Hangisi doğru?
++ Imports relative to domestic production rise from 20% to 25%: a relative increase that can count for a safeguard
+- Imports did not increase, so a safeguard is impossible
+- The ratio falls from 25% to 20%
+- This is evidence of dumping
+HINT: 100,000 ÷ 500,000 ve 100,000 ÷ 400,000.
+EX: **Doğru cevap: oran %20'den %25'e çıkar; göreli artış.**
+Korunma için artış mutlak ya da yurt içi üretime göre olabilir. Yine de ciddi zarar ve nedensellik ayrıca kanıtlanmalı.
+**Diğer şıklar neden yanlış?**
+• impossible: göreli artış da sayılır.
+• falls: oran ters hesaplanmış.
+• dumping: fiyat bilgisi yok; damping fiyata bakar.
+
+## Q
+SRC: Not s. 7
+EN: A safeguard that lasts more than one year must:
+TR: Bir yıldan uzun süren korunma önlemi ne yapmalı?
++ Be progressively liberalized
+- Be converted into an antidumping duty
+- Apply only to the largest exporting country
+- Be raised each year to protect the industry
+HINT: Önlem giderek gevşer.
+EX: **Doğru cevap: aşamalı olarak serbestleştirilmeli.**
+Önlem gerekli olanla sınırlı olmalı ve uyumu kolaylaştırmalı.
+**Diğer şıklar neden yanlış?**
+• antidumping: ayrı çare, ayrı testler.
+• largest exporter: küresel korunma bütün kaynaklara uygulanır.
+• raised: tersi.
+
+## Q
+SRC: Not s. 9
+EN: What is the standard duration of these measures?
+TR: Önlemlerin standart süresi nedir?
++ Antidumping and countervailing duties: a five-year sunset unless renewed after review; safeguards: normally up to four years initially and eight in total
+- All three expire automatically after one year
+- Safeguards: a five-year sunset; antidumping duties are permanent
+- Antidumping duties: up to four years; safeguards: a five-year sunset
+HINT: AD/CVD 5; korunma 4 + toplam 8.
+EX: **Doğru cevap: AD ve CVD 5 yıl (gözden geçirmeyle yenilenebilir); korunma 4, toplam 8 yıl.**
+Gelişmekte olan ülkeler korunmada toplam süreyi 2 yıl uzatabilir.
+**Diğer şıklar neden yanlış?**
+• one year: bir yıl, aşamalı serbestleştirme eşiği; süre değil.
+• permanent: AD 5 yılda sona erer (sunset).
+• reversed: süreler yer değiştirmiş.
+
+## Q
+SRC: Not s. 9
+EN: What does a sunset review examine?
+TR: Sunset gözden geçirmesi neyi inceler?
++ Whether expiry would likely lead to continuation or recurrence of the underlying practice and injury
+- Whether the exporting country has joined the WTO
+- Whether the duty should be doubled
+- Whether imports have risen relative to domestic production
+HINT: Önlem kalkarsa ne olur?
+EX: **Doğru cevap: önlem kalkarsa uygulamanın ve zararın sürüp sürmeyeceği ya da yeniden başlayıp başlamayacağı.**
+**Diğer şıklar neden yanlış?**
+• WTO membership: ilgisiz.
+• doubled: gözden geçirme vergiyi artırmak için değil, sürdürüp sürdürmemek için.
+• relative increase: korunma önleminin başlangıç testi.
+
+## Q
+SRC: Not s. 7
+EN: In the EU steel safeguard challenged by Türkiye (DS595), how was the measure designed, and what did the panel find?
+TR: Türkiye'nin itiraz ettiği AB çelik korunma önlemi nasıl tasarlanmıştı, panel ne buldu?
++ Duty-free imports within tariff-rate quotas and a 25% out-of-quota duty; the EU had insufficiently explained how unforeseen developments led to increased imports
+- A 25% duty on Turkish steel only; Türkiye was found to be dumping
+- A total ban on steel imports; the panel found prohibited Turkish subsidies
+- Antidumping duties on all steel; the panel found no injury
+HINT: Tarife kotası + öngörülemeyen gelişmeler.
+EX: **Doğru cevap: kota içi vergisiz, kota dışı %25; AB öngörülemeyen gelişmeleri yeterince açıklamamış.**
+GATT Madde XIX artışı öngörülemeyen gelişmelere bağlar; AB bu bağı yeterince açıklayamadı.
+**Diğer şıklar neden yanlış?**
+• Turkish steel only: korunma küresel; damping bulgusu yok.
+• ban, subsidies: önlem tarife kotasıydı; sübvansiyon konusu yok.
+• antidumping: bu bir korunma önlemi davası.
+
+## Q
+SRC: Not s. 7
+EN: A tariff-rate quota:
+TR: Tarife kotası nedir?
++ Applies a lower tariff to imports up to a threshold quantity and a higher tariff to imports above it
+- Bans all imports above the quota
+- Applies a tariff only to subsidized imports
+- Sets the tariff equal to the dumping margin
+HINT: Eşikte oran değişir.
+EX: **Doğru cevap: eşiğe kadar düşük, eşiğin üstünde yüksek tarife.**
+Kota dışında da ithalat sürebilir, ama daha yüksek oranla.
+**Diğer şıklar neden yanlış?**
+• bans: o katı kota; tarife kotasında ithalat sürer.
+• subsidized imports: o CVD.
+• dumping margin: o AD vergisinin sınırı.
+
+## Q
+SRC: Not s. 8
+EN: In the U.S. solar industry, which sequence of remedies took place?
+TR: ABD güneş paneli sektöründe çareler hangi sırayla geldi?
++ 2012: antidumping and countervailing duty orders on imports from China; 2017: a safeguard investigation under Section 201; 2018: a broader safeguard with a tariff-rate quota on cells and higher duties on modules
+- 2012: a global safeguard on all origins; 2018: antidumping duties on China only
+- 2012: countervailing duties only; 2017: a voluntary export restraint by China
+- 2012: a safeguard on China only; 2017: antidumping duties on all origins
+HINT: Önce Çin'e özel, sonra küresel.
+EX: **Doğru cevap: 2012 AD + CVD (Çin), 2017 Bölüm 201 soruşturması, 2018 korunma önlemi.**
+2012'de test maddi zarar; 2017'de ciddi zarar ("substantial cause of serious injury").
+**Diğer şıklar neden yanlış?**
+• safeguard first: sıra ters.
+• CVD only, VER: 2012'de hem AD hem CVD; VER yok.
+• safeguard on China only: korunma küresel, AD kaynağa özgü.
+
+## Q
+SRC: Not s. 10 · Sınıf alıştırması
+EN: Imported tiles sell for 80 dollars and comparable tiles sell for 100 dollars in the exporter's home market. If the prices are comparable, what is the illustrative price gap as a share of the export price?
+TR: İthal fayans 80, ihracatçının pazarında 100 dolar. Fark ihraç fiyatının yüzde kaçı?
++ 25%
+- 20%
+- 80%
+- 125%
+HINT: 20 ÷ 80.
+EX: **Doğru cevap: %25.**
+**Adım adım:** fark 100 − 80 = 20; 20 ÷ 80 = 1/4 = %25.
+**Diğer şıklar neden yanlış?**
+• %20: 20 ÷ 100; payda normal değer alınmış.
+• %80: 80 ÷ 100.
+• %125: 100 ÷ 80.
+
+## Q
+SRC: Not s. 10 · Sınıf alıştırması
+EN: In the tile exercise, the foreign government may give selected producers 6 dollars per unit. What must a countervailing-duty investigation still establish?
+TR: Fayans örneğinde birim başına 6 dolar olası hibe var. CVD soruşturması daha neyi kanıtlamalı?
++ That the grant confers a benefit and is specific, plus material injury and causation
+- Only that tile imports have risen sharply
+- That the tiles are sold below normal value
+- Nothing more, since a grant automatically allows a duty of any size
+HINT: Fayda + özgüllük + maddi zarar + nedensellik.
+EX: **Doğru cevap: fayda ve özgüllük, maddi zarar ve nedensellik.**
+**Diğer şıklar neden yanlış?**
+• imports risen: korunma testi.
+• below normal value: AD testi.
+• nothing more: CVD de soruşturma ister ve birim sübvansiyonla sınırlıdır.
+
+## Q
+SRC: Not s. 10 · Sınıf alıştırması
+EN: Tile imports are rising while domestic construction is shrinking. What must the authorities do in each investigation?
+TR: Fayans ithalatı artarken inşaat küçülüyor. Yetkililer her soruşturmada ne yapmalı?
++ Separate injury caused by weaker construction demand from injury caused by the relevant imports
+- Ignore construction demand, because only imports matter
+- Treat the fall in construction demand as proof of dumping
+- Automatically choose the remedy with the lowest injury threshold
+HINT: Diğer nedenler ayrılır.
+EX: **Doğru cevap: zayıf inşaat talebinin zararını ithalatın zararından ayırmak.**
+Üç çarede de nedensellik kurulmalı; diğer nedenlerin etkisi ithalata yüklenmemeli.
+**Diğer şıklar neden yanlış?**
+• ignore demand: tam tersi; diğer nedenler incelenmeli.
+• proof of dumping: damping fiyata bakar.
+• lowest threshold: çare, tetiğe ve kanıta göre seçilir.
 
 --- LESSON u11a | HM | Yurt içi tekel: tarife ve kota
 FX: Ticaretsiz tekel :: MR = MC, P_M > P_C (miktarı kısar, fiyatı yükseltir)

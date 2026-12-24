@@ -1,5 +1,5 @@
 CONTENT.push(String.raw`
-=== UNIT u10 | Bölüm 8 · Final | Tam Rekabette İthalat Tarifeleri ve Kotaları | GATT maddeleri, tüketici ve üretici artığı, küçük ve büyük ülkede tarife, optimal tarife, kotalar ve kota rantları, MFA
+=== UNIT u10 | Bölüm 8 | Tam Rekabette İthalat Tarifeleri ve Kotaları | GATT maddeleri, tüketici ve üretici artığı, küçük ve büyük ülkede tarife, optimal tarife, kotalar ve kota rantları, MFA
 
 --- LESSON u10a | GATT | Ticaret politikası ve GATT kuralları
 FX: Ticaret politikası :: ithalat tarifesi (vergi), ithalat kotası (miktar sınırı), ihracat sübvansiyonu
