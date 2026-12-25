@@ -633,4 +633,308 @@ Afrika Birliği ve Arap Birliği de daha geniş örgütler.
 **Diğer şıklar neden yanlış?** APEC ortak dış tarife, ortak para ya da serbest ticaret anlaşması değil; ders notu bunu ayrıca vurguluyor.
 
 ## GEN tradeDiv
+
+--- LESSON u6x | 2V | Sınav tarzı sorular: seminer (Bölüm 11)
+## CARD Hoca bu kaynaktan nasıl sorar?
+• Vize 1'de bu seminerden 5 soru geldi, hepsi belli bir slayttan kısa bir senaryoyla soruldu (STA mı gümrük birliği mi, bağlı tarife %15/%8/%12, iç vergi = ulusal muamele, Madde XXIV, 140/110/100 tablosu). Vize 2'de seminer yine var: bu kez sorulmayan slaytlara çalış (WTO yapısı, GATS, uyuşmazlık çözümü, davalar, AB–Türkiye, yapı taşı ya da engel).
+• Tuzak kalıbı: "otomatik olarak", "her zaman", "bütün üyeler" diyen şık neredeyse hep yanlış. Seminer hep koşul koyar: Madde XX'de amaç meşru olsa da uygulama ayrımcı olmamalı; bildirim uygunluk onayı değildir; MPIA yalnızca rıza gösterenleri bağlar.
+• Ezber yıllar ve sayılar: GATT 1947 (23 hükümet), 1948 geçici uygulama; Kennedy 1964–67 (tarife + anti-damping kodu), Tokyo 1973–79 (tarife dışı engeller için kodlar), Uruguay 1986–94 (WTO'yu kurdu); WTO 1 Ocak 1995; Doha 2001; ticaretin kolaylaştırılması 2013'te bitti, 2017'de yürürlükte; balıkçılık 2022'de kabul, 2025'te yürürlükte; 166 üye, %98; temel MFN tarifesi %72; Temyiz Organı Aralık 2019'dan beri çalışmıyor.
+• Karıştırılan çiftler: GATT'ta kaybeden raporu engelleyebilirdi, WTO'da negatif uzlaşma var; uyumlaştırma (ortak kural) ile karşılıklı tanıma (öbürünün kuralını kabul); GPA yalnızca taraflarını bağlar, bilgi teknolojisi indirimleri MFN ile herkese; ortak pazar (emek + sermaye), ekonomik birlik (politika koordinasyonu), parasal birlik (ortak para politikası).
+• GATS'ın 4 biçimini örnekle bil: internetten danışmanlık = sınır ötesi sunum; yurt dışında okumak ya da tedavi olmak = yurt dışında tüketim; yurt dışında şube = ticari varlık; kısa süreliğine giden mühendis = gerçek kişilerin geçici varlığı.
+• Tablo sorusunda önce tarifeli fiyatları yaz, en ucuzu seç; sonra refah = tüketici kazancı − kaybedilen tarife geliri. Başlangıçta ithalat yoksa kaybedilecek tarife geliri de yoktur: ticaret yaratma, refah artar.
+• AB–Türkiye: 1996'dan beri; sanayi malları; hizmetler ve kamu alımları kapsam dışı; Türkiye'nin AB kurumlarında oyu yok; AB'nin üçüncü ülkeyle anlaşması Türk ihracatçısına otomatik erişim vermez.
+
+## Q
+SRC: Sınav tarzı · seminer slayt 2
+EN: According to the seminar, countries can gain from unilateral liberalisation, yet trade agreements still help solve cooperation problems. Which statement correctly explains one such problem?
+TR: Tek taraflı serbestleşme de kazandırırken anlaşmalar hangi işbirliği sorununu çözer?
++ A large economy may use a tariff to shift part of its cost onto foreign exporters, inviting retaliation; negotiation can limit this conflict over the terms of trade.
+- Unilateral liberalisation always lowers national welfare, so tariffs can be reduced only through negotiated agreements.
+- The terms of trade are the price of imports relative to the price of exports, so a tariff always worsens a large economy's terms of trade.
+- Only small economies can shift tariff costs onto foreign exporters, so agreements mainly restrain small members.
+- Reciprocity requires all members to adopt identical tariffs, which eliminates terms-of-trade effects altogether.
+HINT: Büyük bir ülke tarifeyle maliyetin bir kısmını kime yükleyebilir? Karşı taraf buna nasıl tepki verir?
+EX: **Doğru cevap: Büyük ülke tarifeyle maliyeti yabancı ihracatçıya yükleyebilir, bu misilleme getirir; müzakere bu dış ticaret hadleri çatışmasını sınırlar.**
+Seminer önce tek taraflı serbestleşmenin de kazandırabileceğini söyler. Sorun büyük ekonomilerde: tarife, yabancı ihracatçının eline geçen fiyatı düşürerek maliyetin bir kısmını ona kaydırabilir. Öteki ülke misilleme yapar ve iki taraf da kaybeder. Anlaşma bu çatışmayı sınırlar. Dış ticaret hadleri (terms of trade) = ihraç fiyatı / ithal fiyatı.
+**Diğer şıklar neden yanlış?**
+• Tek taraflı hep zararlı: Seminer tersini söyler; tek taraflı serbestleşme de kazandırabilir.
+• Tanım ters: Dış ticaret hadleri ihraç fiyatının ithal fiyatına oranıdır; büyük ülkenin tarifesi hadleri iyileştirebilir, kötüleştirmez.
+• Küçük ülke: Maliyeti yabancıya kaydırabilen büyük ekonomilerdir; küçük ülke dünya fiyatını etkileyemez.
+• Aynı tarife şartı: Karşılıklılık aynı tarifeleri gerektirmez (slayt 8); bir taviz değişimidir.
+
+## Q
+SRC: Sınav tarzı · seminer slayt 3
+EN: Which statement about the path from interwar protectionism to the WTO is correct?
+TR: Savaşlar arası korumacılıktan WTO'ya giden yol hakkında hangisi doğru?
++ Because the proposed International Trade Organization failed to enter into force, the GATT organised trade relations, and GATT 1994 remains the WTO's core agreement on goods.
+- The International Trade Organization entered into force in 1948 and was renamed the World Trade Organization in 1995.
+- The Kennedy Round addressed non-tariff barriers through additional codes, whereas the Tokyo Round reduced tariffs and negotiated an anti-dumping code.
+- The WTO replaced the GATT text entirely in 1995, so GATT rules no longer govern trade in goods.
+- Twenty-three governments signed the Marrakesh Agreement in 1947, and it was applied provisionally from 1948.
+HINT: Önerilen örgüt yürürlüğe girebildi mi? GATT bugün hâlâ bir işe yarıyor mu?
+EX: **Doğru cevap: ITO yürürlüğe giremedi, ticareti GATT düzenledi; GATT 1994 bugün WTO'nun temel mal anlaşması.**
+Savaşlar arası korumacılık, savaş sonrası işbirliğini doğurdu. 1947'de 23 hükümet GATT'ı imzaladı, 1948'de geçici uygulama başladı. Kennedy Turu (1964–67) tarifeleri indirdi ve anti-damping kodu yaptı; Tokyo Turu (1973–79) tarife dışı engelleri ek kodlarla ele aldı. Uruguay Turu (1986–94) kapsamı genişletti ve WTO'yu kurdu; 1994 Marakeş Anlaşması'yla kurulan WTO 1 Ocak 1995'te çalışmaya başladı.
+**Diğer şıklar neden yanlış?**
+• ITO yürürlüğe girdi: Girmedi; boşluğu GATT doldurdu. WTO, ITO'nun yeni adı değil.
+• Kennedy ve Tokyo ters: Kennedy tarife indirimi + anti-damping kodu; Tokyo tarife dışı engeller için ek kodlar.
+• GATT tamamen kalktı: GATT 1994 WTO'nun içinde, mal ticaretinin temel anlaşması olarak sürüyor.
+• Marakeş 1947'de: 1947'de imzalanan GATT'tır; Marakeş Anlaşması 1994'te imzalandı ve WTO'yu kurdu.
+
+## Q
+SRC: Sınav tarzı · seminer slayt 4
+EN: Which statement about WTO negotiations after the Uruguay Round is correct?
+TR: Uruguay Turu'ndan sonraki WTO müzakereleri hakkında hangisi doğru?
++ The Doha Round began in 2001 without producing a comprehensive settlement, but progress continued on particular issues; for example, trade facilitation negotiations concluded in 2013 and entered into force in 2017.
+- The Doha Round was concluded as a single undertaking at Nairobi in 2015, where members adopted all pending agreements as one package.
+- Under the Uruguay Round's single undertaking, each member chose individually which of the resulting agreements it would accept.
+- The Government Procurement Agreement binds every WTO member, whereas information technology participants grant their tariff cuts only to one another.
+- Once the participants in a plurilateral initiative reach consensus among themselves, the initiative automatically becomes part of WTO law.
+HINT: Doha kapsamlı bir sonuca ulaştı mı? Ulaşmadıysa ilerleme nasıl sağlandı?
+EX: **Doğru cevap: Doha (2001) kapsamlı bir sonuç vermedi; ama belli konularda ilerleme oldu, örneğin ticaretin kolaylaştırılması (2013'te bitti, 2017'de yürürlüğe girdi).**
+Uruguay Turu anlaşmaları büyük ölçüde ortak bir paketti: tek taahhüt (single undertaking). Doha'dan sonra ilerleme tek tek konularda geldi: Nairobi 2015'te tarımsal ihracat sübvansiyonları; balıkçılık kuralları 2022'de kabul edildi, 2025'te yürürlüğe girdi. Çoğul taraflı (plurilateral) girişimler üyelerin yalnızca bir alt kümesini kapsar.
+**Diğer şıklar neden yanlış?**
+• Doha Nairobi'de bitti: Nairobi 2015 yalnızca tarımsal ihracat sübvansiyonlarını ele aldı; Doha kapsamlı bir sonuca ulaşmadı.
+• Tek taahhütte seçme: Tek taahhüt büyük ölçüde ortak bir pakettir; üyeler anlaşmaları tek tek seçmez.
+• GPA ve BT ters: GPA yalnızca taraflarını bağlar; bilgi teknolojisi katılımcıları indirimleri MFN esasıyla herkese uygular.
+• Katılımcı uzlaşması yeter: Seminer açıkça söyler: katılımcıların uzlaşması tek başına yeni girişimi WTO hukukuna katmaz.
+
+## Q
+SRC: Sınav tarzı · seminer slayt 5
+EN: Which statement about the WTO's structure and membership is correct?
+TR: WTO'nun yapısı ve üyeliği hakkında hangisi doğru?
++ The General Council oversees ordinary work and also convenes as the Dispute Settlement Body and as the Trade Policy Review Body.
+- The Secretariat is the WTO's highest authority and takes binding decisions on members' behalf.
+- The Ministerial Conference consists of a small group of the largest members and meets every five years.
+- Only sovereign states can join the WTO; autonomous customs territories are excluded from membership.
+- An applicant becomes a member automatically once it applies, without a policy review or market-access negotiations.
+HINT: WTO üyelerin yönettiği bir örgüt: kararı kim alır, hangi organ hangi işi yapar?
+EX: **Doğru cevap: Genel Konsey günlük işleri yürütür; Uyuşmazlık Çözüm Organı ve Ticaret Politikası İnceleme Organı olarak da toplanır.**
+WTO üyelerin yönettiği (member-driven) bir örgüttür; karar yetkisi hükümetlerdedir. En üst organ Bakanlar Konferansı: bütün üyeler, en az iki yılda bir. Mal, Hizmet ve TRIPS Konseyleri anlaşmaları denetler; Sekretarya araştırma ve teknik destek verir. 2026'da 166 üye, dünya ticaretinin %98'i.
+**Diğer şıklar neden yanlış?**
+• Sekretarya en üstte: Sekretarya yalnızca araştırma ve teknik destek verir; karar yetkisi hükümetlerde.
+• Bakanlar Konferansı dar: Bütün üyelerden oluşur ve en az iki yılda bir toplanır.
+• Yalnızca devletler: Özerk gümrük bölgeleri de üye olabilir.
+• Otomatik üyelik: Politika incelemesi, pazara giriş müzakeresi ve katılım paketinin onayı (normalde uzlaşmayla) gerekir.
+
+## Q
+SRC: Sınav tarzı · seminer slayt 6
+EN: Classify two services transactions using the GATS modes of supply. An engineer from India travels to the United Kingdom for six months to install software for a British client _____, while a resident of the United Kingdom travels to Türkiye for dental treatment _____.
+TR: Hindistanlı mühendis 6 aylığına İngiltere'ye gidiyor; İngiliz hasta tedavi için Türkiye'ye geliyor. Bunlar hangi GATS biçimleri?
++ Temporary presence of natural persons; consumption abroad.
+- Consumption abroad; temporary presence of natural persons.
+- Commercial presence; cross-border delivery.
+- Cross-border delivery; consumption abroad.
+- Temporary presence of natural persons; commercial presence.
+HINT: Her işlemde kim yer değiştiriyor: hizmeti veren mi, hizmeti alan mı?
+EX: **Doğru cevap: Gerçek kişilerin geçici varlığı; yurt dışında tüketim.**
+Mühendis hizmeti satan kişidir ve geçici olarak alıcının ülkesine gider: gerçek kişilerin geçici varlığı. Hasta hizmeti alan kişidir ve hizmeti almak için yurt dışına gider: yurt dışında tüketim (yurt dışında okumak gibi). Ticari varlık, yurt dışında şube ya da şirket kurmaktır; sınır ötesi sunumda ise yalnızca hizmet sınırı geçer (örneğin internetten).
+**Diğer şıklar neden yanlış?**
+• Sıra ters: Gezen mühendis hizmeti satar, gezen hasta hizmeti alır; iki biçim yer değiştirmiş.
+• Ticari varlık; sınır ötesi: Mühendis şube kurmadı, kendisi gitti; hasta hizmeti evinden almadı, kendisi gitti.
+• Sınır ötesi sunum: Hizmet internetten gelmiyor; mühendis bizzat gidiyor.
+• Hasta için ticari varlık: Hasta şirket kurmuyor; tüketici olarak yurt dışına gidiyor.
+
+## Q
+SRC: Sınav tarzı · seminer slayt 6
+EN: Which statement about the coverage of WTO agreements is correct?
+TR: WTO anlaşmalarının kapsamı hakkında hangisi doğru?
++ TRIPS sets minimum standards for the protection and enforcement of intellectual property, and its flexibilities, including compulsory licensing, matter for access to medicines.
+- TRIPS sets maximum standards of intellectual property protection, so members may not offer stronger protection than the agreement specifies.
+- Under GATS, national treatment applies automatically to every service sector, so members cannot schedule limitations such as foreign-equity caps.
+- The TBT and SPS agreements govern trade in services, while the GATS disciplines product regulations and health measures for goods.
+- Trade remedies and customs procedures fall outside WTO agreements and are left entirely to national discretion.
+HINT: TRIPS bir taban mı koyar, bir tavan mı? GATS'ta taahhütler nasıl verilir?
+EX: **Doğru cevap: TRIPS asgari koruma ve uygulama standartları koyar; zorunlu lisans gibi esneklikleri ilaca erişim için önemlidir.**
+Mallar: GATT ve ilgili anlaşmalar tarife, kota ve sübvansiyonları; TBT ve SPS ürün düzenlemeleri ve sağlık önlemlerini düzenler; başka anlaşmalar ticaret önlemlerini ve gümrük usullerini kapsar. Hizmetler: GATS'ta üyeler pazara giriş ve ulusal muamele taahhütlerini sektöre ve sunum biçimine göre listeler; yabancı sermaye tavanı gibi sınırlamalar koyabilir.
+**Diğer şıklar neden yanlış?**
+• Azami standart: TRIPS taban (asgari) standart koyar, tavan değil.
+• GATS'ta otomatik muamele: Hizmetlerde ulusal muamele listelenen taahhütlere bağlıdır; yabancı sermaye tavanı gibi sınırlamalar konabilir.
+• TBT/SPS hizmetlerde: TBT ve SPS malların ürün düzenlemeleri ve sağlık önlemleriyle ilgilidir; GATS hizmetleri düzenler.
+• Ticaret önlemleri dışarıda: Seminer, ticaret önlemlerini ve gümrük usullerini kapsayan WTO anlaşmaları olduğunu söyler.
+
+## Q
+SRC: Sınav tarzı · seminer slayt 9
+EN: A WTO member restricts imports of a product, citing the protection of human health. Assuming GATT Article XX is the relevant provision, which assessment is consistent with the seminar?
+TR: Sağlık gerekçesiyle ithalat kısıtlaması: Madde XX'ye göre hangi değerlendirme doğru?
++ A health objective can qualify, but the measure must not be applied as arbitrary discrimination or disguised protection, so the way it is applied also matters.
+- Identifying a legitimate health objective automatically justifies any trade restriction chosen to pursue it.
+- The measure is permitted only if the member first establishes dumping, injury and causation.
+- Article XX covers only security and balance-of-payments measures, so health measures cannot qualify.
+- Article XX flexibility is available only to developing and least-developed members under special and differential treatment.
+HINT: Seminerin kendini sına sorusu: kamu yararı amacı her kısıtlamayı kendiliğinden meşru kılar mı?
+EX: **Doğru cevap: Sağlık amacı istisnaya girebilir; ama önlem keyfî ayrımcılık ya da gizli korumacılık biçiminde uygulanmamalı.**
+Madde XX bazı sağlık ve çevre önlemlerine izin verir, ama keyfî ayrımcılığa ve gizli korumacılığa karşı güvenceler koyar. Bu yüzden meşru bir amaç göstermek tek başına yetmez; ABD Benzin ve ABD Karides davalarının dersi de budur. Güvenlik ve ödemeler dengesi hükümlerinin ayrı koşulları vardır.
+**Diğer şıklar neden yanlış?**
+• Otomatik haklılık: Seminer bunu açıkça reddeder; önlemin uygulanma biçimi de önemli.
+• Damping, zarar, nedensellik: Bunlar anti-damping vergisinin koşulları, Madde XX'nin değil.
+• Yalnızca güvenlik ve ödemeler: Bu ikisinin ayrı hükümleri var; Madde XX sağlık ve çevre önlemlerini kapsar.
+• Yalnızca gelişmekte olanlar: Özel ve farklı muamele ayrı bir esneklik; Madde XX'ye ABD gibi gelişmiş üyeler de başvurdu.
+
+## Q
+SRC: Sınav tarzı · seminer slayt 10, 12
+EN: A WTO panel rules against Member R in a dispute brought by Member C. R files an appeal. Neither member participates in the MPIA, and the Appellate Body lacks the members needed to hear appeals. Which outcome follows from the seminar's account?
+TR: Temyiz Organı çalışmıyor, taraflar MPIA'da değil; kaybeden taraf temyize gidiyor. Ne olur?
++ The appeal suspends adoption of the panel report pending review, and because no review can be completed, the report can remain unadopted.
+- Negative consensus means the panel report is adopted anyway, because all members would have to agree to reject it.
+- The MPIA hears the appeal automatically, because DSU Article 25 applies it to all WTO members.
+- The General Council, convening as the Dispute Settlement Body, decides the legal issues on appeal in place of the Appellate Body.
+- C may immediately claim retrospective damages for all losses suffered since R introduced the measure.
+HINT: Temyiz başvurusu, panel raporunun kabulüne ne yapar?
+EX: **Doğru cevap: Temyiz, panel raporunun kabulünü askıya alır; inceleme yapılamadığı için rapor kabul edilmeden kalabilir.**
+WTO'da normalde negatif uzlaşma geçerli: bütün üyeler reddetmedikçe rapor kabul edilir. Ama temyiz, panel raporunun kabulünü inceleme bitene kadar askıya alır. Temyiz Organı Aralık 2019'dan beri (ABD atamalara karşı çıkıyor) temyize bakacak üyeden yoksun; bu boşluğa yapılan temyiz (appeal into the void) raporun kabulünü engelleyebilir. MPIA (DSU Madde 25) yalnızca rıza gösteren katılımcılar arasındaki davalarda alternatif sağlar.
+**Diğer şıklar neden yanlış?**
+• Rapor yine kabul edilir: Negatif uzlaşma geçerli ama temyiz kabulü askıya alır; bu şık bunu atlıyor.
+• MPIA herkese otomatik: MPIA yalnızca rıza gösteren katılımcılar arasında işler; R ve C katılımcı değil.
+• Genel Konsey temyize bakar: Genel Konsey Uyuşmazlık Çözüm Organı olarak toplanır ama temyiz incelemesi yapmaz.
+• Geriye dönük tazminat: Seminere göre misilleme geriye dönük tazminat değil, geçici bir uyum aracıdır; üstelik burada kabul edilmiş bir rapor bile yok.
+
+## Q
+SRC: Sınav tarzı · seminer slayt 11
+EN: Which pairing of a landmark WTO dispute with its central lesson, as presented in the seminar, is correct?
+TR: Önemli WTO davaları ve dersleri: hangi eşleştirme doğru?
++ US–Upland Cotton (DS267, 2005): Brazil successfully challenged prohibited subsidies and support causing serious prejudice, illustrating developing-country use of dispute settlement.
+- US–Gasoline (DS2, 1996): because the environmental objective was legitimate, the discriminatory application of the measure satisfied Article XX.
+- US–Shrimp (DS58, 1998): sea-turtle conservation could not qualify under any exception, so the objective itself was illegitimate.
+- China–Rare Earths (DS431, 2014): conservation arguments justified China's export restrictions, so no commitment was breached.
+- US–Upland Cotton (DS267, 2005): the United States successfully challenged Brazil's export restrictions on cotton.
+HINT: Hangi davada gelişmekte olan bir ülke şikâyetçi olup kazandı?
+EX: **Doğru cevap: ABD Kütlü Pamuk (DS267, 2005): Brezilya yasak sübvansiyonlara ve ciddi zarara yol açan desteklere karşı kazandı.**
+Bu dava, gelişmekte olan bir ülkenin uyuşmazlık çözümünü başarıyla kullanmasının örneği. Öteki üç davanın ortak dersi: belirtilen amaç meşru olabilir ama önlemin nasıl uygulandığı da önemli. ABD Benzin: çevre amacı meşru, ayrımcı uygulama Madde XX'yi geçemedi. ABD Karides: kaplumbağa koruması istisnaya girebilirdi, keyfî ayrımcılık ilk önlemi bozdu. Çin Nadir Toprak: ihracat kısıtlamaları taahhütleri ihlal etti, koruma gerekçesi yetmedi.
+**Diğer şıklar neden yanlış?**
+• Benzinde ayrımcılık geçti: Tersi; amaç meşru ama ayrımcı uygulama Madde XX koşullarını sağlamadı.
+• Karideste amaç gayrimeşru: Kaplumbağa koruması istisnaya girebilirdi; sorun keyfî ayrımcılıktı.
+• Nadir Toprakta Çin haklı: Koruma gerekçesi önlemleri haklı çıkarmadı; taahhütler ihlal edildi.
+• Pamukta taraflar ters: Davayı Brezilya açtı ve ABD'nin sübvansiyonlarına itiraz etti; ihracat kısıtlaması Çin davasının konusu.
+
+## Q
+SRC: Sınav tarzı · seminer slayt 13
+EN: Which statement about the history and motives of regionalism is correct, according to the seminar?
+TR: Bölgeselciliğin tarihi ve motivasyonları hakkında hangisi doğru?
++ Besides export access and investment, governments may pursue political goals such as peace, security, diplomatic influence and anchoring domestic reforms, so identical economic gains need not explain every decision to join.
+- Preferential agreements first appeared after the GATT entered into force, as a reaction against multilateral rules.
+- The European Free Trade Association was formed in 1957, and the European Economic Community Treaty was signed in 1960.
+- Early developing-country integration projects aimed mainly to shrink their markets in order to protect agriculture.
+- Smaller negotiating groups are always slower than the WTO and cannot address issues beyond WTO rules.
+HINT: Seminerin kendini sına sorusu: aynı ekonomik kazanç her hükümetin kararını açıklar mı?
+EX: **Doğru cevap: Ekonomik nedenlerin yanında barış, güvenlik, diplomatik etki ve iç reformları sabitlemek gibi siyasi amaçlar da var; aynı ekonomik kazanç her kararı açıklamaz.**
+Ekonomik entegrasyon = katılımcılar arasında engelleri kaldırmak + ilgili politika ve kurumlarda işbirliği. Tercihli anlaşmalar GATT'tan eskidir. AET Antlaşması 1957'de imzalandı, EFTA 1960'ta kuruldu. İlk gelişmekte olan ülke projeleri sanayileşme için daha büyük pazar arıyordu. 1990'lardan sonra NAFTA gibi anlaşmalar, ardından derin ve bölgeler arası anlaşmalar yayıldı.
+**Diğer şıklar neden yanlış?**
+• GATT'tan sonra çıktı: Seminer tercihli anlaşmaların GATT'tan önce de var olduğunu söyler.
+• Tarihler ters: AET Antlaşması 1957, EFTA 1960.
+• Pazarı küçültmek: Amaç sanayileşme için daha büyük pazardı.
+• Küçük gruplar yavaş: Seminere göre küçük gruplar daha hızlı anlaşabilir ve WTO kurallarının ötesindeki konuları ele alabilir.
+
+## Q
+SRC: Sınav tarzı · seminer slayt 19
+EN: Two members agree that a product certified as safe by either member's conformity-assessment bodies may be sold in both markets, without making their national safety rules identical. In the seminar's terms, this arrangement is best described as:
+TR: İki ülke birbirinin güvenlik sertifikasını kabul ediyor ama kurallarını aynı yapmıyor. Bu nedir?
++ Mutual recognition, part of positive integration, which requires trust and credible implementation.
+- Harmonisation, because both members adopt identical common requirements.
+- Negative integration, because it only abolishes internal tariffs and quotas.
+- Mutual recognition, which works without any trust because each member keeps its own rules.
+- A customs union, because accepting each other's certificates creates a common external tariff.
+HINT: Kuralların aynı olması şart mı? Seminer bu yöntemler için neyi şart koşuyor?
+EX: **Doğru cevap: Karşılıklı tanıma (mutual recognition); pozitif entegrasyonun bir yolu; güven ve inandırıcı uygulama ister.**
+Tinbergen'in ayrımına göre negatif entegrasyon pazarları ayıran engelleri kaldırır (iç tarife, kota, ayrımcı lisans şartı). Pozitif entegrasyon entegre pazarın işlemesi için ortak kural, kurum ve politika kurar. Uyumlaştırma ortak şartlar koyar; karşılıklı tanıma ise her ulusal kuralı aynı yapmadan öbür üyenin kurallarını ya da uygunluk değerlendirmesini kabul eder. Seminere göre ikisi de güven ve inandırıcı uygulama ister.
+**Diğer şıklar neden yanlış?**
+• Uyumlaştırma: Kurallar aynı yapılmıyor; uyumlaştırma ortak şart koymaktır.
+• Negatif entegrasyon: Burada tarife ya da kota kaldırılmıyor; ortak bir düzenleme kuruluyor.
+• Güven gerekmez: Seminer açıkça söyler: iki yaklaşım da güven ve inandırıcı uygulama ister.
+• Gümrük birliği: Ortak dış tarife sınırda dışarıdakilere uygulanan tarifedir; sertifika kabulüyle oluşmaz.
+
+## Q
+SRC: Sınav tarzı · seminer slayt 21
+EN: After a regional trade agreement enters into force, recorded trade between its members rises sharply. Which conclusion is consistent with the seminar?
+TR: RTA'dan sonra üyeler arası ticaret çok arttı. Hangi sonuç seminerle uyumlu?
++ The rise alone establishes neither that the agreement caused it nor that national welfare improved; trade diversion, for example, can raise trade with a partner while lowering national welfare.
+- National welfare must have improved, because higher trade volumes always reflect gains from trade.
+- The agreement must have caused the rise, because Rose (2004) found a strong and robust trade effect of GATT/WTO membership.
+- Any gains will be spread evenly, because dynamic gains from scale and competition prevent concentrated adjustment costs.
+- Ossa (2014) implies that the remaining gains from further tariff bargaining exceed the costs of abandoning tariff cooperation.
+HINT: Ticaret saptırmada ticaret hacmi ne olur, refah ne olur?
+EX: **Doğru cevap: Ticaret hacminin artması tek başına ne nedenselliği ne de ulusal refah artışını kanıtlar.**
+Ticareti başka etkenler de artırmış olabilir; nedensellik ayrıca gösterilmeli. Ticaret saptırmada ortakla ticaret artar ama ulusal refah düşebilir (slayt 20 örneğinde −10). Kanıt araştırma tasarımına bağlı: Rose (2004) sağlam bir etki bulamadı; Subramanian ve Wei (2007) farklı bir tasarımla güçlü ama ülke ve sektörlere göre eşitsiz bir etki buldu. Ossa (2014): tarife işbirliğinden vazgeçmenin maliyeti büyük, kalan pazarlık kazancı küçük.
+**Diğer şıklar neden yanlış?**
+• Refah kesin arttı: Hacim artışı refah artışı demek değil; saptırma refahı düşürebilir.
+• Rose güçlü etki: Rose (2004) sağlam bir etki bulamadı; güçlü ama eşitsiz etkiyi Subramanian ve Wei (2007) buldu.
+• Kazanç eşit dağılır: Seminere göre uyum maliyetleri belli sektör, bölge ve işçi gruplarında yoğunlaşabilir.
+• Ossa ters: Ossa vazgeçmenin maliyetini büyük, kalan pazarlık kazancını küçük buluyor.
+
+## Q
+SRC: Sınav tarzı · seminer slayt 23
+EN: The EU signs a free trade agreement with Country Z. Türkiye participates in the EU–Türkiye Customs Union but is not an EU member. Which statement best illustrates the seminar's point about this arrangement?
+TR: AB, Z ülkesiyle STA imzalıyor. AB–Türkiye Gümrük Birliği açısından hangisi doğru?
++ Turkish exporters do not automatically obtain reciprocal access to Country Z's market, illustrating integration without equal negotiating authority.
+- Türkiye votes on the agreement in EU institutions, because the customs union gives it the rights of an EU member.
+- Turkish exporters automatically receive the same access to Country Z as EU exporters, because the customs union covers all of Türkiye's trade.
+- The agreement automatically extends to Turkish services and public procurement, because the customs union covers them.
+- Türkiye may keep an independent external tariff on covered industrial goods, because the arrangement is a free trade area rather than a customs union.
+HINT: Türkiye AB'nin ticaret politikasına uyuyor; peki müzakere masasında oyu var mı?
+EX: **Doğru cevap: Türk ihracatçıları Z pazarına otomatik karşılıklı erişim elde etmez; eşit müzakere yetkisi olmadan entegrasyon.**
+AB–Türkiye Gümrük Birliği 1996'dan beri işliyor; sanayi mallarının çoğunu ve işlenmiş tarım ürünlerinin sanayi bileşenlerini kapsar. Temel tarım ürünleri, kömür ve çelik ayrı düzenlemelere tabi; hizmetler ve kamu alımları kapsam dışı. Türkiye ilgili AB ticaret politikalarına uyar ama AB üyesi değil ve AB kurumlarında oyu yok.
+**Diğer şıklar neden yanlış?**
+• Türkiye oy kullanır: Gümrük birliği üyelik ya da oy hakkı vermez.
+• Otomatik aynı erişim: Seminer bunun otomatik olmadığını özellikle vurgular; birlik bütün ticareti de kapsamaz.
+• Hizmet ve kamu alımı: Bunlar gümrük birliğinin kapsamı dışında.
+• Bağımsız dış tarife: Bu bir gümrük birliği; kapsanan mallarda Türkiye AB'nin ticaret politikasına uyum sağlar.
+
+## Q
+SRC: Sınav tarzı · seminer slayt 24
+EN: Which statement about rules of origin in the debate over whether RTAs are building blocks or stumbling blocks is correct?
+TR: Menşe kuralları ve "yapı taşı mı, engel mi?" tartışması hakkında hangisi doğru?
++ Conconi and colleagues (2018) show that NAFTA origin rules discouraged imports of inputs from outsiders, while cumulation, which counts partners' inputs as originating, can support production networks.
+- Conconi and colleagues (2018) show that NAFTA origin rules encouraged imports of inputs from outsiders by lowering compliance costs.
+- Cumulation counts inputs from any country as originating once the final good has been shipped through a member's territory.
+- MFN liberalisation raises preference margins and therefore strengthens the incentive for trade diversion.
+- Modern RTAs cannot cover services, investment or digital trade, because these issues lie beyond existing WTO commitments.
+HINT: Kümülasyon kimin girdisini menşeli sayar? MFN indirimi tercih marjını ne yapar?
+EX: **Doğru cevap: Conconi ve diğ. (2018): NAFTA menşe kuralları dışarıdan girdi ithalatını caydırdı; kümülasyon ortakların girdilerini menşeli sayar ve üretim ağlarını destekler.**
+RTA'lar erişimi genişletir, uygulanabilir kuralları dener ve düzenleme maliyetini düşürürse yapı taşı olur; ticaret saptırma, dışlama ve uyumsuz yükümlülüklerle engel olur. Üst üste binen menşe kuralları spagetti kâsesi (spaghetti bowl) maliyeti yaratır. MFN serbestleşmesi tercih marjlarını küçültür; basit kurallar, kümülasyon ve bildirim RTA'yı çok taraflı sistemle daha uyumlu kılar.
+**Diğer şıklar neden yanlış?**
+• Conconi ters: Kurallar dışarıdan girdi ithalatını caydırdı, teşvik etmedi.
+• Kümülasyon = rota: Kümülasyon ortakların girdilerini sayar; menşe kuralları üretime bakar, sevkiyat rotasına değil (slayt 17).
+• MFN marjı büyütür: MFN serbestleşmesi tercih marjlarını küçültür, saptırma güdüsünü azaltır.
+• Modern RTA dar: Seminere göre modern anlaşmalar hizmet, yatırım, rekabet, dijital ticaret, emek ve çevreyi WTO taahhütlerinin ötesinde ele alabilir.
+
+## Q
+SRC: Sınav tarzı · seminer slayt 20
+EN: A small importing country buys exactly one unit of an identical good. Untaxed supply prices equal the production costs in the table and remain fixed, there are no transport costs, domestic producers sell at cost and earn no surplus, and buyers choose the lowest available price. In each case below, an MFN tariff initially applies to both foreign suppliers, and an RTA then removes it on Partner only. Case 1: the tariff is 20%. Case 2: the tariff is 40%.
+| Supplier | Production cost per unit |
+| Home | 130 |
+| Partner | 110 |
+| Outsider | 100 |
+Which statement correctly describes the two cases?
+TR: Maliyetler 130/110/100. Tarife %20 iken ve %40 iken ortağın tarifesi kalkınca ne olur?
++ Case 1: trade diversion, national welfare falls by 10. Case 2: trade creation, national welfare rises by 20.
+- Case 1: trade creation, national welfare rises by 20. Case 2: trade diversion, national welfare falls by 10.
+- Case 1: trade diversion, national welfare rises by 10. Case 2: trade creation, national welfare rises by 20.
+- Case 1: trade diversion, national welfare falls by 10. Case 2: trade creation, national welfare falls by 20.
+- Case 1: trade diversion, national welfare falls by 10. Case 2: trade diversion, national welfare falls by 10.
+HINT: Her durumda önce anlaşmadan önceki en ucuz tedarikçiyi bul. Başlangıçta ithalat yoksa tarife geliri var mıdır?
+EX: **Doğru cevap: %20'de ticaret saptırma (refah 10 düşer); %40'ta ticaret yaratma (refah 20 artar).**
+Durum 1 (%20): önce yurt içi 130, ortak 110 × 1,2 = 132, dışarıdaki 100 × 1,2 = 120. En ucuzu dışarıdaki (120); devlet 20 tarife alır. Anlaşmadan sonra ortak 110'a iner ve alım ortağa kayar: saptırma. Tüketici 120 − 110 = 10 kazanır, devlet 20 kaybeder: 10 − 20 = −10.
+Durum 2 (%40): önce yurt içi 130, ortak 110 × 1,4 = 154, dışarıdaki 100 × 1,4 = 140. En ucuzu yurt içi (130); ithalat yok, tarife geliri de yok. Anlaşmadan sonra ortak 110 ile yurt içinden ucuz: pahalı yurt içi üretimin yerini ucuz ithalat alır, yaratma. Tüketici 130 − 110 = 20 kazanır, kaybedilen tarife geliri 0, yerli üretici zaten maliyetine satıyordu: +20.
+**Diğer şıklar neden yanlış?**
+• İki durum ters: Düşük tarifede başlangıçta dışarıdaki ülke satıyordu (saptırma); yüksek tarifede yurt içi üretim vardı (yaratma).
+• Saptırmada +10: Yalnızca tüketici kazancını sayar, kaybedilen 20 tarife gelirini unutur.
+• Yaratmada −20: Hiç toplanmamış 40'lık tarife gelirini kayıp sayar; %40'ta başlangıçta ithalat yoktu.
+• İkisi de saptırma: %40'ta dışarıdaki 140'a satar, yurt içinin 130'undan pahalı; başlangıçta dışarıdan alım yoktur.
+
+## Q
+SRC: Sınav tarzı · seminer slayt 16, 18
+EN: Which statement about common markets, economic unions and monetary unions is consistent with the seminar?
+TR: Ortak pazar, ekonomik birlik ve parasal birlik hakkında hangisi doğru?
++ Euro-area members share the European Central Bank's monetary policy while retaining substantial national fiscal authority, so sharing monetary policy does not require centralising all taxation and spending.
+- Countries that allow free movement of labour and capital and coordinate their economic policies, but keep separate currencies and monetary policies, have formed a monetary union.
+- A monetary union can be formed only after every earlier stage of the integration ladder has been fully completed.
+- A common market requires a single currency, because free movement of capital is impossible with separate currencies.
+- The European Economic Area is a customs union that extends single-market rules to Norway, Iceland and Liechtenstein.
+HINT: Avro bölgesinde para politikası ortak; maliye politikası kimde?
+EX: **Doğru cevap: Avro bölgesi üyeleri ECB para politikasını paylaşır ama önemli ölçüde ulusal maliye yetkisini korur.**
+Basamaklar: ortak pazar = gümrük birliği + emek ve sermayenin serbest dolaşımı; ekonomik birlik = ortak pazar + ekonomik politikaların koordinasyonu ya da uyumu (bütün vergi ve harcamayı hemen merkezîleştirmesi gerekmez); parasal birlik = ortak para politikası, genellikle tek para. Bunlar analitik kategoriler; parasal birlik her önceki basamağı izlemek zorunda değil.
+**Diğer şıklar neden yanlış?**
+• Ayrı parayla parasal birlik: Ortak para politikası yoksa parasal birlik olmaz; anlatılan grup ekonomik birliktir.
+• Bütün basamaklar şart: Seminer açıkça söyler: parasal birlik her önceki basamağı izlemek zorunda değil.
+• Ortak pazar tek para ister: Ortak pazarın ek şartı emek ve sermaye serbestliğidir; ortak para parasal birliğin özelliği.
+• AEA gümrük birliği: AEA tek pazar kurallarını bu üç ülkeye gümrük birliği olmadan uygular; İsviçre EFTA'da ama AEA'da değil.
 `);

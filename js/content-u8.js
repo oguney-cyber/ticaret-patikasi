@@ -495,4 +495,320 @@ Sınır etkileri: tarifeler, kotalar, gümrük işlemleri, coğrafya, ortak dil.
 • larger trade less: grafik büyüklük ile ticaret arasında POZİTİF ilişki gösteriyor.
 • distance has no effect: çekim terimi uzaklığı içeriyor; uzaklık ticareti azaltır.
 • tariffs on its own provinces: iller arası tarife yok; fark ülke sınırından.
+
+--- LESSON u8x | 2V | Sınav tarzı sorular: Bölüm 6
+## CARD Hoca bu kaynaktan nasıl sorar?
+• Model adım adım sorulur: kısa dönemde P > AC (kâr) → firmalar girer → d sola kayar ve yatıklaşır → uzun dönemde d, AC'ye teğet: P = AC, MR = MC, kâr sıfır. Fiyat MC'nin üstünde kalır.
+• Ticaret açılınca tuzak: D/N_A değişmez (2D ÷ 2N_A), ama d daha esnek olur. Herkes fiyat kırınca B′'de zarar, firma çıkışı. Uzun dönemde N_T < N_A ama 2N_T > N_A: ülke başına firma azalır, tüketicinin çeşidi artar.
+• İki kazanç: daha düşük fiyat (artan getiriyle verimlilik artışı) ve daha çok çeşit. Uyum maliyeti: kapanan firmaların işçilerinin geçici işsizliği.
+• NAFTA rakamları: Kanada (Trefler) kısa dönemde iş kaybı, uzun dönemde verimlilik ve hafif reel kazanç; Meksika'da maquiladora etkisi 4.1 − 2.5 = 1.6 puan, reel ücret %20'den fazla düştü (peso krizi); ABD'de yılda 58,000 işçi ≈ imalat çıkarmalarının %13'ü, 5.4 milyar maliyet ile 5.5 milyar ortalama kazanç.
+• USMCA: bölge içeriği %62.5 → %75; içeriğin %30'u (sonra %40 ve %45) saatte en az 16 dolar ücretle; 16 yıllık sona erme, 6. yılda uzatma kararı; Kanada süt pazarının %3.6'sı.
+• IIT = min(M, X) ÷ [½ (M + X)]: paydaya toplamın yarısını koy. Yüksek endeks için mal farklılaştırılmış ve maliyetler benzer olmalı.
+• Çekim denklemi: GDP'ler çarpılır, uzaklık bölünür. B'yi tarifeler düşürür; ortak sınır, ortak dil, hızlı gümrük yükseltir. Kanada içi ticaret il–eyalet ticaretinin 14 katı: sınır etkisi.
+
+## Q
+SRC: Sınav tarzı · Böl. 6 slayt 15 (Tablo 6-2)
+EN: A monopolistically competitive firm has the cost structure of Table 6-2: fixed costs of 100 dollars and a constant marginal cost of 10 dollars per unit. In a short-run equilibrium it sells 40 units at a price of 15 dollars. What is its monopoly profit?
+TR: Sabit maliyet 100, marjinal maliyet 10 dolar; firma 40 birimi 15 dolardan satıyor. Tekel kârı kaçtır?
++ 100 dollars
+- 200 dollars
+- 2.5 dollars
+- 600 dollars
+- 0 dollars, because monopolistically competitive firms earn zero profit
+HINT: Toplam gelirden toplam maliyeti çıkar; sabit maliyeti unutma.
+EX: **Doğru cevap: 100 dolar.**
+Toplam gelir = 15 × 40 = 600 dolar. Toplam maliyet = 100 + 10 × 40 = 500 dolar. Kâr = 600 − 500 = 100 dolar.
+Aynı sonuç: ortalama maliyet = 500 ÷ 40 = 12.5; birim kâr 15 − 12.5 = 2.5; 2.5 × 40 = 100.
+**Diğer şıklar neden yanlış?**
+• 200 dolar: sabit maliyet (100) düşülmemiş; yalnız değişken maliyet çıkarılmış.
+• 2.5 dolar: bu birim başına kâr; 40 birimle çarpılmamış.
+• 600 dolar: bu toplam gelir; maliyet düşülmemiş.
+• 0 dolar: kâr sıfırlanması uzun dönem koşulu (P = AC); burada kısa dönem ve P > AC.
+
+## Q
+SRC: Sınav tarzı · Böl. 6 slayt 18 (Şekil 6-5)
+EN: In the monopolistic competition model without trade, firms earn monopoly profits in the short-run equilibrium. As new firms enter the industry, each existing firm's demand curve d shifts _____ and becomes _____, until price equals average cost.
+TR: Ticaretsiz modelde kısa dönem kârı firma girişini çeker. Her firmanın d eğrisi nereye kayar, nasıl değişir?
++ To the left; more elastic (flatter).
+- To the right; more elastic (flatter).
+- To the left; less elastic (steeper).
+- To the right; less elastic (steeper).
+- It does not shift; it becomes perfectly elastic (horizontal), as in perfect competition.
+HINT: Yeni firmalar mevcut firmaların müşterisine ne yapar? Yakın ikame artınca tüketici fiyata ne kadar duyarlı olur?
+EX: **Doğru cevap: sola kayar; daha esnek (yatık) olur.**
+Yeni firmalar mevcut firmaların talebinin bir kısmını çeker: d0 sola kayar. Yakın ikame sayısı artınca tüketici fiyata daha duyarlı olur: eğri yatıklaşır (d1).
+Uzun dönem dengesi A'da d1, AC'ye teğettir: P_A = AC, kâr sıfır. Her firmanın üretimi de azalır (Q1 < Q0).
+**Diğer şıklar neden yanlış?**
+• Sağa; daha esnek: giriş talebi artırmaz, paylaştırır. Sağa kayma firma çıkışında olur.
+• Sola; daha az esnek: çeşit arttıkça talep dikleşmez, yatıklaşır.
+• Sağa; daha az esnek: iki yön de ters.
+• Kaymaz; yatay: mallar farklılaştırılmış, talep aşağı eğimli kalır. Yatay talep tam rekabete aittir.
+
+## Q
+SRC: Sınav tarzı · Böl. 6 slayt 20
+EN: Home and Foreign are identical: they have the same number of consumers, the same factor endowments, the same technology and cost curves, and the same number of firms before trade. Which conclusion is correct?
+TR: İki ülke her bakımdan aynı. Hangi sonuç doğru?
++ Under monopolistic competition they still trade, because increasing returns to scale exist.
+- No trade model predicts trade between them, because their no-trade relative prices are identical.
+- The Ricardian model predicts trade, because each country has a comparative advantage in its own varieties.
+- The Heckscher–Ohlin model predicts trade, because identical endowments still produce different relative factor prices.
+- Under monopolistic competition they trade only if one country has lower wages than the other.
+HINT: Ricardo ve H–O'da ticaretin nedeni ülkeler arası farktır. Burada fark yok; başka bir neden gerekir.
+EX: **Doğru cevap: tekelci rekabette yine ticaret yaparlar; nedeni ölçeğe göre artan getiri.**
+Ricardo'da teknoloji, Heckscher–Ohlin'de donatım aynıysa ticaretten önceki göreli fiyatlar eşittir; ticaret olmaz.
+Tekelci rekabette ise firma daha büyük pazarda daha çok satıp ortalama maliyetini düşürebilir. Ülkeler farklı çeşitler üretip birbirine satar.
+**Diğer şıklar neden yanlış?**
+• Hiçbir model: tekelci rekabet aynı iki ülke arasında da ticaret öngörür.
+• Ricardo öngörür: teknoloji aynıysa karşılaştırmalı üstünlük yoktur, ticaret olmaz.
+• Heckscher–Ohlin öngörür: donatım aynıysa göreli fiyatlar aynıdır, ticaret olmaz.
+• Ücret farkı şart: ülkeler tıpatıp aynı; ticaretin nedeni ücret farkı değil, artan getiri.
+
+## Q
+SRC: Sınav tarzı · Böl. 6 slayt 21–22 (Şekil 6-6)
+EN: Two identical countries move from their long-run no-trade equilibria to free trade. There are now twice as many consumers and twice as many firms in the market. The demand curve D/N_A, which applies when all firms charge the same price, _____, while the demand curve d facing a firm that changes its price alone _____.
+TR: Ticaret açılınca tüketici de firma da iki katına çıkıyor. D/N_A ve d ne olur?
++ Is unchanged; becomes more elastic.
+- Shifts to the right; becomes more elastic.
+- Is unchanged; becomes less elastic.
+- Shifts to the right; is unchanged.
+- Shifts to the left; becomes less elastic.
+HINT: Payı ve paydayı birlikte düşün. Tüketicinin seçebileceği çeşit sayısı ne oldu?
+EX: **Doğru cevap: D/N_A değişmez; d daha esnek olur.**
+Tüketici sayısı da firma sayısı da iki katına çıkar: 2D ÷ 2N_A = D/N_A.
+Ama çeşit sayısı iki katına çıktığı için tek başına fiyat kıran firma hem yurt içinden hem yurt dışından müşteri çeker: d1 yerine daha yatık d2.
+Firma B'de kâr bekleyip fiyat kırar; herkes aynı anda kırınca D/N_A üzerinde B′ noktasına düşer ve zarar eder.
+**Diğer şıklar neden yanlış?**
+• Sağa kayar; daha esnek: pay ve payda birlikte iki katına çıkar, D/N_A yerinde kalır.
+• Değişmez; daha az esnek: daha çok çeşit tüketiciyi fiyata daha duyarlı yapar.
+• Sağa kayar; d değişmez: iki kısım da yanlış.
+• Sola kayar; daha az esnek: ne sola kayma ne dikleşme var.
+
+## Q
+SRC: Sınav tarzı · Böl. 6 slayt 24
+EN: Before trade, each of two identical countries has 12 monopolistically competitive firms in an industry. Which number of firms per country in the long-run equilibrium with free trade is consistent with the model?
+TR: Ticaretten önce her ülkede 12 firma var. Ticaretli uzun dönemde ülke başına kaç firma modelle uyumludur?
++ 9
+- 12
+- 6
+- 4
+- 15
+HINT: İki koşul var: biri ülke başına firma sayısı, öteki tüketicinin seçebildiği toplam çeşit.
+EX: **Doğru cevap: 9 firma.**
+Uzun dönemde iki koşul birlikte geçerli: bazı firmalar çıkar (N_T < N_A = 12) ve tüketicinin çeşidi artar (2N_T > N_A, yani N_T > 6).
+Yalnız 6 ile 12 arasındaki sayılar uyar: 9 < 12 ve 2 × 9 = 18 > 12.
+**Diğer şıklar neden yanlış?**
+• 12: hiç firma çıkmamış; oysa kısa dönem zararları çıkışa yol açar.
+• 6: 2 × 6 = 12 = N_A; tüketici ticaretten önceki kadar çeşit görür, çeşit kazancı kalmaz.
+• 4: 2 × 4 = 8 < 12; çeşit azalırdı, model tersini söyler.
+• 15: firma girişi demek; ticaret açılınca kısa dönemde zarar olur, firma sayısı azalır.
+
+## Q
+SRC: Sınav tarzı · Böl. 6 slayt 27 · kitap s. 287
+EN: Compared with the long-run equilibrium without trade, each surviving firm in the long-run equilibrium with trade charges a lower price (P_W < P_A). According to the textbook, this fall in price is best interpreted as:
+TR: Ticaretli uzun dönemde fiyat daha düşük. Kitap bu düşüşü nasıl yorumlar?
++ A rise in productivity: surviving firms produce more, and increasing returns to scale lower their average costs.
+- A fall in marginal cost, as home firms adopt the superior technology of foreign firms.
+- A transfer from firms to consumers, since surviving firms earn negative profits in the long run.
+- The result of each firm's demand curve becoming less elastic as competitors exit.
+- The elimination of the positive monopoly profits that firms earned in the long-run equilibrium without trade.
+HINT: Kalan firmanın üretimi artınca ortalama maliyeti ne olur?
+EX: **Doğru cevap: verimlilik artışı; kalan firmalar daha çok üretir, artan getiri ortalama maliyeti düşürür.**
+C noktasında her firmanın üretimi artar (Q3 > Q1). Üretim artınca ortalama maliyet düşer; uzun dönemde P = AC olduğu için fiyat da düşer.
+Kitap bu maliyet düşüşünü verimlilik artışı sayar: aynı mal daha ucuza üretilir.
+**Diğer şıklar neden yanlış?**
+• Yabancı teknoloji: iki ülke aynı teknolojiye sahip; MC sabit varsayılıyor.
+• Negatif kâr: uzun dönemde kâr sıfırdır (P_W = AC), negatif değil.
+• Talep daha az esnek: ticaretle d3, d1'den daha esnektir.
+• Pozitif kârın silinmesi: ticaretsiz uzun dönemde (A noktası) kâr zaten sıfırdı.
+
+## Q
+SRC: Sınav tarzı · Böl. 6 slayt 29 · kitap s. 288
+EN: Daniel Trefler studied the effects of the Canada–United States Free Trade Agreement (CUSFTA) on Canadian manufacturing. Which summary of his findings is correct?
+TR: Trefler'in Kanada (CUSFTA) bulgularını hangi şık doğru özetler?
++ Large short-run employment declines were more than made up for over time by new manufacturing jobs, while productivity rose and real earnings increased modestly.
+- Employment losses were permanent, and productivity in Canadian manufacturing was unchanged.
+- Real wages in Canadian manufacturing fell by more than 20% because of a currency devaluation.
+- The long-run gains were measured only through the expansion of import varieties available to Canadian consumers.
+- Employment rose immediately in the industries that faced the largest tariff cuts.
+HINT: Kısa dönem ile uzun dönemi ayrı düşün; Meksika ve ABD bulgularıyla karıştırma.
+EX: **Doğru cevap: kısa dönemde büyük istihdam kaybı, zamanla yeni işlerle fazlasıyla telafi; verimlilik arttı, reel kazanç hafif yükseldi.**
+Kitaba göre kısa dönem kaybı yaklaşık 100,000 iş (imalat istihdamının %5'i); tarifesi en çok düşen sektörlerde istihdam %15'e kadar düştü. Uzun dönemde iş kaybı kalmadı.
+Bu sektörlerde verimlilik 8 yılda %18'e kadar arttı; üretim işçilerinin reel kazancı 8 yılda %2.4 yükseldi.
+**Diğer şıklar neden yanlış?**
+• Kalıcı kayıp, verimlilik sabit: kayıplar telafi edildi, verimlilik belirgin arttı.
+• Reel ücret %20 düştü: bu Meksika'nın bulgusu (peso krizi), Kanada'nın değil.
+• Yalnız çeşit kazancı: Trefler çeşit kazancını ölçmedi; çeşit kazancı ABD için tahmin edildi.
+• İstihdam hemen arttı: tersine, en büyük tarife indirimi olan sektörlerde istihdam %15'e kadar düştü.
+
+## Q
+SRC: Sınav tarzı · Böl. 6 slayt 30 · kitap s. 290 (Şekil 6-8)
+EN: From 1994 to 2003, labor productivity grew at about 4.1% per year in Mexico's maquiladora plants and at about 2.5% per year in nonmaquiladora plants. Using the textbook's method, what is the estimated effect of NAFTA on maquiladora productivity growth?
+TR: Maquiladora verimliliği yılda %4.1, öteki tesislerde %2.5 büyüdü. Kitabın yöntemiyle NAFTA etkisi ne kadardır?
++ About 1.6 percentage points per year
+- About 4.1% per year
+- About 6.6% per year
+- About 2.5% per year
+- Zero, because real wages in both sectors fell after 1994
+HINT: Meksika'nın geri kalanında da olan artışı NAFTA'ya yazma.
+EX: **Doğru cevap: yılda yaklaşık 1.6 puan.**
+Kitap, NAFTA'dan en çok etkilenen tesislerle geri kalan tesislerin büyüme farkını NAFTA etkisi sayar: 4.1 − 2.5 = 1.6 puan.
+Bu, Meksika'nın geri kalanındaki artışın "üstünde ve ötesinde" olan kısımdır.
+**Diğer şıklar neden yanlış?**
+• Yüzde 4.1: maquiladora büyümesinin tamamı NAFTA'ya yazılmış; NAFTA dışı nedenler düşülmemiş.
+• Yüzde 6.6: iki oran toplanmış; fark alınmalıydı.
+• Yüzde 2.5: bu maquiladora dışı tesislerin büyümesi, NAFTA etkisi değil.
+• Sıfır, reel ücret düştü: soru verimliliği soruyor. Reel ücret düşüşü peso krizine bağlanıyor.
+
+## Q
+SRC: Sınav tarzı · Böl. 6 kitap s. 295 (Tablo 6-3)
+EN: In Table 6-3, Mexico's export variety in agriculture is 42% in 1990. What does this figure mean?
+TR: Tablo 6-3'te tarımda 1990 için %42 yazıyor. Bu ne demek?
++ 42% of all the agricultural products that the United States imported from any country were also imported from Mexico.
+- Mexico supplied 42% of the value of U.S. agricultural imports.
+- 42% of Mexico's total exports to the United States were agricultural products.
+- U.S. tariffs on Mexican agricultural products averaged 42% before NAFTA.
+- Mexico's agricultural exports to the United States grew by 42% between 1990 and 2001.
+HINT: Endeks satış tutarını mı sayar, ürün türlerini mi?
+EX: **Doğru cevap: ABD'nin herhangi bir ülkeden ithal ettiği tarım ürünü türlerinin %42'si Meksika'dan da geliyordu.**
+Ölçü, ürün türlerinin sayısıdır (çeşit); her üründen ne kadar satıldığına bakmaz. Tarımda oran 1990–2001 arasında %42'den %51'e çıktı (yılda 1.9).
+**Diğer şıklar neden yanlış?**
+• Değerin %42'si: ölçü tutar değil, ürün türü sayısıdır.
+• Meksika ihracatının %42'si: payda ABD'nin bütün tarım ithalatı çeşitleridir, Meksika'nın toplam ihracatı değil.
+• Tarife %42: tablo tarife değil, çeşit gösterir.
+• Yüzde 42 büyüme: 42 bir düzeydir (1990 değeri); büyüme ayrı sütunda.
+
+## Q
+SRC: Sınav tarzı · Böl. 6 slayt 35 · kitap s. 296
+EN: Over the three years from 1999 to 2001, about 4 million U.S. workers were displaced, about one-third of them in manufacturing. Under the NAFTA-TAA program, about 58,000 workers per year were certified as displaced by trade with Canada or Mexico. NAFTA layoffs were approximately what share of annual displacement in U.S. manufacturing?
+TR: Üç yılda 4 milyon işçi işten çıkmış, üçte biri imalatta. Yılda 58,000 NAFTA çıkarması yıllık imalat çıkarmalarının yüzde kaçıdır?
++ About 13%
+- About 4%
+- About 1.5%
+- About 87%
+- About 33%
+HINT: Önce yıllık imalat çıkarmasını bul: iki kez üçe böl.
+EX: **Doğru cevap: yaklaşık %13.**
+Yıllık imalat çıkarması = 4 milyon × 1/3 (imalat payı) × 1/3 (üç yıl) ≈ 444,000.
+NAFTA payı = 58,000 ÷ 444,000 ≈ 0.13. Sağlama: 444,000 × 0.13 ≈ 58,000. Kitap bunu "önemli bir miktar" sayar.
+**Diğer şıklar neden yanlış?**
+• Yüzde 4: iki bölmeden biri unutulmuş (4 milyon ÷ 3 ≈ 1.33 milyon).
+• Yüzde 1.5: 58,000 doğrudan 4 milyona bölünmüş.
+• Yüzde 87: bu NAFTA dışı çıkarmaların payı (100 − 13).
+• Yüzde 33: bu, çıkarılanlar içinde imalatın payı; sorunun cevabı değil.
+
+## Q
+SRC: Sınav tarzı · Böl. 6 slayt 37 · kitap s. 297
+EN: For the United States, the estimated private cost of NAFTA-related displacement, about 5.4 billion dollars per year, is nearly equal to the average annual consumer gain from new Mexican import varieties, about 5.5 billion dollars. Why does the textbook nevertheless conclude that the long-run gains considerably exceed the short-run costs?
+TR: Maliyet (5.4 milyar) ile ortalama kazanç (5.5 milyar) neredeyse eşit. Kitap neden kazancın açıkça büyük olduğunu söyler?
++ The variety gains recur every year that the imports are available and grow over time, whereas job displacement is temporary.
+- Trade Adjustment Assistance fully compensated displaced workers for their lost wages.
+- Studies showed that NAFTA raised the productivity of U.S. firms by more than enough to cover the costs.
+- The 0.1 billion dollar difference between 5.5 and 5.4 billion dollars is itself a large net gain.
+- Adjustment costs grow over time, while the variety gains occur only once.
+HINT: Kazanç kaç yıl sürer, işsizlik kaç yıl?
+EX: **Doğru cevap: çeşit kazancı her yıl tekrar eder ve büyür; işsizlik geçicidir.**
+5.4 milyar dolarlık maliyet ilk dokuz yılın ortalamasıdır ve işçiler yeni iş buldukça azalır.
+Çeşit kazancı ise ithalat sürdükçe her yıl yaşanır ve büyür: NAFTA'nın onuncu yılında 11 milyar dolar, yani maliyetin yaklaşık iki katı.
+**Diğer şıklar neden yanlış?**
+• TAA tam telafi etti: kitaba göre işçilerin aldığı tazminat maliyetlerinden çok azdır.
+• ABD verimliliği ölçüldü: ABD için çalışmalar NAFTA'nın verimlilik etkisini ölçmedi; çeşit kazancını ölçtü.
+• 0.1 milyarlık fark: bu küçük fark tek başına "açıkça büyük" sonucunu vermez.
+• Maliyet büyür, kazanç bir kez: tam tersi; maliyet zamanla azalır, kazanç büyür.
+
+## Q
+SRC: Sınav tarzı · Böl. 6 slayt 41 (Tablo 6-4)
+EN: Which statement correctly compares the automotive rules of origin in the USMCA with those in NAFTA?
+TR: Otomobil menşe kuralında USMCA ile NAFTA'yı hangi şık doğru karşılaştırır?
++ The required North American content of an automobile rose from 62.5% under NAFTA to 75% under the USMCA.
+- The required North American content of an automobile fell from 75% under NAFTA to 62.5% under the USMCA.
+- The USMCA introduced rules of origin for automobiles for the first time; NAFTA had none.
+- Under the USMCA, 75% of an automobile's content must be produced in plants where labor earns at least 16 dollars per hour.
+- The automotive content requirement expires after 6 years unless the three countries agree to extend it.
+HINT: Tablo 6-4: içerik oranı hangi yönde değişti? Ücret şartı ve sona erme maddesi ayrı satırlar.
+EX: **Doğru cevap: Kuzey Amerika içerik şartı %62.5'ten %75'e çıktı.**
+Tablo 6-4'e göre USMCA ayrıca içeriğin %30'unun (2023'te otomobilde %40, hafif kamyonda %45) saatte en az 16 dolar kazanan işçilerin çalıştığı fabrikalarda üretilmesini ister.
+**Diğer şıklar neden yanlış?**
+• Yüzde 75'ten 62.5'e: yön ters.
+• NAFTA'da kural yoktu: NAFTA'da da %62.5 içerik kuralı vardı.
+• Yüzde 75'i 16 dolarla: ücret şartı içeriğin %30'u (sonra %40 ve %45); %75 toplam bölge içeriğidir.
+• Altı yılda biter: sona erme maddesi bütün anlaşma için 16 yıl; 6. yılda uzatma kararı verilebilir.
+
+## Q
+SRC: Sınav tarzı · Böl. 6 slayt 43
+EN: A country imports 90 million dollars and exports 10 million dollars of a product. What is its index of intra-industry trade?
+TR: İthalat 90, ihracat 10 milyon dolar. Endüstri içi ticaret endeksi kaçtır?
++ 20%
+- About 11%
+- 10%
+- 80%
+- 100%, because the product is both imported and exported
+HINT: Pay = küçük olan değer; payda = toplamın yarısı.
+EX: **Doğru cevap: %20.**
+min(90, 10) = 10. Yarı toplam = ½ × (90 + 10) = 50. Endeks = 10 ÷ 50 = 0.20.
+**Diğer şıklar neden yanlış?**
+• Yaklaşık %11: ihracat ithalata bölünmüş (10 ÷ 90).
+• Yüzde 10: paydaya yarı toplam yerine toplamın tamamı konmuş (10 ÷ 100).
+• Yüzde 80: 1 − 0.20; tek yönlü ticaretin payı.
+• Yüzde 100: iki yönlü ticaret olması yetmez; %100 için ithalat ve ihracat eşit olmalı.
+
+## Q
+SRC: Sınav tarzı · Böl. 6 kitap s. 299
+EN: According to the textbook, which combination of conditions is necessary for a product to have a high index of intra-industry trade?
+TR: Kitaba göre bir ürünün endüstri içi ticaret endeksinin yüksek olması için hangi koşullar gerekir?
++ The good is differentiated, and costs are similar in Home and Foreign.
+- The good is homogeneous, and costs differ greatly between Home and Foreign.
+- The good is differentiated, and one country has much lower relative costs because of technology or resource abundance.
+- The country runs a large trade surplus in the good.
+- The good is traded only between countries that share a common border.
+HINT: Endeks hangi durumda ticaretin tek yönlü olduğunu gösterir?
+EX: **Doğru cevap: mal farklılaştırılmış olmalı ve iki ülkede maliyetler benzer olmalı.**
+Kitap iki koşulu birlikte ister. O zaman ülke aynı malın çeşitlerini hem alır hem satar.
+Bir ülke çok daha ucuz üretiyorsa ticaret tek yönlü olur; bu durum Ricardo ve Heckscher–Ohlin'e yakındır (örneğin büyük yolcu uçağı, erkek şortu).
+**Diğer şıklar neden yanlış?**
+• Homojen mal, maliyet farkı: karşılaştırmalı üstünlüğe dayalı tek yönlü ticaret; endeks düşük.
+• Farklılaştırılmış ama maliyet çok düşük: mal farklılaştırılmış olsa da ticaret tek yönlü olur; endeks düşük.
+• Büyük ticaret fazlası: ihracat ithalattan çok büyükse min küçük kalır, endeks düşer.
+• Ortak sınır: sınır ticaretin hacmini etkiler (çekim denklemi); iki yönlü olmasının koşulu değil.
+
+## Q
+SRC: Sınav tarzı · Böl. 6 kitap s. 301, 306
+EN: In the gravity equation, Trade = B · GDP1 · GDP2 / dist^n, the constant B can be interpreted as summarizing the effects of all factors other than size and distance. Which change would be expected to lower B for a pair of countries?
+TR: Çekim denkleminde B, büyüklük ve uzaklık dışındaki etkenleri toplar. Hangi değişiklik B'yi düşürür?
++ An increase in the tariffs that the two countries impose on each other's goods
+- An increase in the GDP of either country
+- The two countries sharing a common border
+- The two countries adopting a common language
+- A reduction in the time required for goods to clear customs
+HINT: B, büyüklük ve uzaklık dışındaki engelleri ve kolaylıkları toplar. Hangisi engel?
+EX: **Doğru cevap: iki ülkenin birbirine uyguladığı tarifelerin artması.**
+Tarifeler ticareti azaltır ve B'yi düşürür. Ortak sınır, ortak dil ve hızlı gümrük ticareti kolaylaştırır; B'yi yükseltir.
+Bu etkenlere sınır etkileri (border effects) denir.
+**Diğer şıklar neden yanlış?**
+• GDP artışı: GDP denklemin çekim teriminde; B'yi değil, ticareti doğrudan artırır.
+• Ortak sınır: coğrafi kolaylık; ticareti artırır, B'yi yükseltir.
+• Ortak dil: kültürel kolaylık; B'yi yükseltir.
+• Gümrük süresi kısalır: idari engel azalır; B yükselir.
+
+## Q
+SRC: Sınav tarzı · Böl. 6 slayt 47 (çekim denklemi)
+EN: Suppose trade follows the gravity equation Trade = B · GDP1 · GDP2 / dist^n with n = 1 and the same B for both country pairs below (GDP in trillions of dollars).
+| Pair | GDP of country 1 | GDP of country 2 | Distance (miles) |
+| X | 2 | 3 | 1,000 |
+| Y | 4 | 6 | 2,000 |
+Compared with trade between pair X, predicted trade between pair Y is:
+TR: n = 1. Y çiftinde iki GDP de iki katı, uzaklık da iki katı. Y'nin ticareti X'in kaç katıdır?
++ Twice as large
+- Four times as large
+- The same
+- Half as large
+- Eight times as large
+HINT: Önce GDP çarpımının kaç kat arttığını bul, sonra uzaklığın etkisini uygula.
+EX: **Doğru cevap: X'in iki katı.**
+X: 2 × 3 ÷ 1,000 = 6 ÷ 1,000. Y: 4 × 6 ÷ 2,000 = 24 ÷ 2,000 = 12 ÷ 1,000.
+GDP çarpımı 4 katına çıkar, uzaklık 2 katına çıkar (n = 1): 4 ÷ 2 = 2.
+**Diğer şıklar neden yanlış?**
+• Dört katı: uzaklığın artışı hesaba katılmamış.
+• Aynı: her iki GDP de iki katı olunca çarpımın 4 katına çıktığı unutulmuş.
+• Yarısı: yalnız uzaklık hesaba katılmış, GDP artışı unutulmuş.
+• Sekiz katı: uzaklık bölen yerine çarpan gibi kullanılmış.
 `);

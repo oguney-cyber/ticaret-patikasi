@@ -1037,4 +1037,243 @@ EX: **Doğru cevap: Şanghay'da yerel tekeldi; kota yurt içi tekele fiyat artı
 • lowest marginal costs: marj fiyatın MC'nin üstündeki payı; yüksek marj piyasa gücünden.
 • government required: slaytta böyle bir şey yok.
 • exported: yerel pazarda satıyordu.
+
+--- LESSON u11x | 2V | Sınav tarzı sorular: ticaret çareleri
+## CARD Hoca bu kaynaktan nasıl sorar?
+• Vaka verip "hangi çare, hangi test?" diye sorar. Önce tetiği bul: normal değerin altında fiyat → anti-damping (AD); belirli işletme, sektör ya da bölgeyle sınırlı devlet desteği → telafi edici vergi (CVD); haksızlık olmadan ithalat artışı → küresel korunma (safeguard). Sonra eşik: AD ve CVD maddi zarar (material injury), korunma ciddi zarar (serious injury).
+• Kapsam ve tavan tuzakları: AD ve CVD yalnız soruşturulan kaynaklara, korunma bütün kaynaklara (istisnalarla) uygulanır. AD vergisi ≤ damping marjı, CVD ≤ birim sübvansiyon, korunma uyum ihtiyacıyla sınırlı.
+• Hesap makinesiz hesap: marj = (normal değer − ihraç fiyatı) ÷ ihraç fiyatı. Normal değere bölen yanlış şık hep vardır. Oluşturulmuş normal değer (constructed normal value) = üretim maliyeti + makul giderler + makul kâr.
+• Damping kârı: sabit maliyet bir kez düşülür. İhraç fiyatı marjinal maliyetin üstündeyse ihracat kârı artırır, ortalama maliyetin altında olsa bile.
+• Korunmada ithalat artışı mutlak YA DA yurt içi üretime göre (göreli) olabilir: ithalat ÷ üretim oranını kendin hesapla. Artış tek başına ciddi zararı kanıtlamaz; üç çarede de nedensellik ve diğer nedenleri (talep düşüşü gibi) ayırma şart.
+• Süreler: AD ve CVD 5 yıl (sunset gözden geçirmesi); korunma ilk etapta en çok 4, toplam 8 yıl, gelişmekte olan ülkede 10 yıl. Bir yıldan uzun korunma aşamalı serbestleştirilir. Tarife kotasında yüksek oran yalnız eşiğin üstündeki miktara uygulanır.
+• Vakalar: ABD güneş paneli (2012 AD + CVD yalnız Çin'e, maddi zarar; 2017–2018 küresel korunma, ciddi zarar, tarife kotası); AB çelik DS595 (kota içi vergisiz, kota dışı %25; öngörülemeyen gelişmeler yeterince açıklanmadı). Yurt içi tekel varsa kota tarifeden pahalıdır (Böl. 9).
+
+## Q
+SRC: Sınav tarzı · not s. 1 ve 9
+EN: An importing country's investigating authority receives three complaints. Assume that the facts in each case are confirmed.
+| Case | Facts |
+| I | Valves from Country A are exported at a price below the price of the like product in A's home market in the ordinary course of trade. |
+| II | Country B's government gives cash grants only to bicycle producers located in one region, and those bicycles are exported. |
+| III | Glass imports from all sources have surged, while suppliers sell at ordinary commercial prices with no dumping or subsidy. |
+Which statement correctly matches each case with the relevant trade remedy and the injury threshold that must be met?
+TR: Üç şikâyet: normal değerin altında fiyat, tek bölgeye sınırlı hibe, haksızlık olmadan ithalat patlaması. Her biri için çare ve zarar eşiği hangisi?
++ I: antidumping duty, material injury; II: countervailing duty, material injury; III: global safeguard, serious injury.
+- I: antidumping duty, serious injury; II: countervailing duty, serious injury; III: global safeguard, material injury.
+- I: countervailing duty, material injury; II: antidumping duty, material injury; III: global safeguard, serious injury.
+- I: antidumping duty, material injury; II: countervailing duty, material injury; III: no remedy, because imports sold at ordinary commercial prices cannot be restricted.
+- I: global safeguard on Country A only, serious injury; II: countervailing duty, material injury; III: antidumping duty on all sources, material injury.
+HINT: Önce her vakanın tetiğini bul, sonra eşiği eşleştir. Hangi çarede haksız bir davranış aranmaz?
+EX: **Doğru cevap: I anti-damping + maddi zarar; II telafi edici vergi + maddi zarar; III küresel korunma + ciddi zarar.**
+I'de ihraç fiyatı normal değerin altında: damping. II'de hibe tek bölgedeki üreticilerle sınırlı: özgül sübvansiyon (specific subsidy). III'te haksız fiyat ya da sübvansiyon yok, yalnız ithalat artışı var: korunma önlemi. AD ve CVD maddi zarar ister; korunma daha yüksek eşik olan ciddi zararı ister.
+**Diğer şıklar neden yanlış?**
+• Eşikler ters: maddi zarar AD ve CVD'nin, ciddi zarar korunmanın eşiği.
+• AD ile CVD yer değiştirmiş: fiyat farkı dampinge, devlet hibesi sübvansiyona işaret eder.
+• III'te çare yok: korunma tam da olağan ticari fiyatlarla gelen ithalat artışı için var.
+• Kapsam karışmış: korunma tek ülkeye değil bütün kaynaklara uygulanır; AD ise fiyat farkı bulunan, soruşturulan kaynağa uygulanır.
+
+## Q
+SRC: Sınav tarzı · not s. 2 · Böl. 9 slayt 27–31
+EN: A foreign firm with market power sells in two separated markets. Its marginal cost is constant at 20 dollars per unit and its fixed cost is 200 dollars. It sells 10 units at home at 45 dollars each and also exports 10 units at 30 dollars each. Assume that 45 dollars is the comparable normal value. Compared with selling only at home, exporting _____ the firm's total profit, and the dumping margin is _____ of the export price.
+TR: MC 20, sabit maliyet 200; içeride 10 birim 45'ten, dışarıda 10 birim 30'dan satış. İhracat kârı nasıl değiştirir, damping marjı ihraç fiyatının yüzde kaçı?
++ Raises by 100 dollars, from 50 to 150 dollars; 50%.
+- Raises by 100 dollars, from 50 to 150 dollars; about 33.3%.
+- Raises by 300 dollars, from 50 to 350 dollars; 50%.
+- Lowers, because 30 dollars is below the 40-dollar average cost of serving the home market alone; 50%.
+- Leaves unchanged, because 30 dollars only equals the average cost when 20 units are produced; 50%.
+HINT: Sabit maliyet bir kez düşülür. İhraç edilen her birim marjinal maliyetin ne kadar üstünde?
+EX: **Doğru cevap: kâr 100 dolar artar (50'den 150'ye); marj %50.**
+**Adım adım:** yalnız iç pazar: 10 × 45 − 10 × 20 − 200 = 450 − 200 − 200 = 50. İhracatın katkısı: 10 × (30 − 20) = 100, yeni kâr 150. Marj: (45 − 30) ÷ 30 = 15 ÷ 30 = %50.
+İhraç fiyatı ortalama maliyetin altında olsa da marjinal maliyetin üstünde; bu yüzden damping kârlı.
+**Diğer şıklar neden yanlış?**
+• Yaklaşık %33.3: 15 ÷ 45; payda normal değer alınmış, ihraç fiyatı değil.
+• 300 dolar: ihracat hasılatı (10 × 30) kâr sanılmış; değişken maliyet düşülmemiş.
+• Ortalama maliyet tuzağı: 40 dolar yalnız iç pazarın ortalama maliyeti; ek birimlerde önemli olan marjinal maliyet (20).
+• Değişmez: 20 birimde ortalama maliyet 30 olsa da iç pazar birimleri 45'ten satılıyor; toplam kâr 750 − 600 = 150.
+
+## Q
+SRC: Sınav tarzı · not s. 3
+EN: In an antidumping investigation, the exporter's home-market sales of the like product cannot support a proper comparison, so the authority constructs normal value. Per unit, the exporter's production cost is 40 dollars, reasonable expenses are 6 dollars and a reasonable profit is 4 dollars. The export price is 40 dollars. Assuming that dumping, injury and causation are all established, which statement is correct?
+TR: Oluşturulmuş normal değer: üretim maliyeti 40 + makul gider 6 + makul kâr 4; ihraç fiyatı 40. Hangisi doğru?
++ Constructed normal value is 50 dollars, so the antidumping duty may not exceed 10 dollars per unit, or 25% of the export price.
+- Constructed normal value is 40 dollars, so there is no dumping because the export price covers the production cost.
+- Constructed normal value is 46 dollars, so the duty may not exceed 6 dollars per unit, because profit cannot be included.
+- Constructed normal value is 50 dollars, so the duty may not exceed 20% of the export price, because the price gap is divided by normal value.
+- Normal value must instead be the importing country's own market price for the like product, so the construction is not permitted.
+HINT: Oluşturulmuş normal değerin üç parçası var. Marjın paydası hangi fiyat?
+EX: **Doğru cevap: normal değer 50 dolar; vergi en çok birim başına 10 dolar (ihraç fiyatının %25'i).**
+**Adım adım:** 40 + 6 + 4 = 50. Fark 50 − 40 = 10 dolar. Marj 10 ÷ 40 = %25. Damping marjı verginin üst sınırıdır.
+**Diğer şıklar neden yanlış?**
+• 40 dolar: yalnız üretim maliyeti; makul giderler ve kâr eklenmemiş.
+• 46 dolar: makul kâr unutulmuş; not kârın eklendiğini açıkça söyler.
+• %20: 10 ÷ 50; payda normal değer alınmış. Doğru payda ihraç fiyatı.
+• İthalatçı ülkenin fiyatı: seçenekler ihracatçı tarafındadır: iç pazar fiyatı, temsil edici üçüncü ülke fiyatı ya da oluşturulmuş değer.
+
+## Q
+SRC: Sınav tarzı · not s. 4–5
+EN: Country F pays a grant of 8 dollars per unit of output to steel producers, but only to those located in one coastal region. Eligibility does not depend on exporting or on using domestic rather than imported inputs. Home's authority investigates imports of this steel. Which statement is correct?
+TR: F ülkesi yalnız bir bölgedeki çelik üreticilerine birim başına 8 dolar veriyor; ihracat şartı yok. Ev ülkesinin makamı için hangisi doğru?
++ The grant can be a specific subsidy because access is limited to one industry in one region; if material injury and causation are also established, Home may impose a countervailing duty of no more than 8 dollars per unit.
+- No countervailing duty is possible, because the grant is not contingent on export performance.
+- The grant is not specific, because every steel producer in the region can receive it.
+- Home may impose a countervailing duty only after WTO dispute settlement authorizes countermeasures.
+- Home must establish serious injury, because a production subsidy that is not tied to exports is not an unfair practice.
+HINT: Özgüllük neye bakar? İhracata bağlı olmayan bir üretim sübvansiyonu CVD'ye konu olabilir mi?
+EX: **Doğru cevap: özgül sübvansiyon olabilir; maddi zarar ve nedensellik de kanıtlanırsa birim başına en çok 8 dolarlık CVD.**
+Özgüllük, erişimin yasada ya da uygulamada belirli işletme, sektör ya da bölgelerle sınırlı olup olmadığına bakar; burada hem sektör hem bölge sınırlı. Not açıkça söyler: ihracata bağlı olmayan bir üretim sübvansiyonu da CVD'ye konu olabilir. CVD birim sübvansiyonu aşamaz.
+**Diğer şıklar neden yanlış?**
+• İhracat şartı yok: ihracata bağlılık WTO'nun yasakladığı sübvansiyonların ölçütü; CVD için şart değil.
+• Özgül değil: bölgedeki bütün üreticilerin alabilmesi özgüllüğü bozmaz; erişim yine bir sektör ve bir bölgeyle sınırlı.
+• WTO izni şart: o ikinci yol (uyuşmazlık çözümü). Yurt içi CVD soruşturmasını ithalatçı ülkenin kendi makamı yürütür.
+• Ciddi zarar: CVD'nin eşiği maddi zarar; ciddi zarar korunma önleminin eşiği.
+
+## Q
+SRC: Sınav tarzı · not s. 6
+EN: A safeguard authority examines two products (quantities in units).
+| Product | Imports, period 1 | Imports, period 2 | Domestic production, period 1 | Domestic production, period 2 |
+| X | 50,000 | 60,000 | 200,000 | 300,000 |
+| Y | 60,000 | 60,000 | 300,000 | 240,000 |
+Which statement about the increased-imports requirement for a global safeguard is correct?
+TR: X'te ithalat miktarı artıyor ama üretime oranı düşüyor; Y'de miktar sabit ama oran artıyor. Hangisi "ithalat artışı" şartını sağlayabilir?
++ Both can meet it: X shows an absolute increase and Y an increase relative to domestic production; serious injury and causation must still be established for each.
+- Only X can meet it, because import volume must rise in absolute terms.
+- Only Y can meet it, because the ratio of imports to domestic production for X falls from 25% to 20%.
+- Neither can meet it, because imports must rise both in absolute terms and relative to domestic production.
+- Both meet it, and the increase in imports by itself establishes serious injury.
+HINT: Not artışın "mutlak ya da yurt içi üretime göre" ölçülebileceğini söyler. Oranları hesapla.
+EX: **Doğru cevap: ikisi de sağlayabilir; X mutlak, Y göreli artış.**
+**Adım adım:** X: ithalat 50,000'den 60,000'e çıktı (mutlak artış); oran 50 ÷ 200 = %25'ten 60 ÷ 300 = %20'ye düştü. Y: ithalat sabit; oran 60 ÷ 300 = %20'den 60 ÷ 240 = %25'e çıktı (göreli artış).
+Artış mutlak ya da göreli olabilir; ikisinin birlikte olması gerekmez. Yine de ciddi zarar ve nedensellik ayrıca kanıtlanmalı.
+**Diğer şıklar neden yanlış?**
+• Yalnız X: göreli artış da sayılır (notun 100,000 birimlik örneği gibi).
+• Yalnız Y: mutlak artış da sayılır; X'in oranının düşmesi onu dışarıda bırakmaz.
+• İkisi birden şart: not "ya da" diyor, "ve" değil.
+• Artış zararı kanıtlar: ciddi zarar ve nedensellik ayrı testlerdir; diğer nedenlerin etkisi ayrılmalı.
+
+## Q
+SRC: Sınav tarzı · not s. 1, 6 ve 9
+EN: Antidumping and countervailing duties require material injury, whereas a global safeguard requires serious injury, meaning significant overall impairment. Which feature of a global safeguard, as described in the note, is most consistent with its higher injury threshold?
+TR: Korunma önlemi maddi zarardan daha yüksek bir eşik (ciddi zarar) ister. Korunmanın hangi özelliği bu yüksek eşikle tutarlı?
++ It requires no finding of dumping or subsidy, so it can restrict imports traded at ordinary commercial prices, and it generally covers the product from all origins.
+- It is capped at the dumping margin, so a stricter injury test is needed to calculate the cap.
+- It ordinarily applies only to investigated sources, so a stricter injury test protects those particular exporters.
+- It does not require a causal link between imports and injury, so the stricter injury test compensates for the missing causation finding.
+- It must end within one year, so a stricter injury test ensures that the short measure is effective.
+HINT: Korunmanın tetiğinde haksız bir davranış aranıyor mu? Hangi kaynakları kapsıyor?
+EX: **Doğru cevap: damping ya da sübvansiyon bulgusu gerektirmez; olağan ticari fiyatlarla gelen ithalatı bütün kaynaklardan kısıtlayabilir.**
+AD ve CVD haksız sayılan bir davranışa (normal değerin altında fiyat, özgül sübvansiyon) karşıdır ve yalnız soruşturulan kaynaklara uygulanır. Korunma ise haksızlık olmadan, bütün kaynaklara uygulanabilir. Bu yüzden daha zor bir zarar testi ister: önemli genel bozulma (significant overall impairment).
+**Diğer şıklar neden yanlış?**
+• Damping marjı tavanı: o AD'nin tavanı; korunma uyum ihtiyacıyla sınırlı.
+• Soruşturulan kaynaklar: o AD ve CVD; korunma bütün kaynakları kapsar.
+• Nedensellik yok: üç çarede de nedensellik bağı kurulmalı.
+• Bir yıl: korunma ilk etapta 4, toplam 8 yıla kadar sürebilir; bir yıl, aşamalı serbestleştirmenin eşiği.
+
+## Q
+SRC: Sınav tarzı · not s. 7 ve 9
+EN: After establishing increased imports, serious injury and causation, an authority plans a global safeguard: an ad valorem tariff of 30% on the product from all origins, held constant for three years. Which feature of the plan conflicts with the rules summarized in the note?
+TR: Plan: bütün kaynaklara 3 yıl boyunca hiç değişmeyen %30 tarife. Notun kurallarıyla çelişen nedir?
++ Because the measure lasts more than one year, it must be progressively liberalized rather than kept at a constant 30%.
+- A safeguard may take the form of a quota or a tariff-rate quota, but not a tariff.
+- Three years exceeds the maximum initial period for a safeguard.
+- A safeguard must be limited to the sources investigated for dumping.
+- The tariff may not exceed the dumping margin of the largest exporter.
+HINT: Bir yıldan uzun süren korunma önlemi için notta hangi şart var?
+EX: **Doğru cevap: bir yıldan uzun sürdüğü için aşamalı olarak serbestleştirilmeli (progressively liberalized); sabit %30 olmaz.**
+Korunma tarife, kota ya da tarife kotası olabilir; ciddi zararı gidermek ve uyumu kolaylaştırmak için gerekli olanla sınırlı olmalı. Üç yıllık süre sorun değil (ilk etapta normalde en çok 4 yıl); sorun oranın hiç düşmemesi.
+**Diğer şıklar neden yanlış?**
+• Tarife olmaz: not tarifeyi açıkça sayar.
+• Üç yıl fazla: ilk süre normalde 4 yıla kadar.
+• Soruşturulan kaynaklar: küresel korunma bütün kaynakları kapsar; damping soruşturması gerekmez.
+• Damping marjı: o AD vergisinin tavanı; korunmada damping bulgusu yok.
+
+## Q
+SRC: Sınav tarzı · not s. 7
+EN: A safeguard takes the form of a tariff-rate quota like the EU steel measure: the first 100,000 tonnes imported in a year enter duty-free, and imports above that quantity pay a 25% out-of-quota duty. This year 120,000 tonnes are imported at a price of 400 dollars per tonne before duty. Which statement is correct?
+TR: Tarife kotası: yılın ilk 100,000 tonu vergisiz, üstü %25. Bu yıl ton başına 400 dolardan 120,000 ton geldi. Toplanan vergi ve önlemin niteliği?
++ Duty revenue is 2 million dollars; unlike an absolute quota, the measure lets imports above 100,000 tonnes enter at the higher rate.
+- Duty revenue is 12 million dollars, because once the threshold is exceeded the 25% rate applies to all 120,000 tonnes.
+- Duty revenue is 10 million dollars, because the 25% rate applies to the 100,000 in-quota tonnes.
+- Duty revenue is zero, because a tariff-rate quota prohibits imports above 100,000 tonnes.
+- Duty revenue is 2 million dollars, and the measure works exactly like an absolute quota of 100,000 tonnes.
+HINT: Yüksek oran hangi tonlara uygulanır? Eşiğin üstünde ithalat sürebilir mi?
+EX: **Doğru cevap: 2 milyon dolar; mutlak kotadan farklı olarak eşiğin üstünde de ithalat girer.**
+**Adım adım:** kota dışı miktar 120,000 − 100,000 = 20,000 ton. Ton başına vergi %25 × 400 = 100 dolar. Toplam 20,000 × 100 = 2,000,000 dolar.
+Tarife kotası eşikte oranı değiştirir: eşiğe kadar düşük (burada sıfır), eşiğin üstünde yüksek oran.
+**Diğer şıklar neden yanlış?**
+• 12 milyon: %25 bütün miktara uygulanmış; kota içindeki 100,000 ton vergisiz.
+• 10 milyon: oranlar ters; vergi kota dışındaki tonlara uygulanır.
+• Sıfır: yasak yok; eşiğin üstü daha yüksek oranla girer.
+• Mutlak kota gibi: sayı doğru, ama mutlak kota eşiğin üstündeki ithalatı durdurur; burada 20,000 ton daha girdi.
+
+## Q
+SRC: Sınav tarzı · not s. 7 · Böl. 9 slayt 10–14
+EN: A small importing country has a single domestic producer, a Home monopolist. The world price is 100 dollars. Under a safeguard tariff of 20 dollars per unit, the monopolist charges 120 dollars. The authority considers replacing the tariff with an absolute quota equal to the import volume under the tariff. According to Chapter 9's analysis, which statement is correct?
+TR: Küçük ülke, tek yurt içi üretici (tekel); dünya fiyatı 100, tarife 20, tekel 120 istiyor. Tarifenin yerine aynı ithalatı veren mutlak kota gelirse ne olur?
++ The Home price rises above 120 dollars, because once the quota is filled the monopolist is the only seller and sets marginal revenue equal to marginal cost on the remaining demand; consumers lose more, and the monopolist earns more, than under the tariff.
+- The Home price stays at 120 dollars, because a tariff and a quota that allow the same imports are equivalent.
+- The Home price falls to 100 dollars, because imports under the quota no longer pay the tariff.
+- The Home price rises above 120 dollars, but the monopolist's profit falls because it sells fewer units than under the tariff.
+- The Home price stays at 120 dollars, because under the tariff the monopolist already charges its no-trade monopoly price.
+HINT: Kota dolunca piyasada kim kalır? Tarifede tekel neden 120'nin üstüne çıkamıyordu?
+EX: **Doğru cevap: fiyat 120'nin üstüne çıkar; tüketici daha çok kaybeder, tekel daha çok kazanır.**
+Tarifede yabancılar 120'den sınırsız satabilir; tekel fiyatı 120'nin üstüne çıkarırsa bütün müşterilerini ithalata kaptırır. Kotada izin verilen ithalat girdikten sonra tekel kalan talebin (D − M) tek satıcısıdır: MR = MC noktasında üretir ve P3 > P_W + t fiyatını koyar. Bağlayıcı bir miktar sınırı tekele fiyatı yükseltme alanı verir.
+**Diğer şıklar neden yanlış?**
+• Eşdeğer: tarife ile kota yalnız tam rekabette eşdeğer; yurt içi tekelde değil.
+• 100'e düşer: kota ithalatı sınırlar; yurt içi fiyat dünya fiyatına inmez.
+• Kâr düşer: fiyat yükseldiği için tekelin kârı kotada daha yüksektir.
+• Zaten tekel fiyatı: tarifede tekel P_W + t'yi aşamaz ve fiyat = MC olur; ticaretsiz tekel fiyatı P_M değil.
+
+## Q
+SRC: Sınav tarzı · not s. 8 · Böl. 9 slayt 34–36
+EN: In 2012 the United States issued antidumping and countervailing duty orders on covered crystalline silicon photovoltaic products from China. Production later shifted to Malaysia and other countries, and in 2018 the United States introduced a safeguard on solar imports. Which statement best explains why the 2018 measure could reach imports that the 2012 orders did not?
+TR: 2012'de Çin'e AD + CVD; üretim Malezya'ya ve başka ülkelere kaydı; 2018'de korunma önlemi. 2018 önlemi neden 2012 kararlarının ulaşamadığı ithalata ulaşabildi?
++ The 2012 orders applied to the investigated source, China, under the material-injury standard, whereas the 2018 safeguard followed a finding that increased imports were a substantial cause of serious injury and covered the product across origins.
+- The 2018 measure was an antidumping duty based on a finding that Malaysian export prices were below Chinese normal value.
+- The 2012 orders required serious injury, whereas the 2018 safeguard required only material injury, so the safeguard was easier to extend to new origins.
+- Antidumping and countervailing duty orders automatically extend to any country to which the investigated producers relocate production.
+- The 2018 measure was a countermeasure authorized through WTO dispute settlement against Chinese subsidies.
+HINT: Kaynağa özgü çare ile bütün kaynaklara uygulanan çareyi ayır. Hangi yılda hangi zarar eşiği vardı?
+EX: **Doğru cevap: 2012 kararları Çin'e özgüydü (maddi zarar); 2018 korunma önlemi ciddi zarar bulgusuna dayandı ve bütün kaynakları kapsadı.**
+AD ve CVD soruşturulan kaynaklara uygulanır; üretim başka ülkelere kayınca Çin'e yönelik vergiler etkisizleşti. 2017'de ITC artan ithalatın ciddi zararın önemli bir nedeni (substantial cause) olduğunu buldu (Bölüm 201). 2018 önlemi bazı hücrelere tarife kotası, modüllere daha yüksek vergi getirdi.
+**Diğer şıklar neden yanlış?**
+• Malezya'ya AD: 2018 önlemi bir korunma önlemiydi, damping bulgusu değil.
+• Eşikler ters: AD ve CVD maddi zarar, korunma ciddi zarar ister.
+• Otomatik uzama: AD ve CVD kaynağa özgü; 2014'te Tayvan için bile yeni vergi kararı gerekti.
+• WTO karşı önlemi: 2018 önlemi ABD'nin kendi korunma soruşturmasından çıktı (Bölüm 201).
+
+## Q
+SRC: Sınav tarzı · not s. 9
+EN: A developing-country WTO member applies a global safeguard on one product and, separately, an antidumping duty on another product. Under the standard limits summarized in the note, the safeguard's total duration can reach at most _____, and the antidumping duty ordinarily expires after _____ unless a review finds that expiry would likely lead to continuation or recurrence of dumping and injury.
+TR: Gelişmekte olan ülke: korunma önleminin toplam süresi en çok kaç yıl olabilir, AD vergisi kaç yıl sonra sona erer?
++ Ten years; five years.
+- Eight years; five years.
+- Six years; five years.
+- Ten years; four years.
+- Five years; eight years.
+HINT: Korunmada ilk etap, toplam sınır ve gelişmekte olan ülke uzatması ayrı şeyler. AD için sunset kuralı.
+EX: **Doğru cevap: 10 yıl; 5 yıl.**
+**Adım adım:** korunma normalde ilk etapta en çok 4, toplamda 8 yıl. Gelişmekte olan ülke toplam sınırı 2 yıl uzatabilir: 8 + 2 = 10. AD ve CVD için 5 yıllık sunset kuralı var; gözden geçirme, kalkarsa damping ve zararın süreceğini ya da yeniden başlayacağını bulursa vergi yenilenir.
+**Diğer şıklar neden yanlış?**
+• 8 yıl: gelişmekte olan ülke uzatması unutulmuş.
+• 6 yıl: 2 yıl ilk etaba (4) eklenmiş; uzatma toplam sınıra (8) eklenir.
+• AD için 4 yıl: 4 yıl korunmanın ilk etabı; AD'nin süresi 5 yıl.
+• Ters: süreler yer değiştirmiş.
+
+## Q
+SRC: Sınav tarzı · not s. 10 (yeni sayılarla)
+EN: Imported steel pipes sell for 125 dollars per unit, and comparable pipes sell for 150 dollars in the exporter's home market. The foreign government may also be paying selected pipe producers a grant of 9 dollars per unit. Pipe imports from several sources have risen sharply, while domestic oil-drilling investment, the main source of demand for pipes, is falling. Assume the prices are comparable and that each investigation makes every finding it requires. The antidumping duty may not exceed _____ of the export price, and the countervailing duty may not exceed _____ per unit.
+TR: İthal boru 125, ihracatçının kendi pazarında 150 dolar; birim başına 9 dolar olası hibe. AD vergisinin ve CVD'nin üst sınırı nedir?
++ 20%; 9 dollars.
+- About 16.7%; 9 dollars.
+- 25%; 9 dollars.
+- About 83.3%; 9 dollars.
+- 20%; 25 dollars.
+HINT: Marjın paydası ihraç fiyatı. CVD neyi dengeler?
+EX: **Doğru cevap: %20; 9 dolar.**
+**Adım adım:** fark 150 − 125 = 25 dolar; 25 ÷ 125 = 1/5 = %20. CVD birim sübvansiyonu (9 dolar) aşamaz.
+Bu tavanlara ulaşmak için yine adil karşılaştırma, fayda ve özgüllük, maddi zarar ve nedensellik gerekir. Sondaj yatırımının düşmesinden gelen zarar ithalatın verdiği zarardan ayrılmalı.
+**Diğer şıklar neden yanlış?**
+• Yaklaşık %16.7: 25 ÷ 150; payda normal değer alınmış.
+• %25: 25 dolarlık fark yüzde sanılmış.
+• Yaklaşık %83.3: 125 ÷ 150; ihraç fiyatının normal değere oranı, marj değil.
+• 25 dolar CVD: fiyat farkı AD'nin tavanı; CVD'nin tavanı birim sübvansiyon.
 `);

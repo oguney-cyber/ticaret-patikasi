@@ -377,4 +377,274 @@ EX: **Doğru cevap: sigortada açık, toplam özel hizmetlerde fazla.**
 • surplus in insurance: ithalat ihracattan büyük.
 • overall deficit: toplamda ihracat çok büyük.
 • largest export: en büyük kalemler seyahat (214,680) ve fikrî mülkiyet kullanımı (128,748).
+
+--- LESSON u9x | 2V | Sınav tarzı sorular: Bölüm 7
+## CARD Hoca bu kaynaktan nasıl sorar?
+• Yön sorusu: offshoring artınca (yabancı ülkede ticaret ya da sermaye maliyeti düşünce) becerili emeğin göreli talebi ve göreli ücreti İKİ ülkede de artar; maliyet artarsa iki ülkede de düşer. "Göreli" ile "mutlak" talebi karıştırma: yurt içinde iki tür emeğin mutlak talebi de düşebilir.
+• Göreli ücret hesabı: becerili işçinin göreli ücreti = yüksek beceri ücreti / düşük beceri ücreti. Yabancı ülkede bu oran DAHA YÜKSEK, yani düşük becerili emek orada görece ucuz; bu yüzden en az beceri isteyen işler (montaj) yurt dışına gider.
+• Değer zinciri hesabı: yabancı maliyet × (1 + ticaret maliyeti) ile yurt içi maliyeti karşılaştır. Ticaret maliyetini unutan şık hep tuzaktır.
+• Veri soruları: 1968–82 göreli ücret düştü, istihdam arttı (göreli arz arttı); 1980'ler ücret ve istihdam birlikte arttı (göreli talep sağa); 1990'lar ücret arttı ama istihdam düştü (düşük ücretli rutin bilişsel işler gitti, ortalama yükseldi).
+• Kutuplaşma: rutin işler (montaj işçisi, forklift, sekreter, veznedar, çağrı merkezi) orta ücretli ve en açık olanlar. Rutin olmayan el işi (evde bakım, kuaför) düşük, rutin olmayan bilişsel iş (yönetici, Ar-Ge) yüksek ücretli; ikisi de büyüyor.
+• Kazanç modeli: yurt içinin dış ticaret hadleri = PR/PC. Parça ucuzlarsa hadler iyileşir; Ar-Ge ucuzlarsa (Hindistan, Wipro) Samuelson'un kaybı: ilk offshoring dengesinden kötü, ticaretsizlikten iyi.
+• Uygulama ve gelecek: hizmetlerde standart fiyat yok, fiyatı kolay toplanan tek hizmet hava yolculuğu. Onshoring = üretimi tamamen ABD'ye geri getirmek (Caterpillar, GE, Apple).
+
+## Q
+SRC: Sınav tarzı · Böl. 7 slayt 9, kitap s. 317–318
+EN: In the offshoring model, low-skilled and high-skilled workers earn 20 and 80 dollars per hour at Home, and 2 and 40 dollars per hour in Foreign. The costs of capital and trade apply uniformly across all activities in the value chain. Which statement is correct?
+TR: Ücretler verilmiş: becerili işçinin göreli ücreti iki ülkede kaçtır ve yurt içi hangi faaliyetleri yurt dışına taşır?
++ The relative wage of skilled workers is 4 at Home and 20 in Foreign, so Home offshores the least skill-intensive activities.
+- The relative wage of skilled workers is 4 at Home and 20 in Foreign, so Home offshores the most skill-intensive activities.
+- The relative wage of skilled workers is 0.25 at Home and 0.05 in Foreign, so skilled labor is relatively cheaper in Foreign.
+- Because the Foreign high-skilled wage is only half the Home high-skilled wage, skilled labor is relatively cheaper in Foreign, so Home offshores R&D first.
+- Because both Foreign wages are lower than the Home wages, Home offshores every activity in the value chain.
+HINT: Becerili işçinin göreli ücreti = yüksek beceri ücreti / düşük beceri ücreti. Hangi ülkede düşük becerili emek görece ucuz?
+EX: **Doğru cevap: göreli ücret yurt içinde 4, yabancı ülkede 20; en az beceri isteyen faaliyetler yurt dışına gider.**
+Yurt içi: 80 / 20 = 4. Yabancı ülke: 40 / 2 = 20.
+Tersi, yani düşük becerinin göreli ücreti: yurt içi 20 / 80 = 0,25; yabancı ülke 2 / 40 = 0,05. Düşük becerili emek yabancı ülkede görece ucuz (Varsayım 1), bu yüzden montaj gibi az beceri isteyen işler oraya gider.
+**Diğer şıklar neden yanlış?**
+• En beceri yoğunlar gider: yön ters; yabancı ülkede görece pahalı olan becerili emektir.
+• 0,25 ve 0,05: bunlar düşük becerinin göreli ücreti; becerili işçinin göreli ücreti bunların tersidir ve yabancı ülkede daha yüksektir.
+• Yarı ücret, önce Ar-Ge: mutlak ücrete bakılmış; karar göreli ücrete göre verilir.
+• Her faaliyet gider: sermaye ve ticaret maliyetleri bütün zincirin taşınmasını engeller.
+
+## Q
+SRC: Sınav tarzı · Böl. 7 slayt 11, kitap s. 355–356 (Work It Out)
+EN: A Home firm can perform three activities at Home or offshore them to Foreign. Home wages are 10 dollars per hour for low-skilled labor and 30 dollars per hour for high-skilled labor; Foreign wages are 2 and 15 dollars per hour. The table shows the hours of labor needed per unit of each activity. Trade costs add the same percentage to the cost of every offshored activity, and the firm performs each activity where it is cheaper. Which activities are offshored when trade costs are 25%, and when they fall to 10%?
+| Activity | Home low-skilled hours | Home high-skilled hours | Foreign low-skilled hours | Foreign high-skilled hours |
+| Assembly | 4 | 1 | 8 | 2 |
+| Office services | 2 | 2 | 4 | 4 |
+| R&D | 1 | 4 | 2 | 8 |
+TR: Ücret ve saat tablosuna göre ticaret maliyeti %25 iken ve %10'a düşünce hangi faaliyetler yurt dışına gider?
++ At 25%, assembly only; at 10%, assembly and office services.
+- At 25%, assembly only; at 10%, all three activities.
+- At both rates, all three activities, because each Foreign cost is below the corresponding Home cost.
+- At 25%, assembly and office services; at 10%, all three activities.
+- At 25%, R&D only; at 10%, office services and R&D.
+HINT: Önce iki ülkedeki birim maliyeti bul, sonra yabancı maliyeti ticaret maliyeti kadar büyütüp yurt içiyle karşılaştır.
+EX: **Doğru cevap: %25'te yalnız montaj; %10'da montaj ve ofis hizmetleri.**
+Yurt içi: montaj 4×10 + 1×30 = 70; ofis 2×10 + 2×30 = 80; Ar-Ge 1×10 + 4×30 = 130.
+Yabancı ülke: montaj 8×2 + 2×15 = 46; ofis 4×2 + 4×15 = 68; Ar-Ge 2×2 + 8×15 = 124.
+%25 ile: 46 × 1,25 = 57,5 < 70 (gider); 68 × 1,25 = 85 > 80 (kalır); 124 × 1,25 = 155 > 130 (kalır).
+%10 ile: 46 × 1,1 = 50,6 < 70; 68 × 1,1 = 74,8 < 80 (artık gider); 124 × 1,1 = 136,4 > 130 (kalır). Ticaret maliyeti düşünce bölme çizgisi A'dan B'ye kayar.
+**Diğer şıklar neden yanlış?**
+• %10'da üçü de: Ar-Ge 136,4 ile hâlâ yurt içindeki 130'dan pahalı.
+• Her oranda üçü de: ticaret maliyeti eklenmemiş; 46, 68 ve 124 çıplak maliyetler.
+• %25'te ofis de: 85 > 80, ofis hizmeti yurt içinde daha ucuz.
+• Önce Ar-Ge: yön ters; ücret tasarrufu en az beceri isteyen işte en büyük, Ar-Ge en son gider.
+
+## Q
+SRC: Sınav tarzı · Böl. 7 slayt 13–16, kitap s. 356 (Problem 2)
+EN: Starting from an offshoring equilibrium, Foreign raises its tariffs on imported component parts. This raises trade costs by the same percentage for every activity offshored to Foreign, and some of the most skill-intensive activities that had been offshored return to Home. The relative supply curves of skilled labor do not shift. The relative wage of skilled labor at Home _____, and the relative wage of skilled labor in Foreign _____.
+TR: Yabancı ülke ithal parçalara tarife koyar, ticaret maliyeti artar, bazı işler yurt içine döner. Becerili emeğin göreli ücreti iki ülkede ne olur?
++ Falls; falls.
+- Rises; rises.
+- Falls; rises.
+- Rises; falls.
+- Is unchanged; is unchanged.
+HINT: Offshoring artınca olanın tersini düşün: geri dönen faaliyetler her iki ülke için ne kadar beceri yoğun?
+EX: **Doğru cevap: iki ülkede de düşer.**
+Ticaret maliyeti artınca bölme çizgisi geri kayar ve çizginin yanındaki işler yurt içine döner. Bu işler yurt içinde zaten yapılanlardan daha az beceri yoğundur: yurt içi göreli talep düşer. Aynı işler yabancı ülkenin en beceri yoğun işleriydi: onlar gidince oradaki göreli talep de düşer. Göreli arz sabitken iki ülkede de göreli ücret düşer.
+**Diğer şıklar neden yanlış?**
+• Artar; artar: bu, maliyet DÜŞÜNCE (offshoring artınca) olur; burada maliyet arttı.
+• Düşer; artar: zıt yön Heckscher–Ohlin mantığı; offshoring modelinde iki ülke aynı yönde hareket eder.
+• Artar; düşer: yurt içine dönen işler az beceri yoğun; yurt içi göreli talebi artıramaz.
+• Değişmez: maliyet her işe aynı oranda eklense de bölme çizgisinin yeri değişir.
+
+## Q
+SRC: Sınav tarzı · Böl. 7 slayt 14, kitap s. 321
+EN: As trade costs fall, a Home firm offshores more activities from the middle of the value chain to Foreign. Which statement about Home's labor market is consistent with the textbook's offshoring model?
+TR: Offshoring artınca yurt içi emek piyasası için hangisi modelle tutarlı?
++ The quantities of both high-skilled and low-skilled labor demanded at Home are expected to fall, while the relative demand for skilled labor, H/L, increases.
+- The quantity of high-skilled labor demanded at Home must rise, because the relative demand curve for skilled labor shifts to the right.
+- Home's relative demand for skilled labor falls, because the activities that leave Home also used some skilled labor.
+- Home's relative demand curve does not shift; only the relative supply of skilled labor changes.
+- Home's relative demand for skilled labor can rise only if Foreign's relative demand for skilled labor falls by the same amount.
+HINT: Şekildeki yatay eksen H/L oranı; mutlak işçi sayıları değil.
+EX: **Doğru cevap: iki tür emeğe mutlak talep düşebilir, ama H/L göreli talebi artar.**
+Yurt dışına giden işler hem becerili hem becerisiz emek kullanıyordu; bu yüzden kitap ikisinin de mutlak talebinin düşmesini bekler. Ama gidenler yurt içindeki en az beceri yoğun işler olduğu için kalan işlerin ortalama H/L oranı yükselir: göreli talep eğrisi sağa kayar, göreli ücret A'dan B'ye çıkar.
+**Diğer şıklar neden yanlış?**
+• Mutlak talep artmalı: oranın artması payın arttığını göstermez; payda daha çok düştüğü için de oran artabilir.
+• Göreli talep düşer: giden işler az beceri yoğun; kalanların ortalaması yükselir.
+• Yalnız arz değişir: offshoring talep tarafını değiştirir; göreli talep eğrisi kayar.
+• Biri artarsa öteki düşer: model iki ülkede de göreli talebin arttığını söyler.
+
+## Q
+SRC: Sınav tarzı · Böl. 7 slayt 16, kitap s. 322
+EN: The textbook calls the effect of offshoring on relative wages one of the most important predictions of the offshoring model, and notes that it would not occur in earlier models such as the Heckscher–Ohlin model. Which statement correctly describes the contrast?
+TR: Offshoring modelinin göreli ücret öngörüsü Heckscher–Ohlin modelinden nasıl ayrılır?
++ More offshoring raises the relative wage of skilled labor in both countries, whereas opening trade in the Heckscher–Ohlin model moves relative factor prices in the two countries in opposite directions, toward equality.
+- More offshoring raises the relative wage of skilled labor at Home and lowers it in Foreign, just as relative factor prices converge in the Heckscher–Ohlin model.
+- Both models predict that relative factor prices move in the same direction in both countries.
+- In the Heckscher–Ohlin model relative factor prices move in the same direction in both countries, whereas offshoring moves them in opposite directions.
+- More offshoring lowers the relative wage of skilled labor in both countries, because Home loses jobs to Foreign.
+HINT: Heckscher–Ohlin'de ticaret açılınca iki ülkenin faktör fiyatları birbirine yaklaşır.
+EX: **Doğru cevap: offshoring iki ülkede de becerinin göreli ücretini artırır; Heckscher–Ohlin'de göreli faktör fiyatları zıt yönde hareket edip birbirine yaklaşır.**
+Kitaba göre Heckscher–Ohlin'de ticaret açılınca faktör fiyatları eşitlenmeye doğru gider; ücretin sermaye getirisine oranı iki ülkede ters yönde değişir. Offshoring'de ise taşınan orta faaliyetler iki ülkede de ortalama beceri yoğunluğunu artırır, bu yüzden göreli ücret iki ülkede de yükselir.
+**Diğer şıklar neden yanlış?**
+• Yurt içinde artar, yabancıda düşer: yabancı ülkeye gelen işler oradakilerden daha beceri yoğun; orada da artar.
+• İki model de aynı yön: Heckscher–Ohlin'de yönler zıttır.
+• Yönler yer değiştirmiş: aynı yön offshoring'in, zıt yön Heckscher–Ohlin'in özelliği.
+• İkisinde de düşer: model artış öngörür; iş kaybı göreli ücreti belirlemez.
+
+## Q
+SRC: Sınav tarzı · Böl. 7 slayt 4, kitap s. 314
+EN: Intel produces microchips in China and Costa Rica in subsidiaries that it owns. Mattel arranges for Barbie dolls to be produced by foreign firms that it does not own. Dell assembles its computers overseas in firms that it does not own, but closely monitors the inputs those firms use. Using the narrow distinction in the textbook's side bar, which statement is correct?
+TR: Intel, Mattel ve Dell örneklerinde dar tanımla hangisi doğru?
++ Intel's operations are offshoring through FDI, Mattel's are foreign outsourcing, and Dell outsources rather than offshores its assembly.
+- Mattel's arrangements are offshoring through FDI, because Mattel decides where the dolls are made.
+- Intel engages in foreign outsourcing, because its microchip plants are located outside its home country.
+- Dell's assembly is offshoring in the narrow sense, because Dell closely monitors the overseas firms' inputs.
+- The chapter's offshoring model applies only to Intel's case, because offshoring requires ownership of the foreign plants.
+HINT: Dar anlamda belirleyici olan, yurt dışındaki tesisin kime ait olduğu.
+EX: **Doğru cevap: Intel = sahiplikle (doğrudan yabancı yatırım, FDI) offshoring, Mattel = yabancı dış kaynak (foreign outsourcing), Dell = montajda dış kaynak.**
+Dar anlamda offshoring, şirketin faaliyeti yurt dışına taşıyıp sahipliğini korumasıdır: Intel şubelerini FDI ile kurdu. Mattel firmaların sahibi değil, yalnız sözleşme yapar. Dell ara örnek: sahip değil ama girdileri sıkı denetler; yine de bu dış kaynak kullanımıdır. Bölümün modeli bu ayrımı yapmaz.
+**Diğer şıklar neden yanlış?**
+• Mattel FDI yapar: Mattel firmaların sahibi değil; FDI yok.
+• Intel dış kaynak kullanır: Intel şubelerin sahibi; bu dar anlamda offshoring.
+• Dell offshoring yapar: denetim sahiplik değildir; Dell montajı dış kaynakla yaptırır.
+• Model yalnız Intel'e uyar: bölüm, tesis kimin olursa olsun "offshoring" der.
+
+## Q
+SRC: Sınav tarzı · Böl. 7 slayt 18–19, kitap s. 324–326
+EN: From 1968 to about 1982, the relative wage of nonproduction workers in U.S. manufacturing was on a downward trend, while their relative employment kept rising. Which explanation does the textbook give for this pattern?
+TR: 1968–82'de üretim dışı işçilerin göreli ücreti düşerken göreli istihdamı arttı. Kitabın açıklaması ne?
++ An increase in the relative supply of college graduates and skilled workers moving into nonproduction jobs.
+- An outward shift in the relative demand for nonproduction workers caused by offshoring to Mexico.
+- An inward shift in the relative demand for nonproduction workers caused by the arrival of personal computers.
+- A decrease in the relative supply of skilled workers as fewer people attended college.
+- Job polarization, as routine cognitive jobs were replaced by computers or offshored.
+HINT: Fiyat (göreli ücret) düşüyor, miktar (göreli istihdam) artıyor: hangi eğri kaymış olmalı?
+EX: **Doğru cevap: becerili işçilerin göreli arzı arttı.**
+Üniversite mezunları ve becerili işçiler üretim dışı işlere geçti; göreli arz eğrisi sağa kaydı. Arz sağa kayınca göreli ücret düşer, göreli istihdam artar: verideki desen tam bu. 1982'den sonra ise ücret ve istihdam birlikte arttı; o dönemi göreli talep artışı açıklar.
+**Diğer şıklar neden yanlış?**
+• Talep sağa kaydı: talep artsaydı göreli ücret de artardı; oysa düştü.
+• Talep sola kaydı: o zaman göreli istihdam da düşerdi; ayrıca bilgisayarlar becerili işçi talebini artırır.
+• Arz azaldı: arz azalsaydı ücret artar, istihdam düşerdi.
+• Kutuplaşma: bu, 1990'lar ve sonrası için kullanılan açıklama.
+
+## Q
+SRC: Sınav tarzı · Böl. 7 slayt 26, kitap s. 335
+EN: During the 1990s, the relative wage of nonproduction workers in U.S. manufacturing continued to rise, but their relative employment fell. Which explanation does the textbook offer?
+TR: 1990'larda üretim dışı işçilerin göreli ücreti arttı ama göreli istihdamı düştü. Kitabın açıklaması ne?
++ Routine cognitive nonproduction jobs, such as secretaries and bookkeepers, were offshored or replaced by computers; because these workers earned less than the managers and scientists who remained, the average nonproduction wage rose.
+- The relative supply of nonproduction workers shifted to the right, which raised their relative wage and lowered their relative employment.
+- The relative demand for nonproduction workers kept shifting to the right, exactly as in the 1980s.
+- Production jobs were offshored to Mexico, which reduced the relative employment of nonproduction workers.
+- Highly paid managers and R&D scientists were offshored to India, which raised the average wage of the nonproduction workers who remained.
+HINT: Bir gruptan en düşük ücretliler çıkarsa grubun ortalama ücreti ne olur?
+EX: **Doğru cevap: düşük ücretli rutin bilişsel işler (sekreter, muhasebe kâtibi) offshoring'le ya da bilgisayarla yok oldu; kalanların ortalama ücreti yükseldi.**
+1990'lardan itibaren offshoring hizmet faaliyetlerine, yani üretim dışı rutin bilişsel işlere de yayıldı. Giden işçiler yöneticilerden ve Ar-Ge bilim insanlarından az kazanıyordu. Onlar çıkınca üretim dışı işçi sayısı azaldı, ortalama ücret arttı. Bu desen kutuplaşmayla tutarlı.
+**Diğer şıklar neden yanlış?**
+• Arz sağa kaydı: arz artışı göreli ücreti düşürür, istihdamı artırır; şıktaki iki sonuç da ters.
+• Talep yine sağa kaydı: o zaman göreli istihdam da artardı (1980'ler deseni).
+• Üretim işleri Meksika'ya: üretim işçisi azalınca üretim dışı işçilerin göreli istihdamı ARTAR.
+• Yöneticiler gitti: en yüksek ücretliler gitseydi ortalama ücret düşerdi.
+
+## Q
+SRC: Sınav tarzı · Böl. 7 slayt 28, kitap s. 333–334
+EN: Jobs can be classified by whether they are manual or cognitive and whether they are routine or nonroutine. Which job is an example of a routine cognitive job that can relatively easily be automated or offshored?
+TR: Hangisi rutin bilişsel (routine cognitive) bir iştir?
++ A call center worker who answers customer questions by relying on a large manual of answers.
+- A forklift operator in a warehouse.
+- A home-health aide who assists patients in their homes.
+- An R&D engineer who designs new products.
+- A hairdresser who gives haircuts in a salon.
+HINT: Önce "kurallarla mı yapılıyor?", sonra "el işi mi, zihin işi mi?" diye sor.
+EX: **Doğru cevap: cevap kılavuzuna bakarak çalışan çağrı merkezi çalışanı.**
+Rutin iş, bir kılavuzda yazılabilecek kurallarla yapılır; bu yüzden bilgisayarla ya da yurt dışındaki işçiyle değiştirilebilir. Çağrı merkezi işi zihinsel (bilişsel) ve rutindir; sekreter, muhasebe kâtibi, banka veznedarı da bu gruptadır. Bu işler çoğunlukla orta ücretlidir.
+**Diğer şıklar neden yanlış?**
+• Forklift operatörü: rutin ama el işi (routine manual).
+• Evde bakım görevlisi: rutin olmayan el işi; uyum ister, düşük ücretli.
+• Ar-Ge mühendisi: rutin olmayan bilişsel iş; yüksek ücretli.
+• Kuaför: kişisel bakım, rutin olmayan el işi.
+
+## Q
+SRC: Sınav tarzı · Böl. 7 slayt 27–29, kitap s. 332–335
+EN: Consider the change in the employment shares of U.S. occupations ranked by their average wage, and the employment growth of the four job types. Which statement about this evidence is correct?
+TR: Ücrete göre dizilmiş mesleklerin istihdam payı ve iş türlerine göre istihdam artışı için hangisi doğru?
++ In 1979–89 employment shares rose steadily with the occupational wage, whereas in 1989–99 and 1999–2007 the lowest-wage and highest-wage occupations gained shares while middle-wage occupations lost shares.
+- In 1979–89 the lowest-wage occupations gained about 15% in employment share, while the highest-wage occupations lost about 6%.
+- Job polarization was strongest in 1979–89 and disappeared after 1989.
+- During 2008–14, employment rose in routine manual and routine cognitive jobs but fell in nonroutine jobs.
+- During 2001–07, routine jobs had the fastest employment growth, while nonroutine manual jobs did not grow.
+HINT: Kutuplaşma U biçimidir. Hangi dönemde U var, hangisinde düzenli yükselen bir çizgi?
+EX: **Doğru cevap: 1979–89'da pay ücretle birlikte düzenli arttı; 1989–99 ve 1999–2007'de iki uç kazandı, orta kaybetti.**
+1979–89'da en düşük ücretli mesleklerin payı yaklaşık %6 düştü, en yüksek ücretlilerinki yaklaşık %15 arttı: becerili işçiye talep artışıyla uyumlu, kutuplaşma değil. Sonraki iki dönemde U biçimi görüldü: kutuplaşma. 2008–14'te rutin işlerde istihdam düştü, rutin olmayan işlerde arttı.
+**Diğer şıklar neden yanlış?**
+• %15 ve %6 ters: düşük ücretliler yaklaşık %6 kaybetti, yüksek ücretliler yaklaşık %15 kazandı.
+• En güçlü kutuplaşma 1979–89: o dönemde çizgi düzenli yükseliyordu; kutuplaşma 1989'dan sonra.
+• 2008–14'te rutin işler arttı: tam tersi; rutin işler azaldı, rutin olmayanlar arttı.
+• 2001–07'de rutin işler en hızlı: rutin işlerde neredeyse hiç büyüme olmadı; rutin olmayan el işleri büyüdü.
+
+## Q
+SRC: Sınav tarzı · Böl. 7 slayt 39–41, kitap s. 340–342
+EN: In the simplified offshoring model, the Home firm exports R&D and imports components. In its PPF diagram, components are on the horizontal axis, so the slope of the world price line is the relative price of components, PC/PR. Suppose the world price line becomes flatter. Home's terms of trade are _____, and the flatter price line means that Home's terms of trade _____.
+TR: Yurt içi Ar-Ge ihraç edip parça ithal ediyor. Hadler hangi oran, fiyat doğrusu yatıklaşınca hadler ne olur?
++ PR/PC; improve.
+- PC/PR; improve.
+- PR/PC; worsen.
+- PC/PR; worsen.
+- PR/PC; do not change, because Home stays on its PPF.
+HINT: Hadler = ihraç edilen şeyin fiyatı / ithal edilen şeyin fiyatı. Yatık doğru, PC/PR'nin küçüldüğünü gösterir.
+EX: **Doğru cevap: PR/PC; hadler iyileşir.**
+Yurt içi Ar-Ge ihraç eder, parça ithal eder: hadler = PR / PC. Fiyat doğrusunun eğimi parçaların göreli fiyatı PC/PR'dir. Doğru yatıklaşırsa PC/PR düşer, yani PR/PC yükselir: ithal edilen parça ucuzlar, hadler iyileşir ve firma daha yüksek bir eşürün eğrisine (isoquant) ulaşır.
+**Diğer şıklar neden yanlış?**
+• PC/PR; iyileşir: bu oran ithal fiyatının ihraç fiyatına oranı; hadlerin tersi.
+• PR/PC; kötüleşir: yatıklaşma PC/PR'nin düşmesi, yani PR/PC'nin yükselmesi demek.
+• PC/PR; kötüleşir: hadler ters oranla tanımlanmış, PC/PR'nin düşüşü kötüleşme sanılmış.
+• Değişmez: dünya fiyatı değişince hadler de değişir; firma üretim noktasını da PPF boyunca kaydırır.
+
+## Q
+SRC: Sınav tarzı · Böl. 7 slayt 40–44, kitap s. 343–345
+EN: In Samuelson's argument, as illustrated with the simplified offshoring model, the United States exports R&D and imports components. Which development would make the United States worse off than in its initial offshoring equilibrium, although still better off than with no offshoring at all?
+TR: Samuelson'a göre hangi gelişme ABD'yi ilk offshoring dengesine göre kötüleştirir ama ticaretsizlikten iyi bırakır?
++ Indian firms such as Wipro become more productive in R&D services, lowering the world relative price of R&D.
+- Foreign firms become more productive in components, lowering the world relative price of components.
+- The world relative price of R&D rises as demand for U.S. research grows.
+- Lower U.S. import prices for intermediate inputs raise the U.S. merchandise terms of trade.
+- The U.S. firm moves from no offshoring to offshoring at a world relative price of components below its no-trade relative price.
+HINT: ABD'nin ihraç ettiği faaliyetin fiyatına ne oluyor?
+EX: **Doğru cevap: Hindistan'daki Wipro gibi firmaların Ar-Ge'de verimlileşip Ar-Ge'nin dünya fiyatını düşürmesi.**
+ABD Ar-Ge ihraç ettiği için hadleri PR/PC'dir. Yabancı ülke ABD'nin ihraç ettiği hizmette verimlileşirse PR düşer, hadler kötüleşir ve çıktı Y1'den Y3'e iner. Yine de Y3 > Y0: offshoring hiç olmamasından iyidir. Samuelson'un noktası: bu durumda kazananların kazancı kaybedenlerin kaybını karşılamaya yetmez.
+**Diğer şıklar neden yanlış?**
+• Parçada verimlilik: ithal edilen parça ucuzlar, hadler iyileşir, kazanç büyür (Y2 > Y1).
+• Ar-Ge fiyatı yükselir: ihraç fiyatı artar, hadler iyileşir.
+• Ucuz ara girdi ithalatı: mal ticaretinde hadler iyileşir; bu kazançtır.
+• Ticaretsizlikten offshoring'e geçiş: dünya fiyatı yurt içinden farklıysa her zaman kazanç vardır.
+
+## Q
+SRC: Sınav tarzı · Böl. 7 kitap s. 347
+EN: Which statement about how the chapter measures U.S. terms of trade in services is correct?
+TR: Hizmetlerde ABD'nin dış ticaret hadleri nasıl ölçülüyor?
++ There is no overall measure of the services terms of trade because services such as finance, insurance and R&D are tailored to the buyer, so air travel, whose international prices are relatively easy to collect, is used instead.
+- The services terms of trade are measured by the U.S. trade surplus in business services, because the surplus rises when export prices rise.
+- The air travel terms of trade equal the price Americans pay on foreign airlines divided by the price foreigners pay on U.S. airlines.
+- Air travel is used because it accounts for most U.S. service exports.
+- Service prices are easier to measure than merchandise prices, so a terms-of-trade series is reported for every category of services.
+HINT: Finans ya da Ar-Ge hizmetinin herkese aynı olan bir "liste fiyatı" var mı?
+EX: **Doğru cevap: hizmetlerin çoğunda standart fiyat yok; uluslararası fiyatı kolay toplanan hava yolculuğu kullanılıyor.**
+Finans, sigorta ve Ar-Ge hizmetleri alıcıya göre biçimlenir; bu yüzden hizmetler için toplu bir hadler ölçüsü yok. Hava yolculuğunda hadler = yabancıların ABD hava yollarına ödediği fiyat (hizmet ihracatı) / Amerikalıların yabancı hava yollarına ödediği fiyat (hizmet ithalatı).
+**Diğer şıklar neden yanlış?**
+• Ticaret fazlası: fazla bir miktar ölçüsüdür, fiyat oranı değil.
+• Oran ters: payda ithalat fiyatı olmalı; pay, ABD hava yollarının yabancılara sattığı fiyattır.
+• En büyük kalem: seçimin nedeni büyüklük değil, fiyatın kolay toplanması; yolcu taşımacılığı hizmet ihracatının küçük bir kısmı.
+• Hizmet fiyatı kolay: tersine, hizmet fiyatlarını ölçmek çok zor.
+
+## Q
+SRC: Sınav tarzı · Böl. 7 kitap s. 352
+EN: In 2010 Caterpillar announced a plant in Texas to produce excavators formerly made in Japan, and General Electric announced that it would move the manufacturing of a water heater from China to Kentucky. Which term describes such decisions, and which reasons does the textbook give for this trend?
+TR: Caterpillar ve GE üretimi ABD'ye geri getiriyor. Buna ne denir ve kitaba göre nedenleri neler?
++ Onshoring; higher wages in China, higher transportation costs due to rising oil prices, U.S. unions more willing to compromise, and slow, costly communication with overseas suppliers.
+- Onshoring; falling transportation costs due to lower oil prices, and falling wages in China.
+- Offshoring; the relative wage of low-skilled labor is lower in the United States than in China.
+- Foreign outsourcing; these firms contract with U.S. plants that they do not own.
+- Job polarization; routine manual jobs are growing faster in the United States than abroad.
+HINT: Üretim tamamen ABD'ye dönüyor. Çin'deki ücretlere ve petrol fiyatlarına ne oldu?
+EX: **Doğru cevap: onshoring; Çin'de artan ücretler, petrol fiyatıyla artan taşıma maliyeti, uzlaşmaya daha açık sendikalar ve yavaş, pahalı iletişim.**
+Üretimi tamamen ABD'ye geri getirmeye onshoring denir; Apple'ın bazı Mac bilgisayarları ABD'de üretme kararı da bir örnek. Kitap dört neden sayar: Çin'de ücretlerin yükselmesi, petrol fiyatları arttığı için taşıma maliyetinin artması, ABD sendikalarının yönetimle uzlaşmaya daha istekli olması ve uzaktaki tedarikçilerle iletişimin yavaş ve pahalı olması.
+**Diğer şıklar neden yanlış?**
+• Düşen taşıma maliyeti ve ücret: nedenler ters; ikisi de arttı.
+• Offshoring: iş yurt dışına değil, yurt içine taşınıyor; modelde düşük becerinin göreli ücreti gelişmekte olan ülkede daha düşüktür.
+• Yabancı dış kaynak: tesisler ABD'de; ortada yabancı firma yok.
+• Kutuplaşma: rutin el işleri ABD'de büyümüyor, azalıyor; konu da üretimin yeri.
 `);

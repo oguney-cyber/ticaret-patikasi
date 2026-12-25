@@ -780,13 +780,13 @@
     const A = E({ w: 520, h: 290, xm: 10, ym: 10, xl: 'İthalat miktarı', yl: 'Tarife oranı', xt: [[5, 'kota eşiği']], yt: [[1.6, 'düşük'], [7, 'yüksek']], m: { l: 66 } });
     let s = A.s + L(A.X(5), A.Y(0), A.X(5), A.Y(9.4), 'gd');
     s += A.P([[0, 1.6], [5, 1.6]], 'l1') + A.D(5, 1.6) + A.P([[5, 7], [9.2, 7]], 'l2') + AR(A.X(9.1), A.Y(7), A.X(9.8), A.Y(7), 'ar', 9);
-    s += LAB(A, 0.3, 2.6, 'Kota içi: düşük tarife', 'tb') + LAB(A, 0.3, 4.1, 'AB çeliği: %0 (vergisiz)', 'lg');
-    s += LAB(A, 5.3, 8, 'Kota dışı: yüksek tarife', 'tp') + LAB(A, 5.3, 5.6, 'AB çeliği: %25', 'lg') + LAB(A, 5.3, 4.3, 'ithalat sürer, ama', 'lg') + LAB(A, 5.3, 3.1, 'daha yüksek oranla', 'lg');
+    s += LAB(A, 0.3, 2.6, 'Kota içi: düşük tarife', 'tp') + LAB(A, 0.3, 4.1, 'AB çeliği: %0 (vergisiz)', 'lg');
+    s += LAB(A, 5.3, 8, 'Kota dışı: yüksek tarife', 'tb') + LAB(A, 5.3, 5.6, 'AB çeliği: %25', 'lg') + LAB(A, 5.3, 4.3, 'ithalat sürer, ama', 'lg') + LAB(A, 5.3, 3.1, 'daha yüksek oranla', 'lg');
     return { t: 'Tarife kotası: eşikte oran değişir', n: 'Notun 7. sayfası. Eşiğe (kotaya) kadar ithalat düşük tarifeyle girer; eşiğin üstünde de ithalat sürebilir, ama yüksek tarifeyle. Katı kotadan farkı bu: eşiğin üstü yasak değil. AB çelik korunma önleminde kota içi vergisiz, kota dışı %25 idi.', svg: SVG(A.W, A.H, s) };
   })();
   F.remsolar = (() => {
     const W = 520, H = 190; let s = '';
-    [['2012', 'AD + CVD (Çin)', 'test: maddi zarar', 'bx'], ['2017', 'korunma soruşturması', 'test: ciddi zarar', 'bxw'], ['2018', 'korunma önlemi', 'hücre: tarife kotası', 'bxp']].forEach((b, k) => {
+    [['2012', 'AD + CVD (Çin)', 'test: maddi zarar', 'bx'], ['2017', 'Bölüm 201', 'test: ciddi zarar', 'bxw'], ['2018', 'korunma önlemi', 'hücre: tarife kotası', 'bxp']].forEach((b, k) => {
       s += BOX(10 + k * 172, 14, 156, 96, [b[0], b[1], b[2]], b[3]);
       if (k < 2) s += AR(166 + k * 172, 62, 182 + k * 172, 62, 'ar', 7);
     });

@@ -620,4 +620,364 @@ EX: **Doğru cevap: b + c + d; rant, rant kollamada boşa harcanır.**
 • b + d: rant verimsiz faaliyete harcanmasaydı.
 • c only: ölü ağırlık kaybı da var.
 • a + b + c + d: a üreticiye gider; kayıp değil.
+
+--- LESSON u10x | 2V | Sınav tarzı sorular: Bölüm 8
+## CARD Hoca bu kaynaktan nasıl sorar?
+• Alan harflerini işaretleriyle ezberle. Küçük ülkede tarife: tüketici −(a + b + c + d), üretici +a, devlet +c, net −(b + d). Büyük ülkede devlet +(c + e), yurt içi net e − (b + d), yabancı −(e + f), dünya −(b + d + f).
+• Kota sorusunda asıl soru şu: c (kota rantı) kime gidiyor? Lisans yurt içi firmalara verilirse ya da açık artırmayla satılırsa net −(b + d), tarifeyle aynı. VER ya da rant kollama varsa net −(b + c + d). "Gönüllü" kelimesi kaybı azaltmaz.
+• Sayısal sorular küçük bir tablo verir: önce fiyat farkını ve miktarları bul; üçgen = ½ × taban × yükseklik, dikdörtgen = fiyat farkı × miktar. En sık tuzaklar: ½'yi unutmak ve aktarımları (a ve c) kayıp saymak.
+• Oran formülü: DWL / ithalat değeri = ½ × (t / P) × %ΔM. Çelik örneği: ½ × 0.3 × 0.3 = %4.5; ortalama ithalat 4.1 milyar dolar, kayıp yaklaşık 185 milyon dolar.
+• Büyük ülkede yurt içi fiyat tarifeden AZ artar, yabancı ihracatçının aldığı fiyat düşer; e = (PW − P*) × M2. Optimal tarife = 1 / E*_X: esneklik düşükse yüksek, küçük ülkede (yatay ihracat arzı) sıfır.
+• Uygulamaları bil: çelik 2002 (Bölüm 201 + GATT Madde XIX, WTO aleyhte karar, 2.2 milyar dolarlık misilleme listesi, 19 ayda kalktı); lastik 2009 (Bölüm 421, yalnız Çin, ayrımcı tarife, kayıp b + d + e); MFA (1974–2005, Madde XI'e istisna, ABD kaybı b + c + d, hane başına yaklaşık 100 dolar).
+
+## Q
+SRC: Sınav tarzı · Böl. 8 kitap s. 364, 366, 407
+EN: A WTO member wants to limit its total imports of shirts to 1 million units per year instead of taxing them, and the limit applies equally to all suppliers. Which GATT article does this measure most directly conflict with, and which arrangement was a major exception to that article for textiles and apparel?
+TR: Gömlek ithalatını (bütün tedarikçilere eşit) yılda 1 milyon adetle sınırlamak hangi GATT maddesiyle çatışır, tekstilde bu maddenin büyük istisnası neydi?
++ Article XI (general elimination of quantitative restrictions); the Multifibre Arrangement.
+- Article I (most-favored-nation treatment); the Multifibre Arrangement.
+- Article XIX (safeguards); the U.S. tariff on tires from China.
+- Article XI (general elimination of quantitative restrictions); the U.S. tariff on tires from China.
+- Article VI (anti-dumping duties); the Multifibre Arrangement.
+HINT: Önlem bir miktar sınırı mı, bir vergi mi? Madde numarasını konusuyla eşle.
+EX: **Doğru cevap: Madde XI (miktar kısıtlamalarının genel kaldırılması); Çok Elyaflılar Anlaşması (MFA).**
+Madde XI'e göre ülkeler vergi dışında kota ya da lisansla ithalatı kısıtlamamalı. 1974'te GATT çatısı altında kurulan MFA, sanayi ülkelerinin gelişmekte olan ülkelerden tekstil ve hazır giyim ithalatına kota koymasına izin verdi; bu, kota yasağına büyük bir istisnaydı.
+**Diğer şıklar neden yanlış?**
+• Madde I + MFA: sınır bütün tedarikçilere eşit, ayrımcılık yok; sorun miktar kısıtlaması.
+• Madde XIX + lastik: XIX bir yasak değil, geçici korunmaya izin veren istisna; lastik önlemi de kota değil tarifeydi.
+• Madde XI + lastik: madde doğru ama lastik önlemi bir tarife, kota istisnası değil.
+• Madde VI + MFA: VI damping karşıtı vergilerle ilgili; burada damping yok.
+
+## Q
+SRC: Sınav tarzı · Böl. 8 kitap s. 368–369
+EN: In the textbook's analysis of a perfectly competitive industry, the producer surplus earned at the price P1 is best interpreted as:
+TR: Tam rekabetçi bir sektörde P1 fiyatındaki üretici artığı en iyi nasıl yorumlanır?
++ The return to the fixed factors of production in the industry, equal to sales revenue minus total variable costs.
+- The monopoly profit that firms earn by setting the price above marginal cost.
+- Total sales revenue, P1 times the quantity supplied.
+- The area below the supply curve up to the quantity supplied.
+- The area below the demand curve and above the price P1.
+HINT: Satış gelirinden ücretler ve ara mal maliyetleri düşülünce kalan kime gider?
+EX: **Doğru cevap: sektördeki sabit üretim faktörlerinin getirisi (satış geliri − toplam değişken maliyet).**
+Üretici artığı fiyatın altında, arz eğrisinin üstünde kalan alandır. Arz eğrisinin yüksekliği marjinal maliyet olduğu için bu alan, gelirden emek ve ara mal maliyetleri düşülünce kalanı, yani sermaye ve toprak gibi sabit faktörlerin getirisini gösterir. Tam rekabet varsayıldığı için bu tekel kârı değildir.
+**Diğer şıklar neden yanlış?**
+• Tekel kârı: tam rekabette tekel kârı sıfır; kitap bu ikisini açıkça ayırır.
+• Toplam satış geliri: değişken maliyetler düşülmemiş.
+• Arz eğrisinin altı: bu toplam değişken maliyet, artık değil.
+• Talep eğrisinin altı: bu tüketici artığı.
+
+## Q
+SRC: Sınav tarzı · Böl. 8 kitap s. 370–371
+EN: Home is a small country. Its linear demand and supply schedules for a good are shown below, and the world price is 40 dollars.
+| Price (dollars) | Home quantity demanded | Home quantity supplied |
+| 60 | 40 | 40 |
+| 40 | 55 | 25 |
+What is Home's net gain from free trade in this market compared with no trade?
+TR: Ticaretsiz fiyat 60, dünya fiyatı 40; serbest ticarette talep 55, arz 25. Ticaretten net kazanç kaç dolar?
++ 300 dollars
+- 600 dollars
+- 950 dollars
+- 650 dollars
+- 1,600 dollars
+HINT: Ticaretsiz fiyatı tablodan bul (talep = arz). Ticaretten kazanç bir üçgendir.
+EX: **Doğru cevap: 300 dolar.**
+Ticaretsiz denge 60 dolarda (talep = arz = 40). Dünya fiyatı 40'ta ithalat M1 = 55 − 25 = 30. Kazanç d üçgeni: ½ × (60 − 40) × 30 = ½ × 20 × 30 = 300.
+Sağlama: tüketici artığı 20 × (40 + 55) / 2 = 950 artar, üretici artığı 20 × (40 + 25) / 2 = 650 azalır; 950 − 650 = 300.
+**Diğer şıklar neden yanlış?**
+• 600: ½ unutulmuş; üçgen yerine dikdörtgen alınmış.
+• 950: yalnız tüketici kazancı (b + d); üretici kaybı düşülmemiş.
+• 650: üretici kaybı (b); bu bir aktarım, net kazanç değil.
+• 1,600: üretici kaybı çıkarılacağına eklenmiş.
+
+## Q
+SRC: Sınav tarzı · Böl. 8 kitap s. 374–378
+EN: Home is a small country facing a world price of 40 dollars. Its linear demand and supply schedules are shown below. Home imposes a specific tariff of 10 dollars per unit.
+| Price (dollars) | Home quantity demanded | Home quantity supplied |
+| 40 | 80 | 40 |
+| 50 | 70 | 50 |
+Compared with free trade, Home producer surplus rises by _____, and Home national welfare falls by _____.
+TR: Küçük ülke, dünya fiyatı 40, birim başına 10 dolar tarife. Üretici artığı ne kadar artar, ulusal refah ne kadar düşer?
++ 450 dollars; 100 dollars.
+- 400 dollars; 100 dollars.
+- 500 dollars; 100 dollars.
+- 450 dollars; 300 dollars.
+- 450 dollars; 50 dollars.
+HINT: Küçük ülkede fiyat tarifenin tamamı kadar artar. Üretici kazancı bir yamuk, net kayıp iki üçgen.
+EX: **Doğru cevap: üretici artığı 450 dolar artar; ulusal refah 100 dolar düşer.**
+Fiyat 40'tan 50'ye çıkar. Üretici kazancı a = 10 × (40 + 50) / 2 = 450. Tarife geliri c = 10 × (70 − 50) = 200. Üretim kaybı b = ½ × 10 × (50 − 40) = 50; tüketim kaybı d = ½ × 10 × (80 − 70) = 50.
+Tüketici kaybı 10 × (80 + 70) / 2 = 750. Net: −750 + 450 + 200 = −100 = −(b + d).
+**Diğer şıklar neden yanlış?**
+• 400; 100: üretici kazancı yalnız 10 × 40 alınmış, yamuğun üçgen kısmı unutulmuş.
+• 500; 100: 10 × 50 alınmış; üretim kaybı b üretici kazancına katılmış.
+• 450; 300: tarife geliri (200) de kayıp sayılmış; oysa gelir devlete aktarımdır.
+• 450; 50: ölü ağırlık kaybının yalnız bir üçgeni alınmış.
+
+## Q
+SRC: Sınav tarzı · Böl. 8 kitap s. 376–378
+EN: A small importing country eliminates a specific tariff of t dollars per unit, so its domestic price falls to the unchanged world price. Using the standard area labels for the tariff (a = producer-surplus gain, b and d = deadweight-loss triangles, c = tariff revenue), domestic production _____, and national welfare _____.
+TR: Küçük ülke tarifeyi kaldırıyor. Yurt içi üretim ve ulusal refah ne olur?
++ Falls; rises by (b + d).
+- Falls; falls, because producer surplus and tariff revenue are lost.
+- Rises; rises by (b + d).
+- Falls; is unchanged, because the consumer gain exactly offsets the producer and revenue losses.
+- Is unchanged; rises by the tariff revenue c.
+HINT: Tüketicinin kazancı a + b + c + d; kaybedenler a ve c.
+EX: **Doğru cevap: üretim düşer; refah (b + d) kadar artar.**
+Fiyat t kadar düşünce yurt içi firmalar arz eğrisi boyunca daha az üretir (S2'den S1'e), ithalat artar. Tüketiciler (a + b + c + d) kazanır; üreticiler a, devlet c kaybeder. Net etki +(b + d): ölü ağırlık kaybı ortadan kalkar.
+**Diğer şıklar neden yanlış?**
+• Düşer; düşer: üretici ve gelir kaybı (a + c), tüketici kazancından küçüktür.
+• Artar; artar: fiyat düşünce yurt içi arz azalır, artmaz.
+• Düşer; değişmez: tüketici kazancı (a + b + c + d) kayıplardan (a + c) büyüktür.
+• Değişmez; c kadar artar: üretim fiyata tepki verir; c bir aktarımdır, net kazanç (b + d).
+
+## Q
+SRC: Sınav tarzı · Böl. 8 kitap s. 383–384
+EN: Using the textbook's method for the 2002 U.S. steel tariff, suppose a small importing country imposes a 20% tariff and the quantity of imports falls by 40%. The value of imports (excluding the tariff) is 3.6 billion dollars in the year before the tariff and 2.4 billion dollars in the year after it, and the deadweight-loss ratio is applied to the average of these two values. What is the deadweight loss in dollars?
+TR: Tarife %20, ithalat miktarı %40 düşüyor; ithalat değeri önce 3.6, sonra 2.4 milyar dolar (ortalama kullanılacak). Ölü ağırlık kaybı kaç dolar?
++ 120 million dollars
+- 240 million dollars
+- 144 million dollars
+- 96 million dollars
+- 600 million dollars
+HINT: Önce oranı bul: ½ × (t / P) × %ΔM. Sonra ortalama ithalat değeriyle çarp.
+EX: **Doğru cevap: 120 milyon dolar.**
+Oran: DWL / ithalat değeri = ½ × 0.20 × 0.40 = 0.04, yani %4. Ortalama ithalat değeri (3.6 + 2.4) / 2 = 3.0 milyar dolar. DWL = 0.04 × 3.0 milyar = 0.12 milyar = 120 milyon dolar.
+Kitaptaki çelik örneği aynı yolu izler: ½ × 0.3 × 0.3 = 0.045; 0.045 × 4.1 milyar ≈ 185 milyon dolar.
+**Diğer şıklar neden yanlış?**
+• 240 milyon: ½ unutulmuş.
+• 144 milyon: ortalama yerine tarife öncesi değer (3.6) kullanılmış.
+• 96 milyon: yalnız tarife sonrası değer (2.4) kullanılmış.
+• 600 milyon: ½ ve %ΔM atlanmış; tarife oranı doğrudan ithalat değeriyle çarpılmış (0.20 × 3.0).
+
+## Q
+SRC: Sınav tarzı · Böl. 8 kitap s. 365, 384–385
+EN: Which statement correctly describes how the U.S. steel safeguard tariffs imposed in March 2002 came to an end?
+TR: Mart 2002'de konan ABD çelik korunma tarifeleri nasıl sona erdi?
++ The WTO ruled that the United States had not sufficiently shown injury from a sudden increase in imports; facing EU retaliation against about 2.2 billion dollars of U.S. exports, the tariffs were suspended after about 19 months.
+- The WTO upheld the tariffs, but the United States removed them early because the domestic steel industry had fully recovered.
+- The tariffs remained for the full three years that were planned and then expired as scheduled.
+- The European Union imposed retaliatory tariffs on about 2.2 billion dollars of U.S. exports, which started a prolonged tariff war.
+- The tariffs were challenged under Section 421, which allows only China to bring a WTO dispute.
+HINT: WTO kararı, misilleme listesi (Florida portakalı), Aralık 2003.
+EX: **Doğru cevap: WTO, ABD'nin ani ithalat artışından zarar gördüğünü yeterince kanıtlamadığına karar verdi; AB'nin 2.2 milyar dolarlık misilleme listesi karşısında tarifeler yaklaşık 19 ay sonra kaldırıldı.**
+AB (Brezilya, Çin, Japonya, Güney Kore ve başkalarıyla birlikte) davayı WTO uyuşmazlık çözüm usulüne götürdü. Kasım 2003 kararı AB'ye misilleme hakkı verdi; AB, Florida portakalı gibi siyasi açıdan hassas ürünleri seçti. Bush 5 Aralık 2003'te tarifeleri askıya aldı; böylece tarife savaşı önlendi.
+**Diğer şıklar neden yanlış?**
+• WTO onayladı: karar ABD aleyhineydi.
+• Üç yıl tam sürdü: planlanan üç yıl yerine 19 ayda kalktı.
+• Uzun tarife savaşı başladı: misilleme yalnız tehditti; tarifeler kalkınca savaş önlendi.
+• Bölüm 421: çelik tarifesi Bölüm 201 ve GATT Madde XIX'a dayanıyordu; 421 Çin'e özel ABD yasası.
+
+## Q
+SRC: Sınav tarzı · Böl. 8 kitap s. 379–380, 385–386
+EN: President Obama's 2009 tariff on tires was applied under Section 421 of U.S. trade law, whereas President Bush's 2002 steel tariff was applied under Section 201. Compared with Section 201, Section 421 applies _____, and it sets a _____ standard for how important rising imports must be as a cause of injury to the domestic industry.
+TR: Bölüm 421, Bölüm 201'e göre hangi ithalata uygulanır ve ithalatın zarar nedeni olarak ne kadar önemli olması gerektiği konusunda nasıl bir ölçüt koyar?
++ Only to imports from China; weaker.
+- To imports from all WTO members; weaker.
+- Only to imports from China; stricter.
+- To imports from all WTO members; stricter.
+- Only to products that threaten national security; identical.
+HINT: "Substantial cause" ile "significant cause" arasındaki farkı düşün.
+EX: **Doğru cevap: yalnız Çin'den ithalata; daha gevşek bir ölçüt.**
+Bölüm 201 ithalatın "substantial cause" olmasını ister: önemli ve başka hiçbir nedenden daha az önemli olmayan, yani en önemli neden. Bölüm 421, Çin 2001'de WTO'ya girerken eklendi ve yalnız Çin'e uygulanır; "significant cause" yeterlidir, öteki nedenlere eşit ya da onlardan büyük olması gerekmez. Bu yüzden lastik tarifesi ayrımcı bir tarifeydi.
+**Diğer şıklar neden yanlış?**
+• Bütün üyeler; gevşek: 421 bütün ülkelere değil, yalnız Çin'e uygulanır.
+• Yalnız Çin; sıkı: ölçüt daha gevşektir, daha sıkı değil.
+• Bütün üyeler; sıkı: kapsam ve ölçüt ikisi de ters.
+• Ulusal güvenlik: bu Bölüm 232'nin konusu; 421 ile ilgisi yok.
+
+## Q
+SRC: Sınav tarzı · Böl. 8 kitap s. 386–389
+EN: In 2009 the United States applied a tariff only to tires imported from China. Other exporters, who did not face the tariff, sold more tires in the U.S. market at higher prices. Compared with an equal tariff applied to imports from all countries, the U.S. deadweight loss was _____, because _____.
+TR: Tarife yalnız Çin lastiklerine kondu; öteki ihracatçılar daha çok ve daha pahalı sattı. Bütün ülkelere eşit tarifeye göre ölü ağırlık kaybı nasıl, neden?
++ Larger; the higher price paid to non-Chinese exporters on their sales (area e) was not collected as tariff revenue.
+- Smaller; the tariff applied to only one supplier.
+- The same; the U.S. price rose by the same amount t in both cases.
+- Larger; China's retaliatory tariffs on U.S. goods are measured by area e.
+- Smaller; imports from other exporters replaced Chinese imports at no cost to the United States.
+HINT: Fiyat artışını vergi ödemeyen ihracatçılar mı cebe koyuyor, devlet mi topluyor?
+EX: **Doğru cevap: daha büyük; öteki ihracatçılara ödenen yüksek fiyat (e alanı) tarife geliri olarak toplanmadı.**
+Fiyat PW'den PW + t'ye çıkınca vergi ödemeyen ihracatçılar (öteki Asya ülkeleri, Meksika) farkı kendileri alır; tarife geliri yalnız Çin'in satışından gelir. Bu yüzden ABD'nin kaybı b + d yerine b + d + e olur. Kitaba göre e yılda yaklaşık 817 milyon dolardı; çelik tarifesinin 185 milyon dolarlık kaybından çok büyük (araba lastiğinde öteki ülkelerin ortalama fiyatı 54'ten 64 dolara çıktı).
+**Diğer şıklar neden yanlış?**
+• Daha küçük, tek tedarikçi: sezgiye uygun ama yanlış; ayrımcılık kaybı büyütür.
+• Aynı: fiyat artışı aynı olsa da öteki ihracatçıların satışından gelir toplanmaz.
+• Çin'in misillemesi: misilleme oldu ama e alanı, ABD'nin öteki ihracatçılara ödediği fazla fiyattır.
+• Bedava ikame: öteki ihracatçılar daha yüksek fiyatla sattı; bu ABD için bir maliyet.
+
+## Q
+SRC: Sınav tarzı · Böl. 8 kitap s. 392–394
+EN: Home is a large importing country. Under free trade the world price is 100 dollars. Home imposes a specific tariff of 20 dollars per unit, after which Foreign exporters receive 90 dollars per unit and Home imports 30 units. Which statement is correct?
+TR: Büyük ülke; serbest ticaret fiyatı 100, tarife 20, yabancı ihracatçı artık 90 alıyor, ithalat 30. Hangisi doğru?
++ The Home price rises to 110 dollars, and the terms-of-trade gain (area e) is 300 dollars.
+- The Home price rises to 120 dollars, and the terms-of-trade gain (area e) is 300 dollars.
+- The Home price rises to 110 dollars, and the terms-of-trade gain (area e) is 600 dollars.
+- The Home price falls to 90 dollars, and the terms-of-trade gain (area e) is 300 dollars.
+- The Home price rises to 110 dollars, and there is no terms-of-trade gain because Home consumers pay more.
+HINT: Yurt içi fiyat = yabancı ihracatçının aldığı fiyat + t. Dış ticaret hadleri yabancıya giden tarifesiz fiyatla ölçülür.
+EX: **Doğru cevap: yurt içi fiyat 110 dolara çıkar; dış ticaret hadleri kazancı 300 dolar.**
+Yurt içi fiyat P* + t = 90 + 20 = 110: tarifenin 10 dolarını yabancı ihracatçı üstlenir, fiyat tarifenin tamamı kadar artmaz. e = (100 − 90) × 30 = 300. Toplam tarife geliri 20 × 30 = 600 = c + e; bunun 300'ü yurt içi tüketicilerden (c), 300'ü yabancı ihracatçılardan (e) gelir.
+**Diğer şıklar neden yanlış?**
+• 120 dolar: tarifenin tamamı fiyata yansıtılmış; bu küçük ülke durumu.
+• e = 600: toplam tarife geliri (c + e) hadler kazancı sanılmış.
+• 90 dolara düşer: yabancı ihracatçının aldığı fiyat yurt içi fiyatla karıştırılmış.
+• Hadler kazancı yok: hadler yabancıya ödenen tarifesiz fiyatla ölçülür; o fiyat 100'den 90'a düştü.
+
+## Q
+SRC: Sınav tarzı · Böl. 8 kitap s. 394–395
+EN: A large importing country imposes a tariff. Using the standard labels, the areas are b = 20, d = 30, e = 80 and f = 40 (in millions of dollars), where e is Home's terms-of-trade gain and f is Foreign's deadweight loss. What are the changes in Home welfare, Foreign welfare and world welfare?
+TR: b = 20, d = 30, e = 80, f = 40. Yurt içi, yabancı ve dünya refahı ne kadar değişir?
++ Home +30; Foreign −120; world −90.
+- Home −50; Foreign −120; world −170.
+- Home +30; Foreign −40; world −10.
+- Home +30; Foreign −80; world −50.
+- Home +80; Foreign −120; world −40.
+HINT: Yurt içi e − (b + d), yabancı −(e + f). e ikisi arasında bir aktarım.
+EX: **Doğru cevap: yurt içi +30; yabancı −120; dünya −90.**
+Yurt içi: e − (b + d) = 80 − 50 = +30. Yabancı: −(e + f) = −(80 + 40) = −120. Dünya: 30 − 120 = −90 = −(b + d + f); e yurt içinin kazancı, yabancının kaybı olduğu için dünyada birbirini götürür. Büyük ülke kazansa bile dünya kaybeder: "komşunu yoksullaştır" (beggar thy neighbor) tarifesi.
+**Diğer şıklar neden yanlış?**
+• −50; −120; −170: yurt içinde hadler kazancı e unutulmuş (küçük ülke mantığı).
+• +30; −40; −10: yabancı yalnız f kaybediyor sanılmış; e de yabancıdan gelir.
+• +30; −80; −50: yabancının kendi ölü ağırlık kaybı f unutulmuş.
+• +80; −120; −40: yurt içinde ölü ağırlık kaybı (b + d) düşülmemiş.
+
+## Q
+SRC: Sınav tarzı · Böl. 8 kitap s. 395–396
+EN: Why does a sufficiently small tariff necessarily raise the welfare of a large importing country?
+TR: Yeterince küçük bir tarife büyük ithalatçı ülkenin refahını neden mutlaka artırır?
++ As the tariff approaches zero, both the base and the height of the deadweight-loss triangle (b + d) shrink, whereas only the height of the terms-of-trade rectangle e shrinks, so e exceeds (b + d).
+- A small tariff creates no deadweight loss, so any terms-of-trade gain is a net gain.
+- For a small tariff, Foreign exporters absorb none of the tariff, so the gain comes entirely from the tariff revenue c.
+- Home consumer surplus rises because Foreign exporters lower their price.
+- The Home price rises by the full amount of the tariff, so producer surplus rises by more than consumer surplus falls.
+HINT: Üçgenin iki kenarı da küçülür; dikdörtgenin yalnız biri.
+EX: **Doğru cevap: tarife sıfıra yaklaşırken (b + d) üçgeninin hem tabanı hem yüksekliği küçülür, e dikdörtgeninin yalnız yüksekliği küçülür; bu yüzden e > (b + d).**
+e'nin tabanı ithalat miktarıdır ve küçük bir tarifede neredeyse değişmez; yüksekliği yabancı fiyattaki düşüştür. Üçgen iki küçük sayının çarpımının yarısı olduğu için çok daha hızlı küçülür. Bu yüzden refah serbest ticaret noktasından (B) başlayarak önce artar ve optimal tarifede (C) en yüksek olur.
+**Diğer şıklar neden yanlış?**
+• Ölü ağırlık kaybı yok: kayıp pozitif ama küçük; aşırı güçlü bir iddia.
+• Yabancı hiç üstlenmez: o zaman e = 0 olur (küçük ülke durumu) ve tarife refahı düşürür.
+• Tüketici artığı artar: yurt içi fiyat P* + t, PW'den yüksektir; tüketici artığı düşer.
+• Fiyat tam t artar: büyük ülkede fiyat tarifeden az artar; ayrıca üretici kazancı (a) tüketici kaybından (a + b + c + d) hep küçüktür.
+
+## Q
+SRC: Sınav tarzı · Böl. 8 kitap s. 396–397
+EN: A large importing country sets its tariff using the textbook's optimal-tariff formula. If the elasticity of Foreign export supply falls from 4 to 2, the optimal tariff _____, and Foreign exporters absorb _____ of the tariff.
+TR: Yabancı ihracat arzının esnekliği 4'ten 2'ye düşerse optimal tarife ne olur, yabancı ihracatçılar tarifenin ne kadarını üstlenir?
++ Rises from 25% to 50%; a larger share.
+- Falls from 400% to 200%; a smaller share.
+- Falls from 50% to 25%; a smaller share.
+- Rises from 25% to 50%; a smaller share.
+- Is unchanged because the formula depends only on Home's import demand; the same share.
+HINT: Optimal tarife = 1 / E*_X. Düşük esneklik = dik ihracat arzı.
+EX: **Doğru cevap: %25'ten %50'ye çıkar; yabancı ihracatçılar tarifenin daha büyük payını üstlenir.**
+1 / 4 = 0.25 = %25; 1 / 2 = 0.50 = %50. Esneklik düştükçe yabancı ihracat arzı dikleşir ve yabancı ihracatçılar tarifeye fiyatlarını daha çok düşürerek tepki verir. Yurt içi ülkenin hadler kazancı büyür, bu yüzden optimal tarife yükselir (kitaptaki örnek: 3'ten 2'ye inince %33'ten %50'ye).
+**Diğer şıklar neden yanlış?**
+• %400'den %200'e: esnekliğin tersi alınmamış, esneklik doğrudan yüzde sanılmış.
+• %50'den %25'e: ters yön; esneklik düşünce optimal tarife artar.
+• Artar; daha küçük pay: optimal tarife tam da yabancının payı büyüdüğü için artar.
+• Değişmez: formül yurt içi ithalat talebine değil, yabancı ihracat arzının esnekliğine bağlıdır.
+
+## Q
+SRC: Sınav tarzı · Böl. 8 kitap s. 398–399
+EN: The table reports the textbook's estimates for three U.S. steel products during the 2002–03 tariffs (optimal tariff = 1 / elasticity of Foreign export supply).
+| Product | Elasticity of export supply | Optimal tariff (%) | Actual tariff (%) |
+| Alloy steel flat-rolled products | 0.27 | 370 | 30 |
+| Iron and steel bars, rods, angles, shapes | 0.80 | 125 | 15–30 |
+| Iron and steel tubes, pipes, and fittings | 90 | 1 | 13–15 |
+Treating the United States as a large importer, which conclusion follows?
+TR: Tabloya göre (ABD büyük ithalatçı) hangi sonuç çıkar?
++ For tubes, pipes and fittings, the deadweight loss exceeded the terms-of-trade gain, so U.S. welfare from that product fell because of the tariff.
+- For alloy steel flat-rolled products, the actual tariff was far below the optimal tariff, so U.S. welfare from that product fell below its free-trade level.
+- The table shows that the United States gained overall from its steel tariffs.
+- Tubes, pipes and fittings have a low optimal tariff because their export supply curve is very steep.
+- Because the tariffs on bars and rods were below their optimal level, Foreign exporters of those products gained.
+HINT: Tarife optimalin altındaysa refah serbest ticaretin üstündedir; optimalin çok üstündeyse kayıp baskın olabilir.
+EX: **Doğru cevap: boru ve bağlantı parçalarında ölü ağırlık kaybı hadler kazancını aştı; ABD'nin bu üründeki refahı düştü.**
+Esneklik 90 gibi çok yüksekse ABD dünya fiyatını neredeyse etkileyemez (küçük ülke gibi), optimal tarife yalnız %1'dir; %13–15'lik tarifede kayıp baskın. Alaşımlı yassı çelik ile çubuklarda fiili tarife optimalin altında: refah eğrisinin B ile C arası, refah serbest ticaretin üstünde.
+**Diğer şıklar neden yanlış?**
+• Alaşımlı yassı çelikte kayıp: optimalin altındaki tarife (B–C arası) refahı serbest ticaretin üstüne çıkarır.
+• ABD toplamda kazandı: kitap, bütün ürünler toplanmadan bunu bilemeyeceğimizi söyler.
+• Arz eğrisi çok dik: esneklik 90, arzın çok yatay (esnek) olduğunu gösterir; dik arz yüksek optimal tarife verir.
+• Yabancı ihracatçılar kazandı: büyük ülke tarifesinde yabancı her zaman −(e + f) kaybeder.
+
+## Q
+SRC: Sınav tarzı · Böl. 8 kitap s. 401–405
+EN: Home is a small country facing a world price of 20 dollars. Its linear demand and supply schedules are shown below. Home imposes an import quota of 40 units, which raises the Home price to 30 dollars. The quota is administered by the exporting country's government as a "voluntary" export restraint.
+| Price (dollars) | Home quantity demanded | Home quantity supplied |
+| 20 | 100 | 20 |
+| 30 | 80 | 40 |
+What is the change in Home's national welfare compared with free trade?
+TR: Küçük ülke, dünya fiyatı 20; 40 birimlik kota fiyatı 30'a çıkarıyor ve kotayı ihracatçı ülke uyguluyor (VER). Ulusal refah ne kadar değişir?
++ −600 dollars
+- −200 dollars
+- −400 dollars
+- −900 dollars
+- −100 dollars
+HINT: VER'de kota rantını (c) kim alır?
+EX: **Doğru cevap: −600 dolar.**
+Kota ithalatı 80'den (100 − 20) 40'a (80 − 40) indirir. b = ½ × 10 × (40 − 20) = 100; d = ½ × 10 × (100 − 80) = 100; kota rantı c = (30 − 20) × 40 = 400. VER'de rantı yabancı ihracatçılar alır, bu yüzden kayıp b + c + d = 100 + 400 + 100 = 600.
+Sağlama: tüketici kaybı 10 × (100 + 80) / 2 = 900, üretici kazancı 10 × (20 + 40) / 2 = 300; 900 − 300 = 600.
+**Diğer şıklar neden yanlış?**
+• −200: rant yurt içinde kalsaydı (lisanslar yurt içi firmalara ya da açık artırmayla) kayıp b + d olurdu.
+• −400: yalnız kota rantı c; ölü ağırlık üçgenleri unutulmuş.
+• −900: tüketici kaybının tamamı; üretici kazancı düşülmemiş.
+• −100: ölü ağırlık kaybının yalnız bir üçgeni.
+
+## Q
+SRC: Sınav tarzı · Böl. 8 kitap s. 402–405
+EN: A small country can restrict imports of a good to the same quantity M with any of five policies:
+(1) a tariff;
+(2) an equivalent quota whose licenses are given free to Home firms, with no rent seeking;
+(3) an equivalent quota whose licenses are sold by the Home government in a competitive auction;
+(4) an equivalent quota administered by the exporting country as a "voluntary" export restraint;
+(5) an equivalent quota whose licenses go to Home firms that waste resources equal to the full quota rents in rent seeking.
+Which statement about Home national welfare is correct?
+TR: Aynı ithalat miktarını sağlayan beş politika var. Yurt içi refah açısından hangisi doğru?
++ Policies 1, 2 and 3 give the same Home welfare, which is higher than under policies 4 and 5, which give equal welfare to each other.
+- Policy 3 gives higher Home welfare than policy 1 because the auction revenue is earned in addition to the tariff-equivalent revenue.
+- Policy 2 gives lower Home welfare than policy 3 because the rents go to firms rather than to the government.
+- Policy 4 gives the same Home welfare as policy 1 because the Home price and the quantity of imports are the same.
+- Policy 5 gives higher Home welfare than policy 4 because the resources wasted in rent seeking stay inside the country.
+HINT: c alanı yurt içinde mi kalıyor, yurt dışına mı gidiyor, yoksa boşa mı harcanıyor?
+EX: **Doğru cevap: 1, 2 ve 3 eşit ve daha iyi; 4 ve 5 kendi aralarında eşit ve daha kötü.**
+Hepsinde yurt içi fiyat aynı yükselir: tüketici −(a + b + c + d), üretici +a. Fark c alanında: tarifede devlet geliri, lisans yurt içi firmalara verilirse firma rantı, açık artırmada devlet geliri; üçünde de net −(b + d). VER'de c yabancı ihracatçılara gider, rant kollamada c boşa harcanır; ikisinde de net −(b + c + d).
+**Diğer şıklar neden yanlış?**
+• Açık artırma tarifeden iyi: açık artırma geliri c'nin kendisidir; tarife gelirinin üstüne eklenmez.
+• Firmaya vermek kötü: refah ölçüsünde firmanın bir doları devletin bir doları ile aynıdır.
+• VER tarifeyle aynı: fiyat ve miktar aynı olsa da c yabancıya gider.
+• Rant kollama VER'den iyi: boşa harcanan kaynak hiçbir şey üretmez; kayıp yine b + c + d.
+
+## Q
+SRC: Sınav tarzı · Böl. 8 kitap s. 404–405
+EN: A "voluntary" export restraint (VER) gives the importing country a larger welfare loss than an equivalent tariff. According to the textbook, why might an importing country still choose a VER?
+TR: VER eşdeğer tarifeden daha büyük kayıp verdiği halde ithalatçı ülke neden VER'i seçebilir?
++ Because the quota rents go to firms in the exporting country, that country is less likely to retaliate with tariffs or quotas of its own.
+- Because the importing government collects the quota rents as revenue, as with an auction.
+- Because a VER does not raise the domestic price, so Home consumers do not lose.
+- Because GATT Article XI explicitly permits export restraints while it prohibits import tariffs.
+- Because the exporting country's firms lose the quota rents, which discourages them from exporting more.
+HINT: Rant kimin cebine gidiyor ve bu, karşı tarafın tepkisini nasıl etkiler?
+EX: **Doğru cevap: rant ihracatçı ülkenin firmalarına gittiği için o ülkenin misilleme yapma olasılığı azalır.**
+VER'de ithalatçı ülke kotayı ihracatçı ülkenin hükümetine uygulatır (1980'lerde Japonya'nın MITI'si ABD'ye otomobil kotasını Japon firmalarına böldü). Kota rantı c yabancı firmalara geçtiği için ithalatçının kaybı b + c + d olur; ama bu aktarım bir tarife ya da kota savaşından kaçınmanın yoludur.
+**Diğer şıklar neden yanlış?**
+• Devlet rantı toplar: bu açık artırma; VER'de rant yabancı firmalarda.
+• Fiyat artmaz: VER de ithalatı kısar ve yurt içi fiyatı yükseltir.
+• Madde XI izin verir: Madde XI ithalat ve ihracattaki miktar kısıtlamalarını genel olarak yasaklar; tarifeleri yasaklamaz.
+• Yabancı firmalar rantı kaybeder: tersine, rantı onlar kazanır.
+
+## Q
+SRC: Sınav tarzı · Böl. 8 kitap s. 404–405, 410
+EN: Which statement about the U.S. welfare cost of the Multifibre Arrangement (MFA), as estimated from the price drops after the MFA expired in 2005, is correct?
+TR: MFA'nın ABD'ye refah maliyeti hakkında hangisi doğru?
++ Because the United States did not auction the quota licenses, the rents went to foreign exporters, so the U.S. loss was the area (b + c + d), about 100 dollars per household in 2005.
+- Because the United States auctioned the quota licenses, its loss was only the deadweight-loss area (b + d).
+- Because the quota rents stayed with U.S. importers, the MFA imposed no net cost on the United States.
+- Because the end of the MFA raised the prices of formerly constrained Chinese goods, U.S. consumers lost from its removal.
+- The U.S. loss was the area (b + d) only, since quota rents earned abroad are a transfer and do not reduce U.S. welfare.
+HINT: ABD lisansları açık artırmaya çıkardı mı? Rant kime gitti?
+EX: **Doğru cevap: lisanslar açık artırmaya çıkarılmadığı için rant yabancı ihracatçılara gitti; ABD kaybı (b + c + d), 2005'te hane başına yaklaşık 100 dolar.**
+2004–05 fiyat düşüşlerinden kayıp 6.5–16.2 milyar dolar, ortalama 11.4 milyar dolar bulundu. 11.4 milyar ÷ 111 milyon hane ≈ 100 dolar; bu, tipik hanenin yıllık giyim harcamasının (yaklaşık 1,400 dolar) %7'si kadar.
+**Diğer şıklar neden yanlış?**
+• Açık artırma: ABD kota lisanslarını hiç açık artırmaya çıkarmadı (bunu 1980'lerde Avustralya ve Yeni Zelanda yaptı).
+• Rant ABD ithalatçılarında: Tablo 8-3'te rantın ABD'de kaldığı tek sektör süt ürünleri; tekstilde rant yabancı ihracatçılardaydı.
+• Fiyatlar yükseldi: MFA kapsamındaki ürünlerin fiyatları düştü (Çin'de %38); tüketiciler kazandı.
+• Yalnız (b + d): yabancıya giden rant dünya için aktarım olsa da ithalatçı ülkenin refahından düşer.
 `);
