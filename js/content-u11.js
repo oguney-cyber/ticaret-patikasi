@@ -1,5 +1,5 @@
 CONTENT.push(String.raw`
-=== UNIT u11 | Bölüm 9 | Eksik Rekabette İthalat Tarifeleri ve Kotaları | 2. vizede bu bölümden yalnız ticaret çareleri notu var: ilk ders. Damping ve yurt içi tekelde kota nota bağlı; yabancı tekel ve bebek endüstri sınav dışı
+=== UNIT u11 | Bölüm 9 | Eksik Rekabette İthalat Tarifeleri ve Kotaları | 2. vizede bu bölümden ticaret çareleri notu (ilk ders) ve nota bağlı iki ders: yurt içi tekelde kota, damping
 
 --- LESSON u11e | REM | Üç ticaret çaresi (ders notu)
 FX: Anti-damping vergisi (AD) :: tetik: ihraç fiyatı < normal değer; maddi zarar + nedensellik; vergi ≤ damping marjı
